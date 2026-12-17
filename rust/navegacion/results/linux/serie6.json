@@ -1,0 +1,3561 @@
+{
+  "cli": "80592c642a6c1e364addb4e70d7c41af2db60ad2f312d31f9e0b183676d984df",
+  "desktop": "6d10b0ca2d081b421f5dda011714fa055d07d87b79e68c238442705980828a00",
+  "probe": "ac71f652a55fc21902881b0218d5f72f8ad1558f2a7c3b64f18988581f5c037c",
+  "steps": [
+    [
+      "inicio",
+      [
+        [
+          "file",
+          "01_Muestra.dng"
+        ]
+      ],
+      2700
+    ],
+    [
+      "ajuste",
+      [
+        [
+          "values",
+          [
+            [
+              "sharpen",
+              135
+            ],
+            [
+              "radius",
+              16
+            ],
+            [
+              "noise_luma",
+              36
+            ],
+            [
+              "noise_color",
+              28
+            ],
+            [
+              "ca_red",
+              43
+            ],
+            [
+              "ca_blue",
+              -56
+            ]
+          ]
+        ],
+        [
+          "drag",
+          191
+        ],
+        [
+          "release",
+          null
+        ]
+      ],
+      2450
+    ],
+    [
+      "ida",
+      [
+        [
+          "file",
+          "02_Azul.TIF"
+        ],
+        [
+          "file",
+          "01_Muestra.dng"
+        ],
+        [
+          "file",
+          "02_Azul.TIF"
+        ]
+      ],
+      2700
+    ],
+    [
+      "ambas",
+      [
+        [
+          "file",
+          "01_Muestra.dng"
+        ],
+        [
+          "add",
+          "02_Azul.TIF"
+        ],
+        [
+          "export",
+          null
+        ]
+      ],
+      3200
+    ],
+    [
+      "solo",
+      [
+        [
+          "file",
+          "01_Muestra.dng"
+        ]
+      ],
+      2700
+    ],
+    [
+      "exportar",
+      [
+        [
+          "export",
+          null
+        ]
+      ],
+      3200
+    ],
+    [
+      "otra",
+      [
+        [
+          "file",
+          "02_Azul.TIF"
+        ]
+      ],
+      2700
+    ],
+    [
+      "resultados",
+      [
+        [
+          "file",
+          "02_Azul.TIF"
+        ],
+        [
+          "add",
+          "01_Muestra.dng"
+        ],
+        [
+          "export",
+          null
+        ]
+      ],
+      3200
+    ]
+  ],
+  "controller": "96580c2fa9a685ee99bd51a7ab59d53f9a645fc58053b982a4ecc530c8ccb384",
+  "reference": "5c639b164ffd12543fb69a0d1a9edadd358f3530d732e85f895f4e65427b7e56",
+  "python": {
+    "states": {
+      "inicio": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 16,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 16,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          }
+        ],
+        "frame": "d756c0b4254c1593b48081bb826440cf123aa8d57813406decb6037ff5be1df1",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%"
+      },
+      "ajuste": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 135,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Vista previa cargada: 01_Muestra.dng"
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": true,
+            "switching": false,
+            "message": "Vista previa cargada: 01_Muestra.dng"
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Vista previa cargada: 01_Muestra.dng"
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%"
+      },
+      "ida": {
+        "current": "02_Azul.TIF",
+        "selected": [
+          "02_Azul.TIF"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 10,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa cargada: 02_Azul.TIF",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          },
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "49%"
+      },
+      "ambas": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng",
+          "02_Azul.TIF"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng",
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng",
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Ejecutando: Lote desde selecci\u00f3n"
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "49%",
+        "report": {
+          "sha": "3f6f0ed490f172e3d1c87d7071a4a3ebd04a6a4bca109703fb2d2e0dd53926a2",
+          "bytes": 1679,
+          "names": [
+            "01_Muestra_v002.tiff",
+            "02_Azul.tiff"
+          ]
+        }
+      },
+      "solo": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa en cach\u00e9: 01_Muestra.dng",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "49%"
+      },
+      "exportar": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Ejecutando: Lote desde selecci\u00f3n"
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "49%",
+        "report": {
+          "sha": "f1f67426bf8dcce63af60d06f7867a8bc23fa5a70f1b2a73bfefe849941bfe52",
+          "bytes": 1200,
+          "names": [
+            "01_Muestra_v003.tiff"
+          ]
+        }
+      },
+      "otra": {
+        "current": "02_Azul.TIF",
+        "selected": [
+          "02_Azul.TIF"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 10,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa en cach\u00e9: 02_Azul.TIF",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "49%"
+      },
+      "resultados": {
+        "current": "02_Azul.TIF",
+        "selected": [
+          "02_Azul.TIF",
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 10,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Vista previa en cach\u00e9: 02_Azul.TIF"
+          },
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF",
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          },
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF",
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Ejecutando: Lote desde selecci\u00f3n"
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "461%",
+        "report": {
+          "sha": "43e666d7afe83cbfb6f2fd2a56105674aeae39492fb18eaeaede972a0658b4a0",
+          "bytes": 1819,
+          "names": [
+            "01_Muestra_v004.tiff",
+            "02_Azul_v002.tiff"
+          ]
+        }
+      }
+    },
+    "outputs": {
+      "01_Muestra_v002.tiff": {
+        "sha": "246f991de92ce456283e0dfcf8c52e65baca63b011b121876914cee4f65465ce",
+        "pixels": "de3a85e89e0da3b856652afaca8970d30d7a63a476f41e429ea438078de16aa9",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "6a9f41a382c3bb94279699593418d85a81b43184f4ba8f134ab9d9bf23b8cb61",
+        "time": "2026-12-16T13:21:48Z",
+        "verify": 0
+      },
+      "01_Muestra_v003.tiff": {
+        "sha": "246f991de92ce456283e0dfcf8c52e65baca63b011b121876914cee4f65465ce",
+        "pixels": "de3a85e89e0da3b856652afaca8970d30d7a63a476f41e429ea438078de16aa9",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "b003a1613415096f44cd16dee8bda86c685a6a4228fb43fa510dc7c253f5c174",
+        "time": "2026-12-16T13:21:57Z",
+        "verify": 0
+      },
+      "01_Muestra_v004.tiff": {
+        "sha": "6266e7195fee5f034e8ee88ce17a6eb1679ed58c2b5b95d9bc622476ba26d8a4",
+        "pixels": "39dab6d24ee4296129407165b3eef1ef9662e9746ff10a7cdb9f169b21120059",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "35dd87fada9c3e713261f1e5bd7852e50868fca63127a1dddf83f1b04a0a844b",
+        "time": "2026-12-16T13:22:06Z",
+        "verify": 0
+      },
+      "02_Azul.tiff": {
+        "sha": "e082afe897a146867b6406d0a804c70002896ca488052fb64a94e7a1c3ed1659",
+        "pixels": "5619bbe6bf89a46c193ac0507292befa1bbdf2444806a75a1fd3d83439442551",
+        "shape": [
+          102,
+          138,
+          3
+        ],
+        "bits": 16,
+        "proof": "8e5a2d6dda16a6d603563685fbe94727a063c0705337507b0027b2dddff5ad5d",
+        "time": "2026-12-16T13:21:49Z",
+        "verify": 0
+      },
+      "02_Azul_v002.tiff": {
+        "sha": "b0ca8bfa1de1e72be6fcd9f3f113ffdec6de646e1b62e506b7ae4c7678d23047",
+        "pixels": "e99e45ae1ce32e6677de6f05e3f37362dd4338719530bdbbfeac730986d8e6a1",
+        "shape": [
+          102,
+          138,
+          3
+        ],
+        "bits": 16,
+        "proof": "b7b37e67ac11115482c6402f1b8908d978ee8cb18de7692d11a3418ebac6b3b5",
+        "time": "2026-12-16T13:22:08Z",
+        "verify": 0
+      }
+    },
+    "source": {
+      "03_da\u00f1ada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "01_Muestra.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+      "01_Muestra.dng": "bc159b9abc53bcb3b5c69820087648e330376f92619494c0f8bace9f9ade93a1",
+      "02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+      "no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+      "04.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+      "01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+    },
+    "issued": [
+      "01_Muestra_v002.tiff",
+      "02_Azul.tiff",
+      "01_Muestra_v003.tiff",
+      "01_Muestra_v004.tiff",
+      "02_Azul_v002.tiff"
+    ]
+  },
+  "rust": {
+    "states": {
+      "ajuste": {
+        "count": "2",
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Vista previa cargada: 01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": false,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 135
+            }
+          },
+          {
+            "current": "01_Muestra.dng",
+            "dragging": true,
+            "message": "Vista previa cargada: 01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": false,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          },
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Vista previa cargada: 01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": false,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": -56,
+          "ca_red": 43,
+          "noise_color": 28,
+          "noise_luma": 36,
+          "radius": 16,
+          "sharpen": 191
+        },
+        "zoom": "49%"
+      },
+      "ambas": {
+        "count": "2",
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa...",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          },
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa...",
+            "selected": [
+              "01_Muestra.dng",
+              "02_Azul.TIF"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          },
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Ejecutando: Lote desde selecci\u00f3n",
+            "selected": [
+              "01_Muestra.dng",
+              "02_Azul.TIF"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "report": {
+          "sha": "3f6f0ed490f172e3d1c87d7071a4a3ebd04a6a4bca109703fb2d2e0dd53926a2",
+          "bytes": 1679,
+          "names": [
+            "01_Muestra_v002.tiff",
+            "02_Azul.tiff"
+          ]
+        },
+        "selected": [
+          "01_Muestra.dng",
+          "02_Azul.TIF"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": -56,
+          "ca_red": 43,
+          "noise_color": 28,
+          "noise_luma": 36,
+          "radius": 16,
+          "sharpen": 191
+        },
+        "zoom": "49%"
+      },
+      "exportar": {
+        "count": "2",
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Ejecutando: Lote desde selecci\u00f3n",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": false,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "report": {
+          "sha": "f1f67426bf8dcce63af60d06f7867a8bc23fa5a70f1b2a73bfefe849941bfe52",
+          "bytes": 1200,
+          "names": [
+            "01_Muestra_v003.tiff"
+          ]
+        },
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": -56,
+          "ca_red": 43,
+          "noise_color": 28,
+          "noise_luma": 36,
+          "radius": 16,
+          "sharpen": 191
+        },
+        "zoom": "49%"
+      },
+      "ida": {
+        "count": "2",
+        "current": "02_Azul.TIF",
+        "dragging": false,
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "dragging": false,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa...",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 10,
+              "sharpen": 0
+            }
+          },
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa...",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          },
+          {
+            "current": "02_Azul.TIF",
+            "dragging": false,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa...",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 10,
+              "sharpen": 0
+            }
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "message": "Vista previa cargada: 02_Azul.TIF",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "selected": [
+          "02_Azul.TIF"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          138,
+          102
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": 0,
+          "ca_red": 0,
+          "noise_color": 0,
+          "noise_luma": 0,
+          "radius": 10,
+          "sharpen": 0
+        },
+        "zoom": "461%"
+      },
+      "inicio": {
+        "count": "2",
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa...",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 16,
+              "sharpen": 0
+            }
+          }
+        ],
+        "frame": "d756c0b4254c1593b48081bb826440cf123aa8d57813406decb6037ff5be1df1",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": 0,
+          "ca_red": 0,
+          "noise_color": 0,
+          "noise_luma": 0,
+          "radius": 16,
+          "sharpen": 0
+        },
+        "zoom": "49%"
+      },
+      "otra": {
+        "count": "2",
+        "current": "02_Azul.TIF",
+        "dragging": false,
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "dragging": false,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa...",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 10,
+              "sharpen": 0
+            }
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "message": "Vista previa en cach\u00e9: 02_Azul.TIF",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "selected": [
+          "02_Azul.TIF"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          138,
+          102
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": 0,
+          "ca_red": 0,
+          "noise_color": 0,
+          "noise_luma": 0,
+          "radius": 10,
+          "sharpen": 0
+        },
+        "zoom": "461%"
+      },
+      "resultados": {
+        "count": "2",
+        "current": "02_Azul.TIF",
+        "dragging": false,
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "dragging": false,
+            "message": "Vista previa en cach\u00e9: 02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "switching": false,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 10,
+              "sharpen": 0
+            }
+          },
+          {
+            "current": "02_Azul.TIF",
+            "dragging": false,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa...",
+            "selected": [
+              "02_Azul.TIF",
+              "01_Muestra.dng"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 10,
+              "sharpen": 0
+            }
+          },
+          {
+            "current": "02_Azul.TIF",
+            "dragging": false,
+            "message": "Ejecutando: Lote desde selecci\u00f3n",
+            "selected": [
+              "02_Azul.TIF",
+              "01_Muestra.dng"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": 0,
+              "ca_red": 0,
+              "noise_color": 0,
+              "noise_luma": 0,
+              "radius": 10,
+              "sharpen": 0
+            }
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "report": {
+          "sha": "43e666d7afe83cbfb6f2fd2a56105674aeae39492fb18eaeaede972a0658b4a0",
+          "bytes": 1819,
+          "names": [
+            "01_Muestra_v004.tiff",
+            "02_Azul_v002.tiff"
+          ]
+        },
+        "selected": [
+          "02_Azul.TIF",
+          "01_Muestra.dng"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          138,
+          102
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": 0,
+          "ca_red": 0,
+          "noise_color": 0,
+          "noise_luma": 0,
+          "radius": 10,
+          "sharpen": 0
+        },
+        "zoom": "461%"
+      },
+      "solo": {
+        "count": "2",
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "dragging": false,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa...",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "switching": true,
+            "values": {
+              "ca_blue": -56,
+              "ca_red": 43,
+              "noise_color": 28,
+              "noise_luma": 36,
+              "radius": 16,
+              "sharpen": 191
+            }
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "message": "Vista previa en cach\u00e9: 01_Muestra.dng",
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "session": [
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "B",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "status": "pending"
+          }
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "switching": false,
+        "values": {
+          "ca_blue": -56,
+          "ca_red": 43,
+          "noise_color": 28,
+          "noise_luma": 36,
+          "radius": 16,
+          "sharpen": 191
+        },
+        "zoom": "49%"
+      }
+    },
+    "outputs": {
+      "01_Muestra_v002.tiff": {
+        "sha": "246f991de92ce456283e0dfcf8c52e65baca63b011b121876914cee4f65465ce",
+        "pixels": "de3a85e89e0da3b856652afaca8970d30d7a63a476f41e429ea438078de16aa9",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "315bb850a0e92c8f4a1942971719a720fd6ccb91d1f6eb5ff4b6492bbecb7487",
+        "time": "2026-12-16T13:22:21Z",
+        "verify": 0
+      },
+      "01_Muestra_v003.tiff": {
+        "sha": "246f991de92ce456283e0dfcf8c52e65baca63b011b121876914cee4f65465ce",
+        "pixels": "de3a85e89e0da3b856652afaca8970d30d7a63a476f41e429ea438078de16aa9",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "3c91aa827fc78d5c7a6ca0236a15214a8cae53b3f950a793ef8b2d976a790bf6",
+        "time": "2026-12-16T13:22:29Z",
+        "verify": 0
+      },
+      "01_Muestra_v004.tiff": {
+        "sha": "6266e7195fee5f034e8ee88ce17a6eb1679ed58c2b5b95d9bc622476ba26d8a4",
+        "pixels": "39dab6d24ee4296129407165b3eef1ef9662e9746ff10a7cdb9f169b21120059",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "98ac32130f009583b823aefeba79c533f5b1c8553de583b041aec9ed602caa8e",
+        "time": "2026-12-16T13:22:36Z",
+        "verify": 0
+      },
+      "02_Azul.tiff": {
+        "sha": "e082afe897a146867b6406d0a804c70002896ca488052fb64a94e7a1c3ed1659",
+        "pixels": "5619bbe6bf89a46c193ac0507292befa1bbdf2444806a75a1fd3d83439442551",
+        "shape": [
+          102,
+          138,
+          3
+        ],
+        "bits": 16,
+        "proof": "d5efa4777cf59bd7e257d22af11d3b02e55231fce71365a6c9088556e8a5a00e",
+        "time": "2026-12-16T13:22:23Z",
+        "verify": 0
+      },
+      "02_Azul_v002.tiff": {
+        "sha": "b0ca8bfa1de1e72be6fcd9f3f113ffdec6de646e1b62e506b7ae4c7678d23047",
+        "pixels": "e99e45ae1ce32e6677de6f05e3f37362dd4338719530bdbbfeac730986d8e6a1",
+        "shape": [
+          102,
+          138,
+          3
+        ],
+        "bits": 16,
+        "proof": "09d2ba4b27bc7f7413e112f4458b3a5daf1130329095693facaf5d750cf2e522",
+        "time": "2026-12-16T13:22:37Z",
+        "verify": 0
+      }
+    },
+    "source": {
+      "03_da\u00f1ada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "01_Muestra.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+      "01_Muestra.dng": "bc159b9abc53bcb3b5c69820087648e330376f92619494c0f8bace9f9ade93a1",
+      "02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+      "no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+      "04.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+      "01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+    },
+    "issued": [
+      "01_Muestra_v002.tiff",
+      "02_Azul.tiff",
+      "01_Muestra_v003.tiff",
+      "01_Muestra_v004.tiff",
+      "02_Azul_v002.tiff"
+    ]
+  },
+  "control": {
+    "states": {
+      "inicio": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 16,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 16,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          }
+        ],
+        "frame": "d756c0b4254c1593b48081bb826440cf123aa8d57813406decb6037ff5be1df1",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%"
+      },
+      "ajuste": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 135,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Vista previa cargada: 01_Muestra.dng"
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": true,
+            "switching": false,
+            "message": "Vista previa cargada: 01_Muestra.dng"
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Vista previa cargada: 01_Muestra.dng"
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%"
+      },
+      "ida": {
+        "current": "02_Azul.TIF",
+        "selected": [
+          "02_Azul.TIF"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 10,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa cargada: 02_Azul.TIF",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          },
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "49%"
+      },
+      "ambas": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng",
+          "02_Azul.TIF"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng",
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          },
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng",
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Ejecutando: Lote desde selecci\u00f3n"
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "49%",
+        "report": {
+          "sha": "3f6f0ed490f172e3d1c87d7071a4a3ebd04a6a4bca109703fb2d2e0dd53926a2",
+          "bytes": 1679,
+          "names": [
+            "01_Muestra_v002.tiff",
+            "02_Azul.tiff"
+          ]
+        }
+      },
+      "solo": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa en cach\u00e9: 01_Muestra.dng",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 01_Muestra.dng. Cargando vista previa..."
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "49%"
+      },
+      "exportar": {
+        "current": "01_Muestra.dng",
+        "selected": [
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 191,
+          "radius": 16,
+          "noise_luma": 36,
+          "noise_color": 28,
+          "ca_red": 43,
+          "ca_blue": -56
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "01_Muestra.dng",
+            "selected": [
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 191,
+              "radius": 16,
+              "noise_luma": 36,
+              "noise_color": 28,
+              "ca_red": 43,
+              "ca_blue": -56
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Ejecutando: Lote desde selecci\u00f3n"
+          }
+        ],
+        "frame": "f9be69a461ebf983b1eb18bcc6ef4e215095efd4e143f8c5fe505b1bed874e26",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "49%",
+        "report": {
+          "sha": "f1f67426bf8dcce63af60d06f7867a8bc23fa5a70f1b2a73bfefe849941bfe52",
+          "bytes": 1200,
+          "names": [
+            "01_Muestra_v003.tiff"
+          ]
+        }
+      },
+      "otra": {
+        "current": "02_Azul.TIF",
+        "selected": [
+          "02_Azul.TIF"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 10,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Vista previa en cach\u00e9: 02_Azul.TIF",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "49%"
+      },
+      "resultados": {
+        "current": "02_Azul.TIF",
+        "selected": [
+          "02_Azul.TIF",
+          "01_Muestra.dng"
+        ],
+        "values": {
+          "sharpen": 0,
+          "radius": 10,
+          "noise_luma": 0,
+          "noise_color": 0,
+          "ca_red": 0,
+          "ca_blue": 0
+        },
+        "dragging": false,
+        "switching": false,
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "Ajuste B",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02_Azul.TIF",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01_Muestra.dng",
+            "development_profile_id": "B",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "2",
+        "prompts": [],
+        "events": [
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": false,
+            "message": "Vista previa en cach\u00e9: 02_Azul.TIF"
+          },
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF",
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Seleccionado: 02_Azul.TIF. Cargando vista previa..."
+          },
+          {
+            "current": "02_Azul.TIF",
+            "selected": [
+              "02_Azul.TIF",
+              "01_Muestra.dng"
+            ],
+            "values": {
+              "sharpen": 0,
+              "radius": 10,
+              "noise_luma": 0,
+              "noise_color": 0,
+              "ca_red": 0,
+              "ca_blue": 0
+            },
+            "dragging": false,
+            "switching": true,
+            "message": "Ejecutando: Lote desde selecci\u00f3n"
+          }
+        ],
+        "frame": "86e90dff5409ab2eedc59893b1c8fd79e5e09dd96c08c455d354bb65236994b9",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "461%",
+        "report": {
+          "sha": "43e666d7afe83cbfb6f2fd2a56105674aeae39492fb18eaeaede972a0658b4a0",
+          "bytes": 1819,
+          "names": [
+            "01_Muestra_v004.tiff",
+            "02_Azul_v002.tiff"
+          ]
+        }
+      }
+    },
+    "outputs": {
+      "01_Muestra_v002.tiff": {
+        "sha": "246f991de92ce456283e0dfcf8c52e65baca63b011b121876914cee4f65465ce",
+        "pixels": "de3a85e89e0da3b856652afaca8970d30d7a63a476f41e429ea438078de16aa9",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "315bb850a0e92c8f4a1942971719a720fd6ccb91d1f6eb5ff4b6492bbecb7487",
+        "time": "2026-12-16T13:22:21Z",
+        "verify": 0
+      },
+      "01_Muestra_v003.tiff": {
+        "sha": "246f991de92ce456283e0dfcf8c52e65baca63b011b121876914cee4f65465ce",
+        "pixels": "de3a85e89e0da3b856652afaca8970d30d7a63a476f41e429ea438078de16aa9",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "3c91aa827fc78d5c7a6ca0236a15214a8cae53b3f950a793ef8b2d976a790bf6",
+        "time": "2026-12-16T13:22:29Z",
+        "verify": 0
+      },
+      "01_Muestra_v004.tiff": {
+        "sha": "6266e7195fee5f034e8ee88ce17a6eb1679ed58c2b5b95d9bc622476ba26d8a4",
+        "pixels": "39dab6d24ee4296129407165b3eef1ef9662e9746ff10a7cdb9f169b21120059",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "98ac32130f009583b823aefeba79c533f5b1c8553de583b041aec9ed602caa8e",
+        "time": "2026-12-16T13:22:36Z",
+        "verify": 0
+      },
+      "02_Azul.tiff": {
+        "sha": "e082afe897a146867b6406d0a804c70002896ca488052fb64a94e7a1c3ed1659",
+        "pixels": "5619bbe6bf89a46c193ac0507292befa1bbdf2444806a75a1fd3d83439442551",
+        "shape": [
+          102,
+          138,
+          3
+        ],
+        "bits": 16,
+        "proof": "d5efa4777cf59bd7e257d22af11d3b02e55231fce71365a6c9088556e8a5a00e",
+        "time": "2026-12-16T13:22:23Z",
+        "verify": 0
+      },
+      "02_Azul_v002.tiff": {
+        "sha": "b0ca8bfa1de1e72be6fcd9f3f113ffdec6de646e1b62e506b7ae4c7678d23047",
+        "pixels": "e99e45ae1ce32e6677de6f05e3f37362dd4338719530bdbbfeac730986d8e6a1",
+        "shape": [
+          102,
+          138,
+          3
+        ],
+        "bits": 16,
+        "proof": "09d2ba4b27bc7f7413e112f4458b3a5daf1130329095693facaf5d750cf2e522",
+        "time": "2026-12-16T13:22:37Z",
+        "verify": 0
+      }
+    },
+    "source": {
+      "03_da\u00f1ada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "01_Muestra.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+      "01_Muestra.dng": "bc159b9abc53bcb3b5c69820087648e330376f92619494c0f8bace9f9ade93a1",
+      "02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+      "no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+      "04.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+      "01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+    },
+    "issued": [
+      "01_Muestra_v002.tiff",
+      "02_Azul.tiff",
+      "01_Muestra_v003.tiff",
+      "01_Muestra_v004.tiff",
+      "02_Azul_v002.tiff"
+    ]
+  },
+  "screens": {
+    "inicio": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "a9230e1f27b917436736427b55712986d8be9ac1f067d3e6c535cfa80ecfddad",
+      "rust": "982e7b959f8c26a8c0f2dc354154171301d75ef820661b2217bde5d9c62de09d",
+      "pixels": 66039,
+      "bounds": [
+        1008,
+        159,
+        1436,
+        874
+      ]
+    },
+    "ajuste": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "daa3d7011c45790d8a5c3670002e7ed970fcf68283a6caeffd264a29ab23611d",
+      "rust": "dd08402b258456aaf9611e6d20c2e350a19812003e88e90c9916fb7249fd1ec8",
+      "pixels": 66529,
+      "bounds": [
+        1008,
+        159,
+        1436,
+        894
+      ]
+    },
+    "ida": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "3182f677abe93a07d613a9fa92102f59b9396ec7ea1e0dbb23e39b1f12eec7a1",
+      "rust": "bb0ad38e9ca468b9dd846bba2723b5c38014eb25466fccf548907cc6375f6fa2",
+      "pixels": 66122,
+      "bounds": [
+        1007,
+        159,
+        1436,
+        894
+      ]
+    },
+    "ambas": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "45a3f105ce767a0d87a2089fa526436f8840e607f8fcbd9ab313e1df9898d7f9",
+      "rust": "f5abc86c9d7f9d1765d2e35dfe50da092db23d266791eadef6f42ab48aa1baf1",
+      "pixels": 66295,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        894
+      ]
+    },
+    "solo": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "4dbbc7e38cd9f354092f67ad05f7a9a8998e96a1dbd98acbeafaa55e804bbab0",
+      "rust": "75095f7afa74b4a22b4bb8d0679f370852b8525c868612061212a173763f66e6",
+      "pixels": 66295,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        894
+      ]
+    },
+    "exportar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "d7e77e2f3ece112ecc4ec5faa6513b5c025afc6977334a35e365029475dcff63",
+      "rust": "dac6639db35395f9c79d8903eaa1be7744ed3eaa7df0b953d5da3ca3c0753c0f",
+      "pixels": 66295,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        894
+      ]
+    },
+    "otra": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "3fcff1f9a32100caf35162111da1218e9676d860229d97a68eb34673aabc0769",
+      "rust": "c8e54ad36d22301675d5631e3f61553c036ca37341fc93a8feac53ccf8ee3b14",
+      "pixels": 66110,
+      "bounds": [
+        1007,
+        159,
+        1436,
+        894
+      ]
+    },
+    "resultados": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "9e95cf1c5bd1e07827785c34534e8f5603f5440ce27bdec7a6007b983ece59c5",
+      "rust": "a0d2dc2b34fb1ac75c0b9c61c74db59c30229aaebe4656c9d0d9b883de661c55",
+      "pixels": 65868,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        894
+      ]
+    }
+  },
+  "panels": {
+    "inicio": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "a3ad60ccacb7821e6c217a64473b4cab02221b8989e1268c8395eabbdafe27ea",
+      "rust": "b2cb07159e66b468e2b6bab42fd0f00c2cbbb8c047c41fb1b2cfc6d03af61a0d",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "ajuste": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "79b807284814152e89411c7449c88165baa4b63eb73bcd9fdc02bdd4a17a1774",
+      "rust": "670c0274854c7cc16753044b93f5225f646de8862530ebfc0438c31dc27f5506",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "ida": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "ff7e38cad2b5e3c86cbf0bd058c82227b44b54e95d70dd420774b08df1699263",
+      "rust": "3506235fe0ee120111e1f8da3d41a525789bba88bbef2b5e8badd7974d60036c",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "ambas": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "79b807284814152e89411c7449c88165baa4b63eb73bcd9fdc02bdd4a17a1774",
+      "rust": "670c0274854c7cc16753044b93f5225f646de8862530ebfc0438c31dc27f5506",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "solo": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "79b807284814152e89411c7449c88165baa4b63eb73bcd9fdc02bdd4a17a1774",
+      "rust": "670c0274854c7cc16753044b93f5225f646de8862530ebfc0438c31dc27f5506",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "exportar": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "79b807284814152e89411c7449c88165baa4b63eb73bcd9fdc02bdd4a17a1774",
+      "rust": "670c0274854c7cc16753044b93f5225f646de8862530ebfc0438c31dc27f5506",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "otra": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "ff7e38cad2b5e3c86cbf0bd058c82227b44b54e95d70dd420774b08df1699263",
+      "rust": "3506235fe0ee120111e1f8da3d41a525789bba88bbef2b5e8badd7974d60036c",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    },
+    "resultados": {
+      "dimensions": [
+        [
+          356,
+          174
+        ],
+        [
+          356,
+          94
+        ]
+      ],
+      "python": "ff7e38cad2b5e3c86cbf0bd058c82227b44b54e95d70dd420774b08df1699263",
+      "rust": "3506235fe0ee120111e1f8da3d41a525789bba88bbef2b5e8badd7974d60036c",
+      "overlap_different": 0,
+      "unmatched": 28480,
+      "pixels": 28480
+    }
+  },
+  "photos": {
+    "inicio": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "17f5ffd164d4b0c4a6dfe184e4cc3f2de5757ca2b4730974076fa87a4c9a6244",
+      "rust": "17f5ffd164d4b0c4a6dfe184e4cc3f2de5757ca2b4730974076fa87a4c9a6244",
+      "pixels": 0,
+      "bounds": null
+    },
+    "ajuste": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "rust": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "pixels": 0,
+      "bounds": null
+    },
+    "ida": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "64dfbd5acb2c3bbdea9958307dd6e36fbd4e98fe9607d83f85e5707def644d86",
+      "rust": "64dfbd5acb2c3bbdea9958307dd6e36fbd4e98fe9607d83f85e5707def644d86",
+      "pixels": 0,
+      "bounds": null
+    },
+    "ambas": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "rust": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "pixels": 0,
+      "bounds": null
+    },
+    "solo": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "rust": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "pixels": 0,
+      "bounds": null
+    },
+    "exportar": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "rust": "7bae2a4f6688143d65647341eecb7234b354b27c3bc402e7505d4122793d67a2",
+      "pixels": 0,
+      "bounds": null
+    },
+    "otra": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "64dfbd5acb2c3bbdea9958307dd6e36fbd4e98fe9607d83f85e5707def644d86",
+      "rust": "64dfbd5acb2c3bbdea9958307dd6e36fbd4e98fe9607d83f85e5707def644d86",
+      "pixels": 0,
+      "bounds": null
+    },
+    "resultados": {
+      "dimensions": [
+        762,
+        470
+      ],
+      "python": "64dfbd5acb2c3bbdea9958307dd6e36fbd4e98fe9607d83f85e5707def644d86",
+      "rust": "64dfbd5acb2c3bbdea9958307dd6e36fbd4e98fe9607d83f85e5707def644d86",
+      "pixels": 0,
+      "bounds": null
+    }
+  },
+  "changes": {
+    "inicio": [
+      ".zoom"
+    ],
+    "ajuste": [
+      ".zoom"
+    ],
+    "ida": [
+      ".zoom"
+    ],
+    "ambas": [],
+    "solo": [],
+    "exportar": [],
+    "otra": [
+      ".zoom"
+    ],
+    "resultados": []
+  },
+  "edits": {
+    "inicio": {
+      "python": "b8d54d8a496c90ae21513d7be8342d2d7663ea9963199c8c7adbed5a79fb2e9d",
+      "rust": "b8d54d8a496c90ae21513d7be8342d2d7663ea9963199c8c7adbed5a79fb2e9d",
+      "fields": []
+    },
+    "ajuste": {
+      "python": "cee2c1bb07adef1e9e316ce9758848cce59a51175710646a46bf8faafbccac31",
+      "rust": "2e9a79839a856fb21785e53aa263ed747dfdbe3c5ccf678d04c158b68a22e61f",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "ida": {
+      "python": "cee2c1bb07adef1e9e316ce9758848cce59a51175710646a46bf8faafbccac31",
+      "rust": "2e9a79839a856fb21785e53aa263ed747dfdbe3c5ccf678d04c158b68a22e61f",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "ambas": {
+      "python": "c4339022f891ad1bccf6cedd546de1ee6f665e3fd1bc2974fde18ee82df2b6e7",
+      "rust": "41ae7367529dbc1549a93f0380677a83035366e557d073991193dbbd90a23522",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "solo": {
+      "python": "c4339022f891ad1bccf6cedd546de1ee6f665e3fd1bc2974fde18ee82df2b6e7",
+      "rust": "41ae7367529dbc1549a93f0380677a83035366e557d073991193dbbd90a23522",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "exportar": {
+      "python": "83adcf3544337dd6d49483f18f6ee1926fcb667512a273e8aaca3dbe10f990b0",
+      "rust": "311782fb2d6e70f65076e25b03a9a560ba59cca62ea77c914968e37f7274fe8a",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".outputs[1].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "otra": {
+      "python": "83adcf3544337dd6d49483f18f6ee1926fcb667512a273e8aaca3dbe10f990b0",
+      "rust": "311782fb2d6e70f65076e25b03a9a560ba59cca62ea77c914968e37f7274fe8a",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".outputs[1].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "resultados": {
+      "python": "cce2ff9d9a44562ac16fa79fdb9424612fff90b7d0a162d8cadedc89a2450dc7",
+      "rust": "cb11ba39b05c21286ff54a0e5ba82c637c9e46aa646a3923c330e8b6659ed9eb",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".outputs[1].rendered_at",
+        ".outputs[2].rendered_at",
+        ".updated_at"
+      ]
+    }
+  },
+  "proof_fields": {
+    "01_Muestra_v002.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ],
+    "01_Muestra_v003.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ],
+    "01_Muestra_v004.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ],
+    "02_Azul.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ],
+    "02_Azul_v002.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ]
+  },
+  "tiffs": {
+    "01_Muestra_v002.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    },
+    "01_Muestra_v003.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    },
+    "01_Muestra_v004.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    },
+    "02_Azul.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    },
+    "02_Azul_v002.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    }
+  },
+  "elapsed": {
+    "inicio": [
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: -- ms"
+    ],
+    "ajuste": [
+      "Ultimo ajuste: 53 ms",
+      "Ultimo ajuste: 60 ms",
+      "Ultimo ajuste: 60 ms"
+    ],
+    "ida": [
+      "Ultimo ajuste: 31 ms",
+      "Ultimo ajuste: 68 ms",
+      "Ultimo ajuste: 68 ms"
+    ],
+    "ambas": [
+      "Ultimo ajuste: 31 ms",
+      "Ultimo ajuste: 68 ms",
+      "Ultimo ajuste: 68 ms"
+    ],
+    "solo": [
+      "Ultimo ajuste: 31 ms",
+      "Ultimo ajuste: 68 ms",
+      "Ultimo ajuste: 68 ms"
+    ],
+    "exportar": [
+      "Ultimo ajuste: 31 ms",
+      "Ultimo ajuste: 68 ms",
+      "Ultimo ajuste: 68 ms"
+    ],
+    "otra": [
+      "Ultimo ajuste: 16 ms",
+      "Ultimo ajuste: 22 ms",
+      "Ultimo ajuste: 22 ms"
+    ],
+    "resultados": [
+      "Ultimo ajuste: 16 ms",
+      "Ultimo ajuste: 22 ms",
+      "Ultimo ajuste: 22 ms"
+    ]
+  },
+  "aligned": {
+    "inicio": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "a9230e1f27b917436736427b55712986d8be9ac1f067d3e6c535cfa80ecfddad",
+      "rust": "982e7b959f8c26a8c0f2dc354154171301d75ef820661b2217bde5d9c62de09d",
+      "pixels": 66039,
+      "bounds": [
+        1008,
+        159,
+        1436,
+        874
+      ]
+    },
+    "ajuste": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "e820cd25cec20fc6a25371f084ec171f640c52b7b8f9ddf783de4c5acd19f56f",
+      "rust": "dd08402b258456aaf9611e6d20c2e350a19812003e88e90c9916fb7249fd1ec8",
+      "pixels": 66428,
+      "bounds": [
+        1008,
+        159,
+        1436,
+        874
+      ]
+    },
+    "ida": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "41c55f3712e0bb80208e6dc98e0e6a7f3d7e72b66ffe6a1e02e99c84b445d6a6",
+      "rust": "bb0ad38e9ca468b9dd846bba2723b5c38014eb25466fccf548907cc6375f6fa2",
+      "pixels": 66015,
+      "bounds": [
+        1007,
+        159,
+        1436,
+        874
+      ]
+    },
+    "ambas": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "f2b955568768faf893874a7027dec35af02a3ddafd36306245f9574569dcc7f4",
+      "rust": "f5abc86c9d7f9d1765d2e35dfe50da092db23d266791eadef6f42ab48aa1baf1",
+      "pixels": 66188,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        874
+      ]
+    },
+    "solo": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "aea8da5688de41af4e66b72daf6cb213aa7da743a71a206b8a9e18638d2d95d6",
+      "rust": "75095f7afa74b4a22b4bb8d0679f370852b8525c868612061212a173763f66e6",
+      "pixels": 66188,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        874
+      ]
+    },
+    "exportar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "d203833bd6168d6bb6b3c8b618422063477b44e0ca2f8256a3259f5f702ee615",
+      "rust": "dac6639db35395f9c79d8903eaa1be7744ed3eaa7df0b953d5da3ca3c0753c0f",
+      "pixels": 66188,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        874
+      ]
+    },
+    "otra": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "351d07ba76ac0295183e04fa9e593f99c23e7750127f6391626312d97c0677e3",
+      "rust": "c8e54ad36d22301675d5631e3f61553c036ca37341fc93a8feac53ccf8ee3b14",
+      "pixels": 66015,
+      "bounds": [
+        1007,
+        159,
+        1436,
+        874
+      ]
+    },
+    "resultados": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "3d1a38f7361fcbbd46c350b04249833e8710872a46a57b6036a47acbdbd93d29",
+      "rust": "a0d2dc2b34fb1ac75c0b9c61c74db59c30229aaebe4656c9d0d9b883de661c55",
+      "pixels": 65773,
+      "bounds": [
+        1066,
+        498,
+        1436,
+        874
+      ]
+    }
+  }
+}

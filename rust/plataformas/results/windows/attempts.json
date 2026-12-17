@@ -1,0 +1,221 @@
+{
+  "attempts": [
+    "parallel AssertionError 434 ('parallel', 'python', 2, b'ormation: https://www.colour-science.org/installation-guide/\\r\\n  warn(*args, **kwargs)\\r\\nERROR: [WinError 32] El proceso no tiene acceso al archivo porque est\\xc3\\xa1 siendo utilizado por otro proceso\\r\\n')",
+    "parallel 0 2 ['stdout', 'stderr', 'render/a.tiff', 'render/a.tiff.probraw.proof.json', 'render/b.tiff', 'render/b.tiff.probraw.proof.json', 'render/batch_manifest.json']"
+  ],
+  "repeat": {
+    "platform": "Windows",
+    "python": "3.12.4",
+    "cli_sha256": "8aa6c5cca86a13a83449dbfadee22cb3426b0b9459aa085e3b949a9726c1c66f",
+    "desktop_sha256": "1c8426f56c77bffce9a0335a0471e41144a40734c470f66c0f7a35a0bba3d86a",
+    "cases": {
+      "parallel": {
+        "rust": {
+          "exit": 0,
+          "stdout": "641b4640f31088a1c3232021283bc943ce6c10d38eb7b426e997ed11a46ac234",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "outputs": {
+            "render": "dir",
+            "render/_linear_audit": "dir",
+            "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_linear_audit/b.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_profiles": "dir",
+            "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "render/a.tiff": "f28d41b2ecca58a424a0782abd103e73711b389d4a02e7bab52e729f5f95e867",
+            "render/a.tiff.probraw.proof.json": "e7a009e3aeec336dcb73c3c1e08aca1cae346e63083d74ed245aad70a9380820",
+            "render/b.tiff": "134555b9d5a4613d27781187283f6127bba88d3ea9143318a6b5fe9afea8c1a2",
+            "render/b.tiff.probraw.proof.json": "d423d17cc93c69249f1fa1c594da1477c1991498a301eccd030ac80f5add6fd2",
+            "render/batch_manifest.json": "6a1ed450e6dc0dea1fb0133083657ad4b4a90cba0431b66c92ac303f2d0267ad"
+          }
+        },
+        "python": {
+          "exit": 0,
+          "stdout": "40d7e243552c92a7046d1c74e772fdb1b0688ca311fbfb263b916041d93908cd",
+          "stderr": "638d4610a4a53e6875e845e8b07baa628f692dc2c40beda1b6c405a29b95f931",
+          "outputs": {
+            "render": "dir",
+            "render/_linear_audit": "dir",
+            "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_linear_audit/b.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_profiles": "dir",
+            "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "render/a.tiff": "f3c9833680dd87641a21be25b9cf217a9c8746d8a617a723c429b90b71c9ec88",
+            "render/a.tiff.probraw.proof.json": "c577bb372a9180540e3ed9265f163600f7901366a98bd962b426dd7f3f6340f6",
+            "render/b.tiff": "b8e10ca97eac439918f1832732fa2b250ba0b295ebd081ba0edd76bcf399a14c",
+            "render/b.tiff.probraw.proof.json": "18c8b2d72e61b5ceea0d4eaa9cf24acb60ebd53a00f3e964341aa05a23210d43",
+            "render/batch_manifest.json": "3137b990e094a44df257b88972fbdcf306a6d1b6450a1c95e81a97af1a46ccd7"
+          }
+        },
+        "checks": {
+          "rust": [
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "00aa8965e0b7637792b452a08800f94a2e1cbc89985dd72a38badf56901047fd",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "b8c8681f791aba36e103cb6a9a3865e2ed852b2ede3195764221660090527ed4",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            },
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "00f70fcebff2dc1a88b46b3a3dc88e9571cae257d33ed95e28e2dc0ebbb4ba42",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "624883506e40d3f9a0f166ca6abdb3c2d1b78791dbf61f0d3bc76e148c8c9fbc",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            }
+          ],
+          "python": [
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "5a72254c9226834e3fbe0085c8a4b2033efaad5bfd4deabf1b7b618d45373045",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "eb0e23f7bb5bcffe259751a183d9ade5ecd434296934cb62a80dc55389c7e9ce",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            },
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "2769d99e561ef984a50ce38e7855869df2ce5ee2a14891285f9a91c9920278f6",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "ae9a5064295622c79522a56127f8dbd4718d2c37a384dd6c8cb5f758291e22e9",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            }
+          ]
+        },
+        "direct_differences": {
+          "stdout": [],
+          "stderr": [],
+          "render/a.tiff": [],
+          "render/a.tiff.probraw.proof.json": [
+            ".c2pa.status.output_sha256_after_signing",
+            ".generated_at_utc",
+            ".signature.signed_payload_sha256",
+            ".signature.value",
+            ".subject.output_tiff.sha256"
+          ],
+          "render/b.tiff": [],
+          "render/b.tiff.probraw.proof.json": [
+            ".c2pa.status.output_sha256_after_signing",
+            ".generated_at_utc",
+            ".signature.signed_payload_sha256",
+            ".signature.value",
+            ".subject.output_tiff.sha256"
+          ],
+          "render/batch_manifest.json": [
+            ".entries[0].output_sha256",
+            ".entries[0].proof_sha256",
+            ".entries[1].output_sha256",
+            ".entries[1].proof_sha256"
+          ]
+        },
+        "originals_unchanged": true,
+        "identity_unchanged": true,
+        "delegations": 0,
+        "stamps": 2,
+        "failed_requests": 0
+      }
+    }
+  }
+}

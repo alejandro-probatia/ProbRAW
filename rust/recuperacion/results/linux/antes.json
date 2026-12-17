@@ -1,0 +1,1697 @@
+{
+  "run": {
+    "cli": "80592c642a6c1e364addb4e70d7c41af2db60ad2f312d31f9e0b183676d984df",
+    "desktop": "1a7b818d2dcdafa2fc277ab3d82b537fbc8fe780043cafc49e92e5ca9ded8694",
+    "probe": "a25bbef18819c5ded755ea144d055f11c9b377eb6e10ea3abcb26b35c0934c96",
+    "plan": [
+      [
+        [
+          "abrir",
+          "open",
+          null
+        ],
+        [
+          "una",
+          "file",
+          "01_Muestra.dng"
+        ],
+        [
+          "cambioA",
+          "edit",
+          {
+            "sharpen": 143,
+            "brightness_ev": 13,
+            "contrast": 21,
+            "noise_color": 28,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32
+          }
+        ],
+        [
+          "guardarA",
+          "save",
+          null
+        ],
+        [
+          "dos",
+          "file",
+          "04_Repetida.dng"
+        ],
+        [
+          "cambioB",
+          "edit",
+          {
+            "sharpen": 67,
+            "brightness_ev": -26,
+            "contrast": -17,
+            "noise_color": 15,
+            "ca_blue": -56,
+            "saturation": 33
+          }
+        ],
+        [
+          "guardarB",
+          "save",
+          null
+        ]
+      ],
+      [
+        [
+          "reinicio",
+          "open",
+          null
+        ],
+        [
+          "volverB",
+          "file",
+          "04_Repetida.dng"
+        ],
+        [
+          "salidaB",
+          "export",
+          null
+        ],
+        [
+          "volverA",
+          "file",
+          "01_Muestra.dng"
+        ],
+        [
+          "salidaA",
+          "export",
+          null
+        ],
+        [
+          "nueva",
+          "file",
+          "05_Nueva.dng"
+        ],
+        [
+          "salidaC",
+          "export",
+          null
+        ]
+      ]
+    ],
+    "python": {
+      "states": {
+        "abrir": {
+          "source": "",
+          "controls": {
+            "sharpen": 0,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 0,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 0,
+            "contrast": 0,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "7fe4a17cca0330f261b4b36a4b77de0e84365d0e79b941e862dda433fc29d306"
+        },
+        "una": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "sharpen": 0,
+            "radius": 16,
+            "noise_luma": 0,
+            "noise_color": 0,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": -25,
+            "contrast": 0,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": -0.25
+          },
+          "count": "2",
+          "session": "7fe4a17cca0330f261b4b36a4b77de0e84365d0e79b941e862dda433fc29d306"
+        },
+        "cambioA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "sharpen": 143,
+            "radius": 16,
+            "noise_luma": 0,
+            "noise_color": 28,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 13,
+            "contrast": 21,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": -0.25
+          },
+          "count": "2",
+          "session": "d032a72b40516b561e4c890ee983bbb0307093c14330371e62d58b9285d2dbf0"
+        },
+        "guardarA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "sharpen": 143,
+            "radius": 16,
+            "noise_luma": 0,
+            "noise_color": 28,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 13,
+            "contrast": 21,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": -0.25
+          },
+          "count": "2",
+          "session": "d032a72b40516b561e4c890ee983bbb0307093c14330371e62d58b9285d2dbf0"
+        },
+        "dos": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "sharpen": 0,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 0,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 0,
+            "contrast": 0,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "d032a72b40516b561e4c890ee983bbb0307093c14330371e62d58b9285d2dbf0"
+        },
+        "cambioB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "sharpen": 67,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 15,
+            "ca_red": 0,
+            "ca_blue": -56,
+            "brightness_ev": -26,
+            "contrast": -17,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 33,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "055b2ed2eda055be3c1d5a32eec47df2778f7a1f0842fe31c5179b43726a04ea"
+        },
+        "guardarB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "sharpen": 67,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 15,
+            "ca_red": 0,
+            "ca_blue": -56,
+            "brightness_ev": -26,
+            "contrast": -17,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 33,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "055b2ed2eda055be3c1d5a32eec47df2778f7a1f0842fe31c5179b43726a04ea"
+        },
+        "reinicio": {
+          "source": "",
+          "controls": {
+            "sharpen": 67,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 15,
+            "ca_red": 0,
+            "ca_blue": -56,
+            "brightness_ev": -26,
+            "contrast": -17,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 33,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "f669bc952a16db333c82c7a61b54be9c7e899c1f000168bb22969ade85229fea"
+        },
+        "volverB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "sharpen": 67,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 15,
+            "ca_red": 0,
+            "ca_blue": -56,
+            "brightness_ev": -26,
+            "contrast": -17,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 33,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "f669bc952a16db333c82c7a61b54be9c7e899c1f000168bb22969ade85229fea"
+        },
+        "salidaB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "sharpen": 67,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 15,
+            "ca_red": 0,
+            "ca_blue": -56,
+            "brightness_ev": -26,
+            "contrast": -17,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 33,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "5dcea64a48bf9c330437fc0fbddea77be609f7aa38f3cf4b728bd161a35e5aa0",
+          "report": "1fc7a28501b358798f672bc7fa97bbd311b823ce79a979954924ed394e4b4380"
+        },
+        "volverA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "sharpen": 143,
+            "radius": 16,
+            "noise_luma": 0,
+            "noise_color": 28,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 13,
+            "contrast": 21,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": -0.25
+          },
+          "count": "2",
+          "session": "5dcea64a48bf9c330437fc0fbddea77be609f7aa38f3cf4b728bd161a35e5aa0"
+        },
+        "salidaA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "sharpen": 143,
+            "radius": 16,
+            "noise_luma": 0,
+            "noise_color": 28,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 13,
+            "contrast": 21,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": -0.25
+          },
+          "count": "2",
+          "session": "ee69497c8bd5f5328dcc3514ab55de34b51c31a80a9c0679058b73bf82eb7890",
+          "report": "b092f6a4951038d5dfee718596e4b7e50fb6d9206171e228b9df47a157324d60"
+        },
+        "nueva": {
+          "source": "05_Nueva.dng",
+          "controls": {
+            "sharpen": 0,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 0,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 0,
+            "contrast": 0,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "ee69497c8bd5f5328dcc3514ab55de34b51c31a80a9c0679058b73bf82eb7890"
+        },
+        "salidaC": {
+          "source": "05_Nueva.dng",
+          "controls": {
+            "sharpen": 0,
+            "radius": 10,
+            "noise_luma": 0,
+            "noise_color": 0,
+            "ca_red": 0,
+            "ca_blue": 0,
+            "brightness_ev": 0,
+            "contrast": 0,
+            "highlights": 0,
+            "shadows": 0,
+            "whites": 0,
+            "blacks": 0,
+            "black_point": 0,
+            "white_point": 1000,
+            "midtone": 100,
+            "vibrance": 0,
+            "saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_blending": 50,
+            "grade_balance": 0,
+            "exposure": 0.0
+          },
+          "count": "2",
+          "session": "670c5f2c2b9f745925ca7f9eb18025f8da1372757ee467cce5a67f86570f8fa3",
+          "report": "2422618d511895498df4e26341dfe51b5e8e52c90fbbf88933daa04eb3384e6c"
+        }
+      },
+      "outputs": {
+        "salidaB": {
+          "sha": "94b55cdc8a8ba2ec63ec8b7427025138aa79425d54b3a73091225e97e47d60a3",
+          "pixels": "ca06a619bb62d74a00866f2fe813cc9f3210746c3b0ebe0d6e7ee64d21e4affe",
+          "shape": [
+            480,
+            720,
+            3
+          ],
+          "bits": 16,
+          "proof": "8f549ce5b1749468510d856f7d148c6175fabacf2f7699584c8c0672edf62ed9",
+          "time": "2026-12-16T09:14:32Z",
+          "verify": 0
+        },
+        "salidaA": {
+          "sha": "bb7c3ca5cca2902a4bde3652aa2511bceb02b4f410991957dbfc185c35668b42",
+          "pixels": "6a7d0b8ffbef5e2f1c8869a49ace1d3fe134964d5f5b1b64c8f4b61b7ddc4a63",
+          "shape": [
+            480,
+            720,
+            3
+          ],
+          "bits": 16,
+          "proof": "5c767b1cf94847de63b7b62e0142f7fe9d08a56fcc0f16b401312e03dc9b0139",
+          "time": "2026-12-16T09:14:35Z",
+          "verify": 0
+        },
+        "salidaC": {
+          "sha": "a07739ade1c3222eca5d6190de21f2e90dbf6991f47b7abbcea5c8a00954b9c3",
+          "pixels": "2eefe3c957437b732789fb809a202b879eefd2816e31ba1b06599152a8882c18",
+          "shape": [
+            480,
+            720,
+            3
+          ],
+          "bits": 16,
+          "proof": "70c73e87665f42395fec4219ce658ba0ecbea3d534546353ad7a5004eaf8b28b",
+          "time": "2026-12-16T09:14:38Z",
+          "verify": 0
+        }
+      },
+      "sources": {
+        "01_ORG/03_dañada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+        "01_ORG/01_Muestra.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+        "01_ORG/01_Muestra.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+        "01_ORG/02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+        "01_ORG/no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+        "01_ORG/otras/04.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+        "01_ORG/04_Repetida.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+        "01_ORG/05_Nueva.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+        "02_DRV/01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+      }
+    },
+    "rust": {
+      "states": {
+        "abrir": {
+          "source": "",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 0,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 0,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 0,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 0,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "4c550bf997c533becc65f7c2ecfc274aba76e157b1296be0e72b9072c0982be0"
+        },
+        "una": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": -25,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 0,
+            "exposure": -0.25,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 0,
+            "noise_luma": 0,
+            "radius": 16,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 0,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "4c550bf997c533becc65f7c2ecfc274aba76e157b1296be0e72b9072c0982be0"
+        },
+        "cambioA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 13,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 21,
+            "exposure": -0.25,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 28,
+            "noise_luma": 0,
+            "radius": 16,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 143,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "4c550bf997c533becc65f7c2ecfc274aba76e157b1296be0e72b9072c0982be0"
+        },
+        "guardarA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 13,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 21,
+            "exposure": -0.25,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 28,
+            "noise_luma": 0,
+            "radius": 16,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 143,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "730097464677beb02a7c299bfbaaec94369409d7f6fb0f2b03c807144747fce7"
+        },
+        "dos": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 0,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 0,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 0,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 0,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "730097464677beb02a7c299bfbaaec94369409d7f6fb0f2b03c807144747fce7"
+        },
+        "cambioB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": -26,
+            "ca_blue": -56,
+            "ca_red": 0,
+            "contrast": -17,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 15,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 33,
+            "shadows": 0,
+            "sharpen": 67,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "730097464677beb02a7c299bfbaaec94369409d7f6fb0f2b03c807144747fce7"
+        },
+        "guardarB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": -26,
+            "ca_blue": -56,
+            "ca_red": 0,
+            "contrast": -17,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 15,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 33,
+            "shadows": 0,
+            "sharpen": 67,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "c71f1b6f51c0e616c0cd465fb6409c0862c5d9563da5cdd5ac8c99801c7c8283"
+        },
+        "reinicio": {
+          "source": "",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 0,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 0,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 0,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 0,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "7c9fe0e0845492ba16760ed0e6816c3ba10a2f85ddd98130bb0e2f5d6723118c"
+        },
+        "volverB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": -26,
+            "ca_blue": -56,
+            "ca_red": 0,
+            "contrast": -17,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 15,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 33,
+            "shadows": 0,
+            "sharpen": 67,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "7c9fe0e0845492ba16760ed0e6816c3ba10a2f85ddd98130bb0e2f5d6723118c"
+        },
+        "salidaB": {
+          "source": "04_Repetida.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": -26,
+            "ca_blue": -56,
+            "ca_red": 0,
+            "contrast": -17,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 15,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 33,
+            "shadows": 0,
+            "sharpen": 67,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "4a450b30b74c03d134812965803057e4c4adf26cdc3a7d84200c2442eb1429f3",
+          "report": "1fc7a28501b358798f672bc7fa97bbd311b823ce79a979954924ed394e4b4380"
+        },
+        "volverA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 13,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 21,
+            "exposure": -0.25,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 28,
+            "noise_luma": 0,
+            "radius": 16,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 143,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "4a450b30b74c03d134812965803057e4c4adf26cdc3a7d84200c2442eb1429f3"
+        },
+        "salidaA": {
+          "source": "01_Muestra.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 13,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 21,
+            "exposure": -0.25,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 143,
+            "grade_midtones_saturation": 32,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 28,
+            "noise_luma": 0,
+            "radius": 16,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 143,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "746972ae64905934b69406359cd662899cc879640d8d85dc923e9806ed6c149c",
+          "report": "b092f6a4951038d5dfee718596e4b7e50fb6d9206171e228b9df47a157324d60"
+        },
+        "nueva": {
+          "source": "05_Nueva.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 0,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 0,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 0,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 0,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "746972ae64905934b69406359cd662899cc879640d8d85dc923e9806ed6c149c"
+        },
+        "salidaC": {
+          "source": "05_Nueva.dng",
+          "controls": {
+            "black_point": 0,
+            "blacks": 0,
+            "brightness_ev": 0,
+            "ca_blue": 0,
+            "ca_red": 0,
+            "contrast": 0,
+            "exposure": 0,
+            "grade_balance": 0,
+            "grade_blending": 50,
+            "grade_highlights_hue": 50,
+            "grade_highlights_saturation": 0,
+            "grade_midtones_hue": 45,
+            "grade_midtones_saturation": 0,
+            "grade_shadows_hue": 240,
+            "grade_shadows_saturation": 0,
+            "highlights": 0,
+            "midtone": 100,
+            "noise_color": 0,
+            "noise_luma": 0,
+            "radius": 10,
+            "saturation": 0,
+            "shadows": 0,
+            "sharpen": 0,
+            "vibrance": 0,
+            "white_point": 1000,
+            "whites": 0
+          },
+          "count": "2",
+          "session": "1b5f76f4dcd0c4e6de039d82adc37cbf69aa78f1e6877a7774c2df23201b9907",
+          "report": "2422618d511895498df4e26341dfe51b5e8e52c90fbbf88933daa04eb3384e6c"
+        }
+      },
+      "outputs": {
+        "salidaB": {
+          "sha": "94b55cdc8a8ba2ec63ec8b7427025138aa79425d54b3a73091225e97e47d60a3",
+          "pixels": "ca06a619bb62d74a00866f2fe813cc9f3210746c3b0ebe0d6e7ee64d21e4affe",
+          "shape": [
+            480,
+            720,
+            3
+          ],
+          "bits": 16,
+          "proof": "ccce379b695062795570e399a79af8da96ef0ba0b21b01b01897c784072cc07a",
+          "time": "2026-12-16T09:14:50Z",
+          "verify": 0
+        },
+        "salidaA": {
+          "sha": "bb7c3ca5cca2902a4bde3652aa2511bceb02b4f410991957dbfc185c35668b42",
+          "pixels": "6a7d0b8ffbef5e2f1c8869a49ace1d3fe134964d5f5b1b64c8f4b61b7ddc4a63",
+          "shape": [
+            480,
+            720,
+            3
+          ],
+          "bits": 16,
+          "proof": "0ba14f8b1675dd138dbf0dae3ac1af91aea42bc2637a469546b12fd89f3457b3",
+          "time": "2026-12-16T09:14:53Z",
+          "verify": 0
+        },
+        "salidaC": {
+          "sha": "a07739ade1c3222eca5d6190de21f2e90dbf6991f47b7abbcea5c8a00954b9c3",
+          "pixels": "2eefe3c957437b732789fb809a202b879eefd2816e31ba1b06599152a8882c18",
+          "shape": [
+            480,
+            720,
+            3
+          ],
+          "bits": 16,
+          "proof": "11ee606626f128257b532e0680b7b3705c3d821e29b0acbc529f36fe7815a838",
+          "time": "2026-12-16T09:14:56Z",
+          "verify": 0
+        }
+      },
+      "sources": {
+        "01_ORG/03_dañada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+        "01_ORG/01_Muestra.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+        "01_ORG/01_Muestra.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+        "01_ORG/02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+        "01_ORG/no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+        "01_ORG/otras/04.png": "ff4eb38117908533670844fa387136b5bb3f73f16aa0259771e7ec06e6eaf8aa",
+        "01_ORG/04_Repetida.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+        "01_ORG/05_Nueva.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+        "02_DRV/01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+      }
+    }
+  },
+  "steps": {
+    "abrir": {
+      "controls": [],
+      "window": {
+        "python": "a5b9c698786b0c1787cffead76b3c19f7c2a4d99984449d2ffa02ed6ebdcbf64",
+        "rust": "a5b9c698786b0c1787cffead76b3c19f7c2a4d99984449d2ffa02ed6ebdcbf64",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 0
+      },
+      "session": {
+        "python": "7fe4a17cca0330f261b4b36a4b77de0e84365d0e79b941e862dda433fc29d306",
+        "rust": "4c550bf997c533becc65f7c2ecfc274aba76e157b1296be0e72b9072c0982be0",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    },
+    "una": {
+      "controls": [],
+      "window": {
+        "python": "56c7e4de8b1efcba8345a6d9094cda7b296b445424209b8eaaa6998d85c682ec",
+        "rust": "f18b71bea876bfc0a11d71d4dd1fc7c2d1bd96a0e2092696e81ac667d2f13770",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 49,
+        "bounds": [
+          1415,
+          69,
+          1422,
+          77
+        ]
+      },
+      "session": {
+        "python": "7fe4a17cca0330f261b4b36a4b77de0e84365d0e79b941e862dda433fc29d306",
+        "rust": "4c550bf997c533becc65f7c2ecfc274aba76e157b1296be0e72b9072c0982be0",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    },
+    "cambioA": {
+      "controls": [],
+      "window": {
+        "python": "9a6432369c4f5e77cd9052e0047733f06417ab7df6dae9577830e534593ca6b2",
+        "rust": "81187dba4d02acec9bed379bfa33b400882ca1457aed08139e04444dcc49a6a0",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 49,
+        "bounds": [
+          1415,
+          69,
+          1422,
+          77
+        ]
+      },
+      "session": {
+        "python": "d032a72b40516b561e4c890ee983bbb0307093c14330371e62d58b9285d2dbf0",
+        "rust": "4c550bf997c533becc65f7c2ecfc274aba76e157b1296be0e72b9072c0982be0",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.radius",
+          ".state.adjustments.sharpen",
+          ".state.recipe.exposure_compensation",
+          ".state.recipe.output_linear",
+          ".state.recipe.output_space",
+          ".state.recipe.profiling_mode",
+          ".state.recipe.tone_curve",
+          ".state.recipe.white_balance_mode",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.grade_midtones_hue",
+          ".state.render_adjustments.grade_midtones_saturation",
+          ".state.render_adjustments.libraw.white_balance_mode"
+        ]
+      }
+    },
+    "guardarA": {
+      "controls": [],
+      "window": {
+        "python": "a965821067b23c026739d0455a7bec314b3a11c33c58e9d9ef3b5b17c17eb784",
+        "rust": "a965821067b23c026739d0455a7bec314b3a11c33c58e9d9ef3b5b17c17eb784",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 0
+      },
+      "session": {
+        "python": "d032a72b40516b561e4c890ee983bbb0307093c14330371e62d58b9285d2dbf0",
+        "rust": "730097464677beb02a7c299bfbaaec94369409d7f6fb0f2b03c807144747fce7",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.radius",
+          ".state.adjustments.sharpen",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.grade_midtones_hue",
+          ".state.render_adjustments.grade_midtones_saturation",
+          ".state.render_adjustments.libraw.white_balance_mode"
+        ]
+      }
+    },
+    "dos": {
+      "controls": [],
+      "window": {
+        "python": "e17f130f1e6c427a3d359c3572e331da95e0c4055096821c3e73463582587453",
+        "rust": "e1b5ce8d0ff7d819db4cac0d1ceff8782f676e5de6da80486a1afc8fdac7a99b",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 19369,
+        "bounds": [
+          323,
+          189,
+          1416,
+          898
+        ]
+      },
+      "session": {
+        "python": "d032a72b40516b561e4c890ee983bbb0307093c14330371e62d58b9285d2dbf0",
+        "rust": "730097464677beb02a7c299bfbaaec94369409d7f6fb0f2b03c807144747fce7",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.radius",
+          ".state.adjustments.sharpen",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.grade_midtones_hue",
+          ".state.render_adjustments.grade_midtones_saturation",
+          ".state.render_adjustments.libraw.white_balance_mode"
+        ]
+      }
+    },
+    "cambioB": {
+      "controls": [],
+      "window": {
+        "python": "b0c3fc3f739352bfdb51e1e4db118c9e5319f19cc78a5dbe537e57e121fb5ec2",
+        "rust": "f822879e543a43909eeecfe59f5dba45c24baab830f6f94de5ba7ece5fcfc17a",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 995,
+        "bounds": [
+          1201,
+          881,
+          1416,
+          898
+        ]
+      },
+      "session": {
+        "python": "055b2ed2eda055be3c1d5a32eec47df2778f7a1f0842fe31c5179b43726a04ea",
+        "rust": "730097464677beb02a7c299bfbaaec94369409d7f6fb0f2b03c807144747fce7",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.ca_blue",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.sharpen",
+          ".state.recipe.exposure_compensation",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.libraw.white_balance_mode",
+          ".state.render_adjustments.saturation"
+        ]
+      }
+    },
+    "guardarB": {
+      "controls": [],
+      "window": {
+        "python": "862cd9a6cdf713a272e7fc840f94da39d60aa00e6c366623a96b65d2231e19de",
+        "rust": "ad558bf326e11d4cbf7f0a6f65650034dae319e60fa01a585bcad3935870c74e",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 995,
+        "bounds": [
+          1201,
+          881,
+          1416,
+          898
+        ]
+      },
+      "session": {
+        "python": "055b2ed2eda055be3c1d5a32eec47df2778f7a1f0842fe31c5179b43726a04ea",
+        "rust": "c71f1b6f51c0e616c0cd465fb6409c0862c5d9563da5cdd5ac8c99801c7c8283",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.ca_blue",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.sharpen",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.libraw.white_balance_mode",
+          ".state.render_adjustments.saturation"
+        ]
+      }
+    },
+    "reinicio": {
+      "controls": [
+        "brightness_ev",
+        "ca_blue",
+        "contrast",
+        "noise_color",
+        "saturation",
+        "sharpen"
+      ],
+      "window": {
+        "python": "8fa0a57a404e6eaf3016e4b61227bdd2548d1df7c4a0033b296bfa082b773885",
+        "rust": "37d0a169e39feb16142f31133b20377cfe8a49f11f9fe1bb388d7e1c8d5b44f4",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 1410,
+        "bounds": [
+          1076,
+          711,
+          1226,
+          867
+        ]
+      },
+      "session": {
+        "python": "f669bc952a16db333c82c7a61b54be9c7e899c1f000168bb22969ade85229fea",
+        "rust": "7c9fe0e0845492ba16760ed0e6816c3ba10a2f85ddd98130bb0e2f5d6723118c",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.ca_blue",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.sharpen",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.libraw.white_balance_mode",
+          ".state.render_adjustments.saturation"
+        ]
+      }
+    },
+    "volverB": {
+      "controls": [],
+      "window": {
+        "python": "316671042b35c01ed120d85aba1f64e05d47f83f4845eb7e366da2131eeb8198",
+        "rust": "ffdb3325c74bedd978d350ac5e7f8b9d30fe3c9d70098ef4cd0d7b98a5a4cc00",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 1139,
+        "bounds": [
+          81,
+          883,
+          243,
+          896
+        ]
+      },
+      "session": {
+        "python": "f669bc952a16db333c82c7a61b54be9c7e899c1f000168bb22969ade85229fea",
+        "rust": "7c9fe0e0845492ba16760ed0e6816c3ba10a2f85ddd98130bb0e2f5d6723118c",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at",
+          ".state.adjustments.ca_blue",
+          ".state.adjustments.noise_color",
+          ".state.adjustments.sharpen",
+          ".state.render_adjustments.brightness_ev",
+          ".state.render_adjustments.contrast",
+          ".state.render_adjustments.libraw.white_balance_mode",
+          ".state.render_adjustments.saturation"
+        ]
+      }
+    },
+    "salidaB": {
+      "controls": [],
+      "window": {
+        "python": "ae92d31fdc1bff49d78517f524ee7711641d27ae9e79748c61f2dec5b9f0090e",
+        "rust": "ae92d31fdc1bff49d78517f524ee7711641d27ae9e79748c61f2dec5b9f0090e",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 0
+      },
+      "session": {
+        "python": "5dcea64a48bf9c330437fc0fbddea77be609f7aa38f3cf4b728bd161a35e5aa0",
+        "rust": "4a450b30b74c03d134812965803057e4c4adf26cdc3a7d84200c2442eb1429f3",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    },
+    "volverA": {
+      "controls": [],
+      "window": {
+        "python": "d9254ddc4276d9c828fee2b6e7cd685b0a551e299d51cdd25f60331c3d32a465",
+        "rust": "cfb759761453073bf1983f2e1cb4ee0de694f4cd299470940c359b8a29de5265",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 10048,
+        "bounds": [
+          12,
+          67,
+          1428,
+          106
+        ]
+      },
+      "session": {
+        "python": "5dcea64a48bf9c330437fc0fbddea77be609f7aa38f3cf4b728bd161a35e5aa0",
+        "rust": "4a450b30b74c03d134812965803057e4c4adf26cdc3a7d84200c2442eb1429f3",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    },
+    "salidaA": {
+      "controls": [],
+      "window": {
+        "python": "d4a9eb9f6426e80c67c8f89f0a6412e58b7554424a830584ef43dc32c60e3b23",
+        "rust": "d4a9eb9f6426e80c67c8f89f0a6412e58b7554424a830584ef43dc32c60e3b23",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 0
+      },
+      "session": {
+        "python": "ee69497c8bd5f5328dcc3514ab55de34b51c31a80a9c0679058b73bf82eb7890",
+        "rust": "746972ae64905934b69406359cd662899cc879640d8d85dc923e9806ed6c149c",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    },
+    "nueva": {
+      "controls": [],
+      "window": {
+        "python": "fca7f247029a4b65325ae0423191165ae41ddaac2d0be2468ff0f40311525fcc",
+        "rust": "e7b7565fffad31663da3d807365b31294b2f863e413d99a812f8ae4a83177665",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 29408,
+        "bounds": [
+          12,
+          67,
+          1428,
+          898
+        ]
+      },
+      "session": {
+        "python": "ee69497c8bd5f5328dcc3514ab55de34b51c31a80a9c0679058b73bf82eb7890",
+        "rust": "746972ae64905934b69406359cd662899cc879640d8d85dc923e9806ed6c149c",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    },
+    "salidaC": {
+      "controls": [],
+      "window": {
+        "python": "fba4397eda75da60fa75fcddc3b32c1a4bad6396b0452cb44a1f45cb9794ba41",
+        "rust": "103a85133fe78b3b33578fc493a694aa5a043abe94b88d3a4d3f2a7bfa274a44",
+        "sizes": [
+          [
+            1440,
+            900
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "different": 986,
+        "bounds": [
+          1201,
+          881,
+          1416,
+          898
+        ]
+      },
+      "session": {
+        "python": "670c5f2c2b9f745925ca7f9eb18025f8da1372757ee467cce5a67f86570f8fa3",
+        "rust": "1b5f76f4dcd0c4e6de039d82adc37cbf69aa78f1e6877a7774c2df23201b9907",
+        "fields": [
+          ".metadata.created_at",
+          ".metadata.updated_at"
+        ]
+      }
+    }
+  },
+  "edits": {
+    "0/01_Muestra.dng.json": {
+      "python": "27eb3b06980033c92ee5b46838304c244c7fa892671416560fb7cb6504803e86",
+      "rust": "0d664a4b25486ff3658ef70311d0eed9d4e5ed17c73e1e2685a76deeb84df5fc",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "0/04_Repetida.dng.json": {
+      "python": "409a51442f384e7b645bce40cb4da30144f13e513aa31cfede5642ecc935e03c",
+      "rust": "974314bd0f5bfc61dd627a03b5e13c7d41a462f843b1971a7741be842f0534ff",
+      "fields": [
+        ".created_at",
+        ".updated_at"
+      ]
+    },
+    "0/exit.json": {
+      "python": "055b2ed2eda055be3c1d5a32eec47df2778f7a1f0842fe31c5179b43726a04ea",
+      "rust": "c71f1b6f51c0e616c0cd465fb6409c0862c5d9563da5cdd5ac8c99801c7c8283",
+      "fields": [
+        ".metadata.created_at",
+        ".metadata.updated_at",
+        ".state.adjustments.ca_blue",
+        ".state.adjustments.noise_color",
+        ".state.adjustments.sharpen",
+        ".state.render_adjustments.brightness_ev",
+        ".state.render_adjustments.contrast",
+        ".state.render_adjustments.libraw.white_balance_mode",
+        ".state.render_adjustments.saturation"
+      ]
+    },
+    "1/01_Muestra.dng.json": {
+      "python": "0b5f2c31cdd2ad2a91ace0d555340db37dabb15e8b199ffa79afdd21dd0b6e22",
+      "rust": "4562be79734fab2a94222a295300d96937b3cb7a3e116e35712c9eef799b6a1b",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "1/04_Repetida.dng.json": {
+      "python": "ece9b7807d6041fab3b0e7e4ddbf4ac27c344dfe95f80cc013b816c5644da797",
+      "rust": "880a524a2579e89e1681a2240582215d43dfdb40d69985db237ea8029f52e52d",
+      "fields": [
+        ".created_at",
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "1/05_Nueva.dng.json": {
+      "python": "3d4c43a253cf88731d36c9b94ac45e6a57369f0060a0e2590fafa1325a8a3228",
+      "rust": "fc988af65b619d70da088e0e68d6b79fd5f9253cfcde4e2435959081029eb754",
+      "fields": [
+        ".created_at",
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "1/exit.json": {
+      "python": "670c5f2c2b9f745925ca7f9eb18025f8da1372757ee467cce5a67f86570f8fa3",
+      "rust": "1b5f76f4dcd0c4e6de039d82adc37cbf69aa78f1e6877a7774c2df23201b9907",
+      "fields": [
+        ".metadata.created_at",
+        ".metadata.updated_at"
+      ]
+    }
+  }
+}

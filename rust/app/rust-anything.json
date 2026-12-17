@@ -1,0 +1,189 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "probraw-local",
+  "commands": [
+    "auto-profile-batch",
+    "batch-develop",
+    "build-develop-profile",
+    "build-profile",
+    "check-amaze",
+    "check-c2pa",
+    "check-color-environment",
+    "check-display-profile",
+    "check-tools",
+    "compare-qa-reports",
+    "detect-chart",
+    "develop",
+    "export-cgats",
+    "metadata",
+    "mtf-roi-worker",
+    "proof-keygen",
+    "raw-info",
+    "sample-chart",
+    "tune-performance",
+    "validate-profile",
+    "verify-c2pa",
+    "verify-proof"
+  ],
+  "units": [
+    {
+      "name": "core",
+      "crate": "core-rs",
+      "path": "../core-rs",
+      "commands": [
+        "probraw-local",
+        "develop"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_CORE"
+    },
+    {
+      "name": "qa",
+      "crate": "qa-rs",
+      "path": "../qa-rs",
+      "commands": [
+        "compare-qa-reports"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_QA"
+    },
+    {
+      "name": "raw",
+      "crate": "raw-rs",
+      "path": "../raw-rs",
+      "commands": [
+        "raw-info"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_RAW"
+    },
+    {
+      "name": "calibration",
+      "crate": "calibration-rs",
+      "path": "../calibration-rs",
+      "commands": [
+        "build-develop-profile"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_CALIBRATION"
+    },
+    {
+      "name": "proof",
+      "crate": "proof-rs",
+      "path": "../proof-rs",
+      "commands": [
+        "proof-keygen",
+        "verify-proof"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_PROOF"
+    },
+    {
+      "name": "chart-pixels",
+      "crate": "chart-pixels",
+      "path": "../chart-rs/pixels",
+      "commands": [
+        "detect-chart",
+        "sample-chart"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_CHART_PIXELS"
+    },
+    {
+      "name": "roi",
+      "crate": "roi-rs",
+      "path": "../roi-rs",
+      "commands": [
+        "mtf-roi-worker"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_ROI"
+    },
+    {
+      "name": "recipe",
+      "crate": "recipe-rs",
+      "path": "../recipe-rs",
+      "commands": [
+        "batch-develop"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_RECIPE"
+    },
+    {
+      "name": "color",
+      "crate": "color-rs",
+      "path": "../color-rs",
+      "commands": [
+        "validate-profile"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_COLOR"
+    },
+    {
+      "name": "diagnostics",
+      "crate": "diagnostics-rs",
+      "path": "../diagnostics-rs",
+      "commands": [
+        "check-amaze",
+        "check-c2pa"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_DIAGNOSTICS"
+    },
+    {
+      "name": "cgats",
+      "crate": "cgats-rs",
+      "path": "../cgats-rs",
+      "commands": [
+        "export-cgats"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_CGATS"
+    },
+    {
+      "name": "metadata",
+      "crate": "metadata-rs",
+      "path": "../metadata-rs",
+      "commands": [
+        "metadata"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_METADATA"
+    },
+    {
+      "name": "tools",
+      "crate": "tools-rs",
+      "path": "../tools-rs",
+      "commands": [
+        "check-tools",
+        "check-display-profile",
+        "check-color-environment"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_TOOLS"
+    },
+    {
+      "name": "builder",
+      "crate": "builder-rs",
+      "path": "../builder-rs",
+      "commands": [
+        "build-profile"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_BUILDER"
+    },
+    {
+      "name": "performance",
+      "crate": "performance-rs",
+      "path": "../performance-rs",
+      "commands": [
+        "tune-performance"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_PERFORMANCE"
+    },
+    {
+      "name": "workflow",
+      "crate": "workflow-rs",
+      "path": "../workflow-rs",
+      "commands": [
+        "auto-profile-batch"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_WORKFLOW"
+    },
+    {
+      "name": "c2pa",
+      "crate": "c2pa-rs",
+      "path": "../c2pa-rs",
+      "commands": [
+        "verify-c2pa"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_C2PA"
+    }
+  ]
+}

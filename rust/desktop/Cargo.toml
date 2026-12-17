@@ -1,0 +1,46 @@
+[package]
+name = "probraw-desktop"
+version = "0.4.4"
+edition = "2024"
+publish = false
+license = "AGPL-3.0-or-later"
+
+[features]
+standalone = ["probraw-mtf/standalone"]
+
+[dependencies]
+probraw-mtf = { path = "../mtf" }
+shlex="2"
+probraw-c2pa-io = { path = "../c2pa-io" }
+zeroize = "1"
+sha2="0.10"
+openssl = "0.10"
+png="0.17.16"
+color-rs = { path = "../color-rs", default-features = false }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+lcms2 = { version = "6.3", features = ["static"] }
+tiff = { version = "0.11", features = ["zstd"] }
+session-rs = { path = "../session-rs", default-features = false }
+cxx = "1"
+tempfile = "3"
+serde_json = { version = "1", features = ["preserve_order","float_roundtrip"] }
+core-rs = { path = "../core-rs", default-features = false }
+probraw-jpeg12 = { path = "../jpeg12" }
+recipe-rs = { path = "../recipe-rs", default-features = false }
+qa-rs = { path = "../qa-rs", default-features = false }
+chart-rs = { path = "../chart-rs", default-features = false }
+proof-rs = { path = "../proof-rs", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features=["Win32_System_SystemInformation"] }
+
+[target.'cfg(target_os="linux")'.dependencies]
+libc = "0.2"
+
+[build-dependencies]
+cxx-build = "1"
+
+[profile.dev.package.probraw-desktop]
+opt-level = 1
+
+[workspace]

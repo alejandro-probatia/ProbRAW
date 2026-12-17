@@ -1,0 +1,7983 @@
+{
+  "cli": "58bbcc33a3cb4e6db4341887f9cd9efcb27b3d35a4e4c508173e4f2ec27eb879",
+  "desktop": "358a6fc2d28b6c7cafebe7d287ee167b5c714ccd4deb1259ac00c69260dae7cb",
+  "probe": "b5c19d40a9a1fd18348b8f60dcd467ad354d172a737e61903f0cd35c9ce77dad",
+  "steps": [
+    [
+      "inicio",
+      "file",
+      "01_Muestra.dng"
+    ],
+    [
+      "enfoque",
+      "values",
+      [
+        [
+          "sharpen",
+          135
+        ],
+        [
+          "radius",
+          16
+        ]
+      ]
+    ],
+    [
+      "real",
+      "button",
+      "Zoom 1:1"
+    ],
+    [
+      "encuadre",
+      "pan",
+      null
+    ],
+    [
+      "primero",
+      "drag",
+      55
+    ],
+    [
+      "segundo",
+      "drag",
+      185
+    ],
+    [
+      "soltar",
+      "release",
+      null
+    ],
+    [
+      "reposo",
+      "wait",
+      2450
+    ],
+    [
+      "precision",
+      "precision",
+      null
+    ],
+    [
+      "tercero",
+      "drag",
+      86
+    ],
+    [
+      "cuarto",
+      "drag",
+      149
+    ],
+    [
+      "liberar",
+      "release",
+      null
+    ],
+    [
+      "exacto",
+      "wait",
+      2450
+    ],
+    [
+      "rueda",
+      "wheel",
+      120
+    ],
+    [
+      "ruido",
+      "values",
+      [
+        [
+          "noise_luma",
+          36
+        ],
+        [
+          "noise_color",
+          28
+        ]
+      ]
+    ],
+    [
+      "cromatica",
+      "values",
+      [
+        [
+          "ca_red",
+          43
+        ],
+        [
+          "ca_blue",
+          -56
+        ]
+      ]
+    ],
+    [
+      "deshacer",
+      "undo",
+      null
+    ],
+    [
+      "rehacer",
+      "redo",
+      null
+    ],
+    [
+      "guardar",
+      "export",
+      null
+    ],
+    [
+      "cambiar",
+      "file",
+      "02_Azul.TIF"
+    ],
+    [
+      "volver",
+      "file",
+      "01_Muestra.dng"
+    ],
+    [
+      "final",
+      "export",
+      null
+    ]
+  ],
+  "controller": "eb274acbbec7e975bcb44d278e0be3235ae71166126fcecbdeda8f83100e91e4",
+  "reference": "980c41ed2b51e171cd7169f2829a097db97071011de2efd518a6ac918c8c4f31",
+  "python": {
+    "states": {
+      "inicio": {
+        "frame": "7b7f2eda48e7a79fd021bde0e1c4813bf105e014832e950d26d6f8156dda404a",
+        "ranges": {
+          "sharpen": [
+            0,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "enfoque": {
+        "frame": "552a397026602e8181f709f8a0f1b1107374d8bb3a79257e346f677b9891c0f7",
+        "ranges": {
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "real": {
+        "frame": "552a397026602e8181f709f8a0f1b1107374d8bb3a79257e346f677b9891c0f7",
+        "ranges": {
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -339000000,
+            -249000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "encuadre": {
+        "frame": "d5451447e11c8bf66ac2afb35b198eb79d0c1fcf9e046206608edf0a0e09e865",
+        "ranges": {
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "primero": {
+        "frame": "b8ee970db74c3f9296e003920f0d005e86fa90e44d58e17b16201dce6906a03d",
+        "ranges": {
+          "sharpen": [
+            55,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "segundo": {
+        "frame": "120beca1d44a27a674e6d4e602777216444ec1de80e0a4a847d9d06b07bfe497",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "soltar": {
+        "frame": "120beca1d44a27a674e6d4e602777216444ec1de80e0a4a847d9d06b07bfe497",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "reposo": {
+        "frame": "6425e697b22431a026341f853c27416068482c56e326edcfd4fff5ca59bdf2ea",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "precision": {
+        "frame": "6425e697b22431a026341f853c27416068482c56e326edcfd4fff5ca59bdf2ea",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "tercero": {
+        "frame": "f41c3aa70810407439eea16a9f61823a44c8dc6378f65cf5a1c883ab9570c325",
+        "ranges": {
+          "sharpen": [
+            86,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "cuarto": {
+        "frame": "1883be490bb9c48b10fcb1630d49e8942176454fafdbf3d3812be5b348749b73",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "liberar": {
+        "frame": "1883be490bb9c48b10fcb1630d49e8942176454fafdbf3d3812be5b348749b73",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "exacto": {
+        "frame": "9ad7cd67071eba623cbc5a95f6b74576eb95f056adf44b93ff8e863ec8fff8fd",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "rueda": {
+        "frame": "799a36aafa48037964c2e67593b698c84c654f9dbb0bd676a8e033bdbe8b3329",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "115%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1150000,
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "ruido": {
+        "frame": "27436b7a30b95dfda126cd97ee5763b7aebd5afb8f7b41a5e017c6f386fe4fa6",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "115%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1150000,
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ]
+        },
+        "message": ""
+      },
+      "cromatica": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "115%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1150000,
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ]
+        },
+        "message": ""
+      },
+      "deshacer": {
+        "frame": "9de74b2408b6bdd191da4c0b3f4fbc3d5c0e71c33428b4f0468e85489e3a771d",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Deshecho"
+      },
+      "rehacer": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Rehecho"
+      },
+      "guardar": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "report": {
+          "sha": "bfc71efe6448f8ff902015acd5d0baa64defcad23c5e31fef1103e82cded921f",
+          "bytes": 1217
+        }
+      },
+      "cambiar": {
+        "frame": "26204851e819662a77110474dd59f396b01a9ce675c581ee415d7ec01fd37a78",
+        "ranges": {
+          "sharpen": [
+            0,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            10,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "02_Azul.TIF",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 4529412,
+          "cursor": 0,
+          "rect": [
+            68470588,
+            0,
+            625058824,
+            462000000
+          ]
+        },
+        "message": "Vista previa cargada: 02_Azul.TIF"
+      },
+      "volver": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "453%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Vista previa en cach\u00e9: 01_Muestra.dng"
+      },
+      "final": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "report": {
+          "sha": "6658f00c61ba02fb4c1ea7a812ba833dc980a26ddba4b8c0be2e19be11c138aa",
+          "bytes": 1217
+        }
+      }
+    },
+    "outputs": {
+      "01_Muestra_v002.tiff": {
+        "sha": "021b27413cfce7eddc230d14f808e030c982e267e0ce14857edf6bfb090c7b1b",
+        "pixels": "4e3a076ba595a0fdb2795ba19d18e733490591affe16165ff2d5d5affbc1eee5",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "2272fbf5c6a78949e0ebdbea0c18518ef9148e4abeec30da22d14d817f32cc7e",
+        "time": "2026-12-16T06:51:22Z",
+        "verify": 0
+      },
+      "01_Muestra_v003.tiff": {
+        "sha": "021b27413cfce7eddc230d14f808e030c982e267e0ce14857edf6bfb090c7b1b",
+        "pixels": "4e3a076ba595a0fdb2795ba19d18e733490591affe16165ff2d5d5affbc1eee5",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "479be4b72395e67e845fc1b3e45dab59d9468e5be4efe1eae8a15e93a7ac4004",
+        "time": "2026-12-16T06:51:37Z",
+        "verify": 0
+      }
+    },
+    "source": {
+      "01_Muestra.dng": "bc159b9abc53bcb3b5c69820087648e330376f92619494c0f8bace9f9ade93a1",
+      "01_Muestra.png": "26396672ef7890d7465db60d398a9dd12e8cd49c1dfdb0bddd5fbe5728397610",
+      "02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+      "03_da\u00f1ada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+      "04.png": "26396672ef7890d7465db60d398a9dd12e8cd49c1dfdb0bddd5fbe5728397610",
+      "01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+    }
+  },
+  "rust": {
+    "states": {
+      "cambiar": {
+        "button": true,
+        "current": "02_Azul.TIF",
+        "dragging": false,
+        "frame": "26204851e819662a77110474dd59f396b01a9ce675c581ee415d7ec01fd37a78",
+        "message": "Vista previa cargada: 02_Azul.TIF",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            10,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            0,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          138,
+          102
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            68470588,
+            0,
+            625058824,
+            462000000
+          ],
+          "scale": 4529412,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "48%"
+      },
+      "cromatica": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "message": "",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ],
+          "scale": 1150000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "115%"
+      },
+      "cuarto": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": true,
+        "frame": "1883be490bb9c48b10fcb1630d49e8942176454fafdbf3d3812be5b348749b73",
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real.",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "deshacer": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "9de74b2408b6bdd191da4c0b3f4fbc3d5c0e71c33428b4f0468e85489e3a771d",
+        "message": "Deshecho",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "48%"
+      },
+      "encuadre": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "d5451447e11c8bf66ac2afb35b198eb79d0c1fcf9e046206608edf0a0e09e865",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "enfoque": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "552a397026602e8181f709f8a0f1b1107374d8bb3a79257e346f677b9891c0f7",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "exacto": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "9ad7cd67071eba623cbc5a95f6b74576eb95f056adf44b93ff8e863ec8fff8fd",
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real.",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "final": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "report": {
+          "sha": "6658f00c61ba02fb4c1ea7a812ba833dc980a26ddba4b8c0be2e19be11c138aa",
+          "bytes": 1217
+        },
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "48%"
+      },
+      "guardar": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "report": {
+          "sha": "bfc71efe6448f8ff902015acd5d0baa64defcad23c5e31fef1103e82cded921f",
+          "bytes": 1217
+        },
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "48%"
+      },
+      "inicio": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "7b7f2eda48e7a79fd021bde0e1c4813bf105e014832e950d26d6f8156dda404a",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            0,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "liberar": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "1883be490bb9c48b10fcb1630d49e8942176454fafdbf3d3812be5b348749b73",
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real.",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "precision": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "6425e697b22431a026341f853c27416068482c56e326edcfd4fff5ca59bdf2ea",
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real.",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "primero": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": true,
+        "frame": "b8ee970db74c3f9296e003920f0d005e86fa90e44d58e17b16201dce6906a03d",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            55,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "real": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "552a397026602e8181f709f8a0f1b1107374d8bb3a79257e346f677b9891c0f7",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -339000000,
+            -249000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "rehacer": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "message": "Rehecho",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "48%"
+      },
+      "reposo": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "6425e697b22431a026341f853c27416068482c56e326edcfd4fff5ca59bdf2ea",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "rueda": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "799a36aafa48037964c2e67593b698c84c654f9dbb0bd676a8e033bdbe8b3329",
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real.",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ],
+          "scale": 1150000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "115%"
+      },
+      "ruido": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "27436b7a30b95dfda126cd97ee5763b7aebd5afb8f7b41a5e017c6f386fe4fa6",
+        "message": "",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ],
+          "scale": 1150000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "115%"
+      },
+      "segundo": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": true,
+        "frame": "120beca1d44a27a674e6d4e602777216444ec1de80e0a4a847d9d06b07bfe497",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "soltar": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "120beca1d44a27a674e6d4e602777216444ec1de80e0a4a847d9d06b07bfe497",
+        "message": "Vista previa cargada: 01_Muestra.dng",
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "tercero": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": true,
+        "frame": "f41c3aa70810407439eea16a9f61823a44c8dc6378f65cf5a1c883ab9570c325",
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real.",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            86,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ],
+          "scale": 1000000,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "100%"
+      },
+      "volver": {
+        "button": true,
+        "current": "01_Muestra.dng",
+        "dragging": false,
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "message": "Vista previa en cach\u00e9: 01_Muestra.dng",
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "prompts": [],
+        "ranges": {
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ]
+        },
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "size": [
+          1440,
+          960
+        ],
+        "solo": {
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ],
+          "scale": 481250,
+          "size": [
+            762,
+            462
+          ]
+        },
+        "zoom": "453%"
+      }
+    },
+    "outputs": {
+      "01_Muestra_v002.tiff": {
+        "sha": "021b27413cfce7eddc230d14f808e030c982e267e0ce14857edf6bfb090c7b1b",
+        "pixels": "4e3a076ba595a0fdb2795ba19d18e733490591affe16165ff2d5d5affbc1eee5",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "aadcc003e876bfbc943dc5626ffdb1d281a61f679e19a09473487378658cf528",
+        "time": "2026-12-16T06:52:09Z",
+        "verify": 0
+      },
+      "01_Muestra_v003.tiff": {
+        "sha": "021b27413cfce7eddc230d14f808e030c982e267e0ce14857edf6bfb090c7b1b",
+        "pixels": "4e3a076ba595a0fdb2795ba19d18e733490591affe16165ff2d5d5affbc1eee5",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "ae39e0304ed95e645b02e77cb5e90a9e834d27bdaa5d37b7beae76f2e8127df8",
+        "time": "2026-12-16T06:52:20Z",
+        "verify": 0
+      }
+    },
+    "source": {
+      "01_Muestra.dng": "bc159b9abc53bcb3b5c69820087648e330376f92619494c0f8bace9f9ade93a1",
+      "01_Muestra.png": "26396672ef7890d7465db60d398a9dd12e8cd49c1dfdb0bddd5fbe5728397610",
+      "02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+      "03_da\u00f1ada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+      "04.png": "26396672ef7890d7465db60d398a9dd12e8cd49c1dfdb0bddd5fbe5728397610",
+      "01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+    }
+  },
+  "control": {
+    "states": {
+      "inicio": {
+        "frame": "7b7f2eda48e7a79fd021bde0e1c4813bf105e014832e950d26d6f8156dda404a",
+        "ranges": {
+          "sharpen": [
+            0,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "enfoque": {
+        "frame": "552a397026602e8181f709f8a0f1b1107374d8bb3a79257e346f677b9891c0f7",
+        "ranges": {
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "real": {
+        "frame": "552a397026602e8181f709f8a0f1b1107374d8bb3a79257e346f677b9891c0f7",
+        "ranges": {
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -339000000,
+            -249000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "encuadre": {
+        "frame": "d5451447e11c8bf66ac2afb35b198eb79d0c1fcf9e046206608edf0a0e09e865",
+        "ranges": {
+          "sharpen": [
+            135,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "primero": {
+        "frame": "b8ee970db74c3f9296e003920f0d005e86fa90e44d58e17b16201dce6906a03d",
+        "ranges": {
+          "sharpen": [
+            55,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "segundo": {
+        "frame": "120beca1d44a27a674e6d4e602777216444ec1de80e0a4a847d9d06b07bfe497",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "soltar": {
+        "frame": "120beca1d44a27a674e6d4e602777216444ec1de80e0a4a847d9d06b07bfe497",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "reposo": {
+        "frame": "6425e697b22431a026341f853c27416068482c56e326edcfd4fff5ca59bdf2ea",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          false,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          false
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista previa cargada: 01_Muestra.dng"
+      },
+      "precision": {
+        "frame": "6425e697b22431a026341f853c27416068482c56e326edcfd4fff5ca59bdf2ea",
+        "ranges": {
+          "sharpen": [
+            185,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "tercero": {
+        "frame": "f41c3aa70810407439eea16a9f61823a44c8dc6378f65cf5a1c883ab9570c325",
+        "ranges": {
+          "sharpen": [
+            86,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "cuarto": {
+        "frame": "1883be490bb9c48b10fcb1630d49e8942176454fafdbf3d3812be5b348749b73",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": true,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "liberar": {
+        "frame": "1883be490bb9c48b10fcb1630d49e8942176454fafdbf3d3812be5b348749b73",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "exacto": {
+        "frame": "9ad7cd67071eba623cbc5a95f6b74576eb95f056adf44b93ff8e863ec8fff8fd",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "100%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1000000,
+          "cursor": 17,
+          "rect": [
+            -402000000,
+            -212000000,
+            1440000000,
+            960000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "rueda": {
+        "frame": "799a36aafa48037964c2e67593b698c84c654f9dbb0bd676a8e033bdbe8b3329",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "115%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1150000,
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ]
+        },
+        "message": "Vista exacta 1:1 activa para RAW; la imagen ya se carga con detalle real."
+      },
+      "ruido": {
+        "frame": "27436b7a30b95dfda126cd97ee5763b7aebd5afb8f7b41a5e017c6f386fe4fa6",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "115%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1150000,
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ]
+        },
+        "message": ""
+      },
+      "cromatica": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "115%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 1150000,
+          "cursor": 17,
+          "rect": [
+            -519450000,
+            -278450000,
+            1656000000,
+            1104000000
+          ]
+        },
+        "message": ""
+      },
+      "deshacer": {
+        "frame": "9de74b2408b6bdd191da4c0b3f4fbc3d5c0e71c33428b4f0468e85489e3a771d",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Deshecho"
+      },
+      "rehacer": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Rehecho"
+      },
+      "guardar": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "report": {
+          "sha": "bfc71efe6448f8ff902015acd5d0baa64defcad23c5e31fef1103e82cded921f",
+          "bytes": 1217
+        }
+      },
+      "cambiar": {
+        "frame": "26204851e819662a77110474dd59f396b01a9ce675c581ee415d7ec01fd37a78",
+        "ranges": {
+          "sharpen": [
+            0,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            10,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            0,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            0,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            0,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "02_Azul.TIF",
+        "size": [
+          138,
+          102
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 4529412,
+          "cursor": 0,
+          "rect": [
+            68470588,
+            0,
+            625058824,
+            462000000
+          ]
+        },
+        "message": "Vista previa cargada: 02_Azul.TIF"
+      },
+      "volver": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "453%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Vista previa en cach\u00e9: 01_Muestra.dng"
+      },
+      "final": {
+        "frame": "bf1acf7c7cdbaed41a7b21e69125df6bd2c25a96fe439c0549a71a54eaf3ab60",
+        "ranges": {
+          "sharpen": [
+            149,
+            0,
+            300,
+            true
+          ],
+          "radius": [
+            16,
+            1,
+            80,
+            true
+          ],
+          "noise_luma": [
+            36,
+            0,
+            100,
+            true
+          ],
+          "noise_color": [
+            28,
+            0,
+            100,
+            true
+          ],
+          "ca_red": [
+            43,
+            -100,
+            100,
+            true
+          ],
+          "ca_blue": [
+            -56,
+            -100,
+            100,
+            true
+          ]
+        },
+        "button": true,
+        "precision": [
+          true,
+          true,
+          "Aplica ajustes de nitidez/ruido/CA sobre fuente a resolucion real durante el arrastre.",
+          true
+        ],
+        "dragging": false,
+        "recipe": [
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          [
+            "off",
+            false,
+            "Metadato de receta; no modifica p\u00edxeles en la GUI.",
+            [
+              "off",
+              "mild",
+              "medium",
+              "strong"
+            ]
+          ],
+          "Los filtros reales de nitidez, ruido y aberraci\u00f3n crom\u00e1tica se aplican con los controles superiores. Los campos de receta quedan s\u00f3lo como metadatos de compatibilidad."
+        ],
+        "scroll": [
+          0,
+          522
+        ],
+        "current": "01_Muestra.dng",
+        "size": [
+          1440,
+          960
+        ],
+        "zoom": "48%",
+        "prompts": [],
+        "solo": {
+          "size": [
+            762,
+            462
+          ],
+          "scale": 481250,
+          "cursor": 0,
+          "rect": [
+            34500000,
+            0,
+            693000000,
+            462000000
+          ]
+        },
+        "message": "Completado: Lote desde selecci\u00f3n",
+        "report": {
+          "sha": "6658f00c61ba02fb4c1ea7a812ba833dc980a26ddba4b8c0be2e19be11c138aa",
+          "bytes": 1217
+        }
+      }
+    },
+    "outputs": {
+      "01_Muestra_v002.tiff": {
+        "sha": "021b27413cfce7eddc230d14f808e030c982e267e0ce14857edf6bfb090c7b1b",
+        "pixels": "4e3a076ba595a0fdb2795ba19d18e733490591affe16165ff2d5d5affbc1eee5",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "aadcc003e876bfbc943dc5626ffdb1d281a61f679e19a09473487378658cf528",
+        "time": "2026-12-16T06:52:09Z",
+        "verify": 0
+      },
+      "01_Muestra_v003.tiff": {
+        "sha": "021b27413cfce7eddc230d14f808e030c982e267e0ce14857edf6bfb090c7b1b",
+        "pixels": "4e3a076ba595a0fdb2795ba19d18e733490591affe16165ff2d5d5affbc1eee5",
+        "shape": [
+          960,
+          1440,
+          3
+        ],
+        "bits": 16,
+        "proof": "ae39e0304ed95e645b02e77cb5e90a9e834d27bdaa5d37b7beae76f2e8127df8",
+        "time": "2026-12-16T06:52:20Z",
+        "verify": 0
+      }
+    },
+    "source": {
+      "01_Muestra.dng": "bc159b9abc53bcb3b5c69820087648e330376f92619494c0f8bace9f9ade93a1",
+      "01_Muestra.png": "26396672ef7890d7465db60d398a9dd12e8cd49c1dfdb0bddd5fbe5728397610",
+      "02_Azul.TIF": "68101b0c39a02ea697fb44baeb3da1ffb5059f954714f160138c8494788e2cd8",
+      "03_da\u00f1ada.JPG": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "no imagen.txt": "80621acfc2e1ad03f113af3d2ea9e303140ed1c7317289142dd88b2ed73982bb",
+      "04.png": "26396672ef7890d7465db60d398a9dd12e8cd49c1dfdb0bddd5fbe5728397610",
+      "01_Muestra.tiff": "1daf82f62247f3a1d148c2d88b1828c9efa2d5f087d7059e98650aafe7afdea3"
+    }
+  },
+  "screens": {
+    "inicio": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "e2e3ed3804137a6a169d01c49976fc4b698a07d25ae975f4b522d8f826714da2",
+      "rust": "e2e3ed3804137a6a169d01c49976fc4b698a07d25ae975f4b522d8f826714da2",
+      "pixels": 0,
+      "bounds": null
+    },
+    "enfoque": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "cbca265f1592d6e18deda9c644be7ac1be20075b273552b9f4c3a82f23b46c7f",
+      "rust": "cbca265f1592d6e18deda9c644be7ac1be20075b273552b9f4c3a82f23b46c7f",
+      "pixels": 0,
+      "bounds": null
+    },
+    "real": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "4ebba4f43205f9d5cc67186d3dced9638f033417d3c28e342e835e3fd72ef8f7",
+      "rust": "0a0f12ebe7f12fb1570323acfd0a984177874e310f332adeb689f6a6da1ca6c4",
+      "pixels": 841,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "encuadre": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "1365af6db30b183bf3fbfb4d2fdcb2dbfde28cc1fe3ee7ba06f0902979d8badc",
+      "rust": "dfa9253f1aa6fb885ebda5bc4b233ae2125aff9a77d76c004c89fc45027c2bc6",
+      "pixels": 815,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "primero": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "673c494b33c3ca29a41c67dfccca9447fdfad7b0864ad7b7eb3c69cd2021dce1",
+      "rust": "2687b63660e011922adba462b4aabed21a97edd61039ca35d5719d2f19b9cad3",
+      "pixels": 806,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "segundo": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "1ae9a50d67aa5277152067fddda8e6c303de9d5dae7d62e170458121403a357d",
+      "rust": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "pixels": 809,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "soltar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "9acaee07d5b5937663af446d693ae82fcd6d418050313be95f3c48ddd8cb9612",
+      "rust": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "pixels": 804,
+      "bounds": [
+        1215,
+        881,
+        1399,
+        898
+      ]
+    },
+    "reposo": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "9acaee07d5b5937663af446d693ae82fcd6d418050313be95f3c48ddd8cb9612",
+      "rust": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "pixels": 804,
+      "bounds": [
+        1215,
+        881,
+        1399,
+        898
+      ]
+    },
+    "precision": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "3189f1b3bb350b7e7ad0ee56a4127413ee91de50ad6fccfdacfb38025fd9ae3f",
+      "rust": "994cf73ecfdfa2d910f706f1444592c6af18e6193a6871c9c84b8338b418761e",
+      "pixels": 804,
+      "bounds": [
+        1215,
+        881,
+        1399,
+        898
+      ]
+    },
+    "tercero": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "d174eae554984f1e6a0ec1ec04bd22a58d55000c9766741859255483a259a5ff",
+      "rust": "7bf52d4cebc840bc9628c4185c8ebc9ffe9ad41d97e80d01f4545dcbfa5974ea",
+      "pixels": 805,
+      "bounds": [
+        1215,
+        881,
+        1399,
+        898
+      ]
+    },
+    "cuarto": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "01218390fe87fe68adb3116c5fb1888aa4a3a9e8a005f4fd8ade76cc7bce860a",
+      "rust": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "pixels": 767,
+      "bounds": [
+        1215,
+        881,
+        1393,
+        898
+      ]
+    },
+    "liberar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "c04d7eb464438659ba6c159e686d56a45375b0c458a63ab67ff90de27f226da4",
+      "rust": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "pixels": 808,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "exacto": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "c04d7eb464438659ba6c159e686d56a45375b0c458a63ab67ff90de27f226da4",
+      "rust": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "pixels": 808,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "rueda": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "34541c9833459b836639458360b66ffd35c8ad6b4a963ab0f3e5b0fd57e75563",
+      "rust": "2fbd5148196e8cfccab492fe374a9c0eb248fcefe9a24df83ffbbeb66f3bac28",
+      "pixels": 814,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "ruido": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "190ba5a37f1c4827bfa9f7cbdd1ad936f77df950baff65baeab02a566838861e",
+      "rust": "c603e397e7f849d9b438f5dae71d9e196d2de266fe92674fc62861b439f40998",
+      "pixels": 814,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "cromatica": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "c0c9cebadb0424c3ea9e118db3f0c9b0931ef6766d7bea2a8e7d818321c40061",
+      "rust": "33fbc460a20fe5a95fea7f2962ef518daa04b145c68471adfdb95dbb8d734d46",
+      "pixels": 814,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "deshacer": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "c138f8069145a1246c73e1f0e017672308afe99311a8050ef9d03c9296224ce0",
+      "rust": "cfc8f3f9ea3b0d00f20474d05900632067e50f7dbe6a9fc8f5f46dfd51dd1d40",
+      "pixels": 814,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "rehacer": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "df865e0654d6aa7cc6bbc0184f63d5f0be3ffb0d7c4501ddc59411d712ad0383",
+      "rust": "fefc30b6a0d7dd2324b2ca8542fa1ba2b51b37219ff8332bf5b41376220a122a",
+      "pixels": 814,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "guardar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "4d41875ae6f8d4b8ab55e9a4d42518b61ac240ed3385895a6d879b79e0b0a189",
+      "rust": "2df1589bcb5a7784dce02d89f6f33f61b32b041d3267690f675afa6c1c2935a5",
+      "pixels": 814,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "cambiar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "a65916144f86d179ad941d21af01be49ec136e376ea39a33a6851d6c67a66670",
+      "rust": "88a10c6f3a7f2cfe706a42385fa84e95b7de7da3d4e136f089ef3e3a8fe8bfcd",
+      "pixels": 96,
+      "bounds": [
+        1386,
+        886,
+        1398,
+        895
+      ]
+    },
+    "volver": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "0ae61401c6d2a68429978b0ba5268a31df80196cd48eecaf5d5dde6d1095d484",
+      "rust": "af929bdb42be3de85ae003dfb734dc7371df70e690f2dee2779e3f3b47481ba0",
+      "pixels": 96,
+      "bounds": [
+        1386,
+        886,
+        1398,
+        895
+      ]
+    },
+    "final": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "db25739aafe2ec04ce2bbe075607cde0bd864df2f9f709a928d9fbc18eae5543",
+      "rust": "75894800796528239e7ec0d82e8da6a79f3f0e7efd90f8d121ba7c7acfd6ec8d",
+      "pixels": 96,
+      "bounds": [
+        1386,
+        886,
+        1398,
+        895
+      ]
+    }
+  },
+  "panels": {
+    "inicio": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "4d5f7629d1d5ac65832777a9fda0c1cb6cd9e940711f88d6d62d47700649d20a",
+      "rust": "4d5f7629d1d5ac65832777a9fda0c1cb6cd9e940711f88d6d62d47700649d20a",
+      "pixels": 0,
+      "bounds": null
+    },
+    "enfoque": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e25bdf6f9b74f82cdf7c692351eb5a2093656cf809b13f33e6458fe26786398a",
+      "rust": "e25bdf6f9b74f82cdf7c692351eb5a2093656cf809b13f33e6458fe26786398a",
+      "pixels": 0,
+      "bounds": null
+    },
+    "real": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e25bdf6f9b74f82cdf7c692351eb5a2093656cf809b13f33e6458fe26786398a",
+      "rust": "e25bdf6f9b74f82cdf7c692351eb5a2093656cf809b13f33e6458fe26786398a",
+      "pixels": 0,
+      "bounds": null
+    },
+    "encuadre": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e25bdf6f9b74f82cdf7c692351eb5a2093656cf809b13f33e6458fe26786398a",
+      "rust": "e25bdf6f9b74f82cdf7c692351eb5a2093656cf809b13f33e6458fe26786398a",
+      "pixels": 0,
+      "bounds": null
+    },
+    "primero": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "1eb2b4df553edeae0b0ef2ed2d55b9fed7846c2f0ebbbc19bf4f760bd8ae57b7",
+      "rust": "1eb2b4df553edeae0b0ef2ed2d55b9fed7846c2f0ebbbc19bf4f760bd8ae57b7",
+      "pixels": 0,
+      "bounds": null
+    },
+    "segundo": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "rust": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "pixels": 0,
+      "bounds": null
+    },
+    "soltar": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "rust": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "pixels": 0,
+      "bounds": null
+    },
+    "reposo": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "rust": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "pixels": 0,
+      "bounds": null
+    },
+    "precision": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "rust": "e41c643a88aa02483fb1ad273764615da515dfbd3b2a9b62add752fb8aace0cb",
+      "pixels": 0,
+      "bounds": null
+    },
+    "tercero": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "be5a3c91d9bf87476abe4a9fe6bf1fa7860692125314b71a115d98fe546cace5",
+      "rust": "be5a3c91d9bf87476abe4a9fe6bf1fa7860692125314b71a115d98fe546cace5",
+      "pixels": 0,
+      "bounds": null
+    },
+    "cuarto": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "rust": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "pixels": 0,
+      "bounds": null
+    },
+    "liberar": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "rust": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "pixels": 0,
+      "bounds": null
+    },
+    "exacto": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "rust": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "pixels": 0,
+      "bounds": null
+    },
+    "rueda": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "rust": "8e69537b31a4e594d68774387b010552f0b02adf766f48e22f1abc5d8d2d9400",
+      "pixels": 0,
+      "bounds": null
+    },
+    "ruido": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    },
+    "cromatica": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    },
+    "deshacer": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    },
+    "rehacer": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    },
+    "guardar": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    },
+    "cambiar": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "97eb09341c17eedf1cde8a7501b7e718980dd0c43c13f1de7323fbd894b72767",
+      "rust": "97eb09341c17eedf1cde8a7501b7e718980dd0c43c13f1de7323fbd894b72767",
+      "pixels": 0,
+      "bounds": null
+    },
+    "volver": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    },
+    "final": {
+      "dimensions": [
+        356,
+        154
+      ],
+      "python": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "rust": "9e73a5a11b91c39e8e63b76d1a433b70434fafacc6235437c337533a81e620c1",
+      "pixels": 0,
+      "bounds": null
+    }
+  },
+  "changes": {
+    "inicio": [],
+    "enfoque": [],
+    "real": [],
+    "encuadre": [],
+    "primero": [],
+    "segundo": [],
+    "soltar": [],
+    "reposo": [],
+    "precision": [],
+    "tercero": [],
+    "cuarto": [],
+    "liberar": [],
+    "exacto": [],
+    "rueda": [],
+    "ruido": [],
+    "cromatica": [],
+    "deshacer": [],
+    "rehacer": [],
+    "guardar": [],
+    "cambiar": [],
+    "volver": [],
+    "final": []
+  },
+  "edits": {
+    "inicio": {
+      "python": "7541422386ba6853ca3a510354e85149a2dc08cec150248c61a2c1b3bf244126",
+      "rust": "7541422386ba6853ca3a510354e85149a2dc08cec150248c61a2c1b3bf244126",
+      "fields": []
+    },
+    "enfoque": {
+      "python": "634eac7a550576ab1c6bae149cbc1d54c091e9e52696f71d1e4039a250e9411f",
+      "rust": "c7cade600ed733037d568d28af7de69198bb5775529ef1dadf6eb6e082fe20ff",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "real": {
+      "python": "634eac7a550576ab1c6bae149cbc1d54c091e9e52696f71d1e4039a250e9411f",
+      "rust": "c7cade600ed733037d568d28af7de69198bb5775529ef1dadf6eb6e082fe20ff",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "encuadre": {
+      "python": "634eac7a550576ab1c6bae149cbc1d54c091e9e52696f71d1e4039a250e9411f",
+      "rust": "c7cade600ed733037d568d28af7de69198bb5775529ef1dadf6eb6e082fe20ff",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "primero": {
+      "python": "e504b45ceb32fc9899eda08193929b42404e4a12f1de5f9fe4b76c8d8a809b51",
+      "rust": "2df44be449877752f061df70354ccc65e8563226c96b2852c1d4a7d9fbd8c843",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "segundo": {
+      "python": "f051d71105174b8ac7a3598627035cfc34e1b0028960bc2eed36b625fbf36cc5",
+      "rust": "e2347bf30b7499e2b9daa94c572c53035417855379f52089928e707604682304",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "soltar": {
+      "python": "f051d71105174b8ac7a3598627035cfc34e1b0028960bc2eed36b625fbf36cc5",
+      "rust": "e2347bf30b7499e2b9daa94c572c53035417855379f52089928e707604682304",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "reposo": {
+      "python": "f051d71105174b8ac7a3598627035cfc34e1b0028960bc2eed36b625fbf36cc5",
+      "rust": "e2347bf30b7499e2b9daa94c572c53035417855379f52089928e707604682304",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "precision": {
+      "python": "f051d71105174b8ac7a3598627035cfc34e1b0028960bc2eed36b625fbf36cc5",
+      "rust": "e2347bf30b7499e2b9daa94c572c53035417855379f52089928e707604682304",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "tercero": {
+      "python": "3f272e928f780fc00b71bee90438dd80fc7309ff139d03d2cb1fb3ce07fcda04",
+      "rust": "654c6d3888f1a6746e13c639ea8d8a1f4bd8cde64a2839403cc3771ee11aa322",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "cuarto": {
+      "python": "a619e0061747bfac8cc569a9d09bc8855058f6a319df20c44d5643f98bcd313d",
+      "rust": "ff285ff848f56a0fa3c6b93637ea02e485f0933cc21e7571a928eb7731138baf",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "liberar": {
+      "python": "a619e0061747bfac8cc569a9d09bc8855058f6a319df20c44d5643f98bcd313d",
+      "rust": "ff285ff848f56a0fa3c6b93637ea02e485f0933cc21e7571a928eb7731138baf",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "exacto": {
+      "python": "a619e0061747bfac8cc569a9d09bc8855058f6a319df20c44d5643f98bcd313d",
+      "rust": "ff285ff848f56a0fa3c6b93637ea02e485f0933cc21e7571a928eb7731138baf",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "rueda": {
+      "python": "a619e0061747bfac8cc569a9d09bc8855058f6a319df20c44d5643f98bcd313d",
+      "rust": "ff285ff848f56a0fa3c6b93637ea02e485f0933cc21e7571a928eb7731138baf",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "ruido": {
+      "python": "ea52f84cdf2096fbf022f40f319694fe094a5af255c072c897f61626a93db1b8",
+      "rust": "48fbe9e517c6888445e91ff36fbcab30179b16030903aa29aa559e2f1193872d",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "cromatica": {
+      "python": "608c25ee8d596230b65beb67cf8cb4d055e37335fd04f308d5033be9427cf6c9",
+      "rust": "f89797c2040088d1835a5120a34fb3f3bc47896d1931ae8f9b04f387548c7350",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "deshacer": {
+      "python": "ef7ef433dc5ab15452828994063de6fa3de89d1784a86d618f7cd13b40ecb2cc",
+      "rust": "8fa4bdeb0a33594c4d5c3314405360e26874c9082bdbe42dcb8715986a6e72e7",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "rehacer": {
+      "python": "58e4f761dd1015d5db1693d0b3727aa30d7ba4451d68469f122f51b6bb8101a2",
+      "rust": "3217107bed10ec61ea9ec6b227c39607914bff10ff3d30015c057d345ed2f8a1",
+      "fields": [
+        ".updated_at"
+      ]
+    },
+    "guardar": {
+      "python": "75d124f91e62fc221dfe6c3ffc9f5525014f53710c8a34b1068c3642449ce8f3",
+      "rust": "4c0a38eb85e492aa3c1d8a4e3c71716e5b19d09a47c87c617bf6e5543e93e9ad",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "cambiar": {
+      "python": "75d124f91e62fc221dfe6c3ffc9f5525014f53710c8a34b1068c3642449ce8f3",
+      "rust": "4c0a38eb85e492aa3c1d8a4e3c71716e5b19d09a47c87c617bf6e5543e93e9ad",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "volver": {
+      "python": "75d124f91e62fc221dfe6c3ffc9f5525014f53710c8a34b1068c3642449ce8f3",
+      "rust": "4c0a38eb85e492aa3c1d8a4e3c71716e5b19d09a47c87c617bf6e5543e93e9ad",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".updated_at"
+      ]
+    },
+    "final": {
+      "python": "160931cca40a2cacb564a0d9895240febc96538967edb70447a6a9bb7395aa73",
+      "rust": "668918a24cd71810fe08ade8f8eba1f4e64141d552d45acb4422e90f86f2076a",
+      "fields": [
+        ".outputs[0].rendered_at",
+        ".outputs[1].rendered_at",
+        ".updated_at"
+      ]
+    }
+  },
+  "proof_fields": {
+    "01_Muestra_v002.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ],
+    "01_Muestra_v003.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value"
+    ]
+  },
+  "tiffs": {
+    "01_Muestra_v002.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    },
+    "01_Muestra_v003.tiff": {
+      "count": 0,
+      "max": 0,
+      "equal": true
+    }
+  },
+  "elapsed": {
+    "inicio": [
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: -- ms"
+    ],
+    "enfoque": [
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: -- ms"
+    ],
+    "real": [
+      "Ultimo ajuste: -- ms",
+      "Ultimo ajuste: 181 ms",
+      "Ultimo ajuste: -- ms"
+    ],
+    "encuadre": [
+      "Ultimo ajuste: 220 ms",
+      "Ultimo ajuste: 68 ms",
+      "Ultimo ajuste: 68 ms"
+    ],
+    "primero": [
+      "Ultimo ajuste: 276 ms",
+      "Ultimo ajuste: 49 ms",
+      "Ultimo ajuste: 49 ms"
+    ],
+    "segundo": [
+      "Ultimo ajuste: 249 ms",
+      "Ultimo ajuste: 52 ms",
+      "Ultimo ajuste: 52 ms"
+    ],
+    "soltar": [
+      "Ultimo ajuste: 234 ms",
+      "Ultimo ajuste: 52 ms",
+      "Ultimo ajuste: 52 ms"
+    ],
+    "reposo": [
+      "Ultimo ajuste: 234 ms",
+      "Ultimo ajuste: 52 ms",
+      "Ultimo ajuste: 52 ms"
+    ],
+    "precision": [
+      "Ultimo ajuste: 234 ms",
+      "Ultimo ajuste: 52 ms",
+      "Ultimo ajuste: 52 ms"
+    ],
+    "tercero": [
+      "Ultimo ajuste: 272 ms",
+      "Ultimo ajuste: 44 ms",
+      "Ultimo ajuste: 44 ms"
+    ],
+    "cuarto": [
+      "Ultimo ajuste: 296 ms",
+      "Ultimo ajuste: 46 ms",
+      "Ultimo ajuste: 46 ms"
+    ],
+    "liberar": [
+      "Ultimo ajuste: 181 ms",
+      "Ultimo ajuste: 46 ms",
+      "Ultimo ajuste: 46 ms"
+    ],
+    "exacto": [
+      "Ultimo ajuste: 181 ms",
+      "Ultimo ajuste: 46 ms",
+      "Ultimo ajuste: 46 ms"
+    ],
+    "rueda": [
+      "Ultimo ajuste: 203 ms",
+      "Ultimo ajuste: 20 ms",
+      "Ultimo ajuste: 20 ms"
+    ],
+    "ruido": [
+      "Ultimo ajuste: 203 ms",
+      "Ultimo ajuste: 20 ms",
+      "Ultimo ajuste: 20 ms"
+    ],
+    "cromatica": [
+      "Ultimo ajuste: 203 ms",
+      "Ultimo ajuste: 20 ms",
+      "Ultimo ajuste: 20 ms"
+    ],
+    "deshacer": [
+      "Ultimo ajuste: 203 ms",
+      "Ultimo ajuste: 20 ms",
+      "Ultimo ajuste: 20 ms"
+    ],
+    "rehacer": [
+      "Ultimo ajuste: 203 ms",
+      "Ultimo ajuste: 20 ms",
+      "Ultimo ajuste: 20 ms"
+    ],
+    "guardar": [
+      "Ultimo ajuste: 203 ms",
+      "Ultimo ajuste: 20 ms",
+      "Ultimo ajuste: 20 ms"
+    ],
+    "cambiar": [
+      "Ultimo ajuste: 80 ms",
+      "Ultimo ajuste: 23 ms",
+      "Ultimo ajuste: 23 ms"
+    ],
+    "volver": [
+      "Ultimo ajuste: 80 ms",
+      "Ultimo ajuste: 23 ms",
+      "Ultimo ajuste: 23 ms"
+    ],
+    "final": [
+      "Ultimo ajuste: 80 ms",
+      "Ultimo ajuste: 23 ms",
+      "Ultimo ajuste: 23 ms"
+    ]
+  },
+  "aligned": {
+    "inicio": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "e2e3ed3804137a6a169d01c49976fc4b698a07d25ae975f4b522d8f826714da2",
+      "rust": "e2e3ed3804137a6a169d01c49976fc4b698a07d25ae975f4b522d8f826714da2",
+      "pixels": 0,
+      "bounds": null
+    },
+    "enfoque": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "cbca265f1592d6e18deda9c644be7ac1be20075b273552b9f4c3a82f23b46c7f",
+      "rust": "cbca265f1592d6e18deda9c644be7ac1be20075b273552b9f4c3a82f23b46c7f",
+      "pixels": 0,
+      "bounds": null
+    },
+    "real": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "4ebba4f43205f9d5cc67186d3dced9638f033417d3c28e342e835e3fd72ef8f7",
+      "rust": "0a0f12ebe7f12fb1570323acfd0a984177874e310f332adeb689f6a6da1ca6c4",
+      "pixels": 841,
+      "bounds": [
+        1215,
+        881,
+        1398,
+        898
+      ]
+    },
+    "encuadre": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "dfa9253f1aa6fb885ebda5bc4b233ae2125aff9a77d76c004c89fc45027c2bc6",
+      "rust": "dfa9253f1aa6fb885ebda5bc4b233ae2125aff9a77d76c004c89fc45027c2bc6",
+      "pixels": 0,
+      "bounds": null
+    },
+    "primero": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "2687b63660e011922adba462b4aabed21a97edd61039ca35d5719d2f19b9cad3",
+      "rust": "2687b63660e011922adba462b4aabed21a97edd61039ca35d5719d2f19b9cad3",
+      "pixels": 0,
+      "bounds": null
+    },
+    "segundo": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "rust": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "pixels": 0,
+      "bounds": null
+    },
+    "soltar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "rust": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "pixels": 0,
+      "bounds": null
+    },
+    "reposo": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "rust": "9702d5c052b050d4df5a4ce4445ba7c39eb7331e728a82b9f9708c398d5dc5f0",
+      "pixels": 0,
+      "bounds": null
+    },
+    "precision": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "994cf73ecfdfa2d910f706f1444592c6af18e6193a6871c9c84b8338b418761e",
+      "rust": "994cf73ecfdfa2d910f706f1444592c6af18e6193a6871c9c84b8338b418761e",
+      "pixels": 0,
+      "bounds": null
+    },
+    "tercero": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "7bf52d4cebc840bc9628c4185c8ebc9ffe9ad41d97e80d01f4545dcbfa5974ea",
+      "rust": "7bf52d4cebc840bc9628c4185c8ebc9ffe9ad41d97e80d01f4545dcbfa5974ea",
+      "pixels": 0,
+      "bounds": null
+    },
+    "cuarto": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "rust": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "pixels": 0,
+      "bounds": null
+    },
+    "liberar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "rust": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "pixels": 0,
+      "bounds": null
+    },
+    "exacto": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "rust": "fc69275b8867230bec3f1ddb671119b6a9e7f5511663e56714cd11222d0f0b4b",
+      "pixels": 0,
+      "bounds": null
+    },
+    "rueda": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "2fbd5148196e8cfccab492fe374a9c0eb248fcefe9a24df83ffbbeb66f3bac28",
+      "rust": "2fbd5148196e8cfccab492fe374a9c0eb248fcefe9a24df83ffbbeb66f3bac28",
+      "pixels": 0,
+      "bounds": null
+    },
+    "ruido": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "c603e397e7f849d9b438f5dae71d9e196d2de266fe92674fc62861b439f40998",
+      "rust": "c603e397e7f849d9b438f5dae71d9e196d2de266fe92674fc62861b439f40998",
+      "pixels": 0,
+      "bounds": null
+    },
+    "cromatica": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "33fbc460a20fe5a95fea7f2962ef518daa04b145c68471adfdb95dbb8d734d46",
+      "rust": "33fbc460a20fe5a95fea7f2962ef518daa04b145c68471adfdb95dbb8d734d46",
+      "pixels": 0,
+      "bounds": null
+    },
+    "deshacer": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "cfc8f3f9ea3b0d00f20474d05900632067e50f7dbe6a9fc8f5f46dfd51dd1d40",
+      "rust": "cfc8f3f9ea3b0d00f20474d05900632067e50f7dbe6a9fc8f5f46dfd51dd1d40",
+      "pixels": 0,
+      "bounds": null
+    },
+    "rehacer": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "fefc30b6a0d7dd2324b2ca8542fa1ba2b51b37219ff8332bf5b41376220a122a",
+      "rust": "fefc30b6a0d7dd2324b2ca8542fa1ba2b51b37219ff8332bf5b41376220a122a",
+      "pixels": 0,
+      "bounds": null
+    },
+    "guardar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "2df1589bcb5a7784dce02d89f6f33f61b32b041d3267690f675afa6c1c2935a5",
+      "rust": "2df1589bcb5a7784dce02d89f6f33f61b32b041d3267690f675afa6c1c2935a5",
+      "pixels": 0,
+      "bounds": null
+    },
+    "cambiar": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "88a10c6f3a7f2cfe706a42385fa84e95b7de7da3d4e136f089ef3e3a8fe8bfcd",
+      "rust": "88a10c6f3a7f2cfe706a42385fa84e95b7de7da3d4e136f089ef3e3a8fe8bfcd",
+      "pixels": 0,
+      "bounds": null
+    },
+    "volver": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "af929bdb42be3de85ae003dfb734dc7371df70e690f2dee2779e3f3b47481ba0",
+      "rust": "af929bdb42be3de85ae003dfb734dc7371df70e690f2dee2779e3f3b47481ba0",
+      "pixels": 0,
+      "bounds": null
+    },
+    "final": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "python": "75894800796528239e7ec0d82e8da6a79f3f0e7efd90f8d121ba7c7acfd6ec8d",
+      "rust": "75894800796528239e7ec0d82e8da6a79f3f0e7efd90f8d121ba7c7acfd6ec8d",
+      "pixels": 0,
+      "bounds": null
+    }
+  }
+}

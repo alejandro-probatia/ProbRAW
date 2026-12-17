@@ -1,0 +1,44 @@
+{
+  "cli": "80592c642a6c1e364addb4e70d7c41af2db60ad2f312d31f9e0b183676d984df",
+  "desktop": "470db0c90501e87a556cb0c1ca7f2f1231352d45bd9497c336bcc822ad002593",
+  "tests": {
+    "rust/revelado/independent.py": {
+      "exit": 0,
+      "stdout": [
+        "Standalone checks passed with 8 pinned libraries and 23 command switches"
+      ]
+    },
+    "rust/desktop/tests/verify.py": {
+      "exit": 0,
+      "stdout": [
+        "ramp (16, 24, 3) all 4 files matched byte for byte",
+        "synthetic (480, 720, 3) all 4 files matched byte for byte",
+        "odd-width (15, 23, 3) all 4 files matched byte for byte",
+        "nef (5520, 8288, 3) all 4 files matched byte for byte",
+        "png (15, 23, 3) all 4 files matched byte for byte",
+        "zip (15, 23, 3) all 4 files matched byte for byte",
+        "lzw (15, 23, 3) all 4 files matched byte for byte",
+        "zstd (15, 23, 3) all 4 files matched byte for byte",
+        "ramp-wb (16, 24, 3) all 4 files matched byte for byte",
+        "nef-wb (5520, 8288, 3) all 4 files matched byte for byte"
+      ]
+    },
+    "rust/desktop/tests/inspector.py": {
+      "exit": 0,
+      "stdout": [
+        "Inspector: 5 reports matched, including valid and mismatched TIFF, navigation and read-only inputs"
+      ]
+    },
+    "rust/desktop/tests/sessions.py": {
+      "exit": 0,
+      "stdout": [
+        "new exact saved session, queue and profiles preserved",
+        "current exact saved session, queue and profiles preserved",
+        "legacy exact saved session, queue and profiles preserved",
+        "paths exact saved session, queue and profiles preserved",
+        "sidecar exact saved session, queue and profiles preserved",
+        "controls exact saved session, queue and profiles preserved"
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProbRAW · Cobertura funcional</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d37;background:#f5f7f6;font:16px/1.53 system-ui,sans-serif}
+main,header>div{max-width:1220px;margin:auto;padding:28px 4%}header{background:#102e36;color:#fff;border-top:6px solid #2cb8a4}
+h1,h2{letter-spacing:-.03em;line-height:1.12}h1{font-size:clamp(2rem,4vw,3rem);margin:.4em 0}h2{font-size:1.65rem;margin:1.25em 0 .45em}
+header p{max-width:840px;color:#dce7e7}header small{color:#74ecd0}a{color:#08685e;text-underline-offset:3px}nav a{color:white;display:inline-block;margin:5px 25px 5px 0}
+summary{cursor:pointer;color:#11655c;font-weight:650}small{display:block;color:#476174;font-weight:650;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+article{background:white;border:1px solid #cedbd8;padding:17px;border-radius:8px}article strong{font-size:1.65rem;display:block;margin:4px 0}p{max-width:93ch}
+.scroll{overflow:auto;max-height:68vh;border:1px solid #d5dddd;border-radius:8px;background:white}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;text-align:left}td,th{padding:12px;vertical-align:top;border-bottom:1px solid #dfe7e7}th{font-weight:620}thead th,tfoot th,tfoot td{background:#e3eeec;color:#164e4a}thead th{position:sticky;top:0;z-index:1}
+tbody tr:hover{background:#f2faf7}#groups td:nth-child(3){width:34%}#groups th{min-width:160px}#groups small{margin-bottom:5px}
+fieldset{display:flex;flex-wrap:wrap;gap:12px;align-items:end;border:0;padding:0;margin:18px 0}label{font-size:13px;font-weight:630;display:grid;gap:4px}
+select,input,button{padding:10px;border:1px solid #aec1c1;border-radius:6px;background:white;color:#163943;font:15px system-ui}
+button{color:white;background:#0b655b;border-color:#0b655b;cursor:pointer}output{color:#2d5a5a;font-size:14px;padding:8px 0;display:block}code{overflow-wrap:anywhere}
+#totals{text-align:right}#totals th:first-child{text-align:left}#details{min-width:780px}#details td:nth-child(3){width:48%}
+.note{border-left:4px solid #c07a20;padding:10px 15px;background:#fff8eb}.pending{color:#973b09;font-weight:630}
+@media print{fieldset,nav,output,button{display:none}.scroll{max-height:none;overflow:visible}#details{min-width:0}table{font-size:9pt}tr{break-inside:avoid}thead th{position:static}header{color:black;background:white}header p{color:black}}
+</style>
+<header><div>
+<small>ProbRAW 0.4.4 · 16 dic 2026 · Migración a Rust</small>
+<h1>Qué falta por comprobar</h1>
+<p>Windows x64 y Ubuntu 22.04 en WSL2. Las pruebas de los paquetes actuales cubren consola e interfaz sin delegación en Python. El cierre exige resolver las diferencias y repetir los recorridos en los equipos de destino, incluido macOS.</p>
+<nav><a href="#manual">34 grupos de uso</a><a href="#tecnico">Inventario técnico</a><a href="#filtro">Buscar una entrada</a><a href="../recuperacion/RESULTADO.md">Última entrega ↗</a></nav>
+</div></header>
+<main>
+<section class="cards">
+<article><small>Consola · por sistema</small><strong>87 de 91</strong>Coincidencias completas. Códigos de salida y errores coinciden en los 91.</article>
+<article><small>Interfaz · dos sistemas</small><strong>72 de 72</strong>Vistas estabilizadas de las tres pestañas. Hay diferencias al interactuar.</article>
+<article><small>Lotes · por sistema</small><strong>128 TIFF</strong>Archivos idénticos y 64 firmas verificadas. Con reloj común coinciden los 24 lotes.</article>
+<article><small>Lotes · reloj real</small><strong>0 y 14 de 24</strong>Coincidencias completas en Windows y Ubuntu, respectivamente. Cambian fechas, firmas y avisos.</article>
+</section>
+<p><b>Al reabrir la sesión</b> se recuperan los 26 controles en 14 pasos por sistema. Coinciden los tres TIFF y los tres informes de prueba por plataforma. Las ventanas coinciden en 10 de las 28 observaciones de este recorrido. Las cifras de lotes proceden de la <a href="../paralelismo/RESULTADO.md">serie anterior de revelado simultáneo</a>.</p>
+<p class="note"><b>Las cifras miden ensayos distintos.</b> Una prueba puede cubrir varias funciones y una función puede necesitar más de una prueba. La equivalencia estricta sigue abierta. Ninguna diferencia se da por aceptada.</p>
+<h2 id="manual">Los 34 grupos del manual</h2>
+<p>La primera columna enlaza al manual. La última abre la evidencia disponible, que puede corresponder a una revisión anterior. La tarea propuesta indica qué conviene verificar para cerrar el grupo. La clasificación indica el motivo principal de la revisión.</p>
+<fieldset>
+<label>Buscar un recorrido<input type="search" id="query" placeholder="Sesión, ICC, RAW…"></label>
+<label>Motivo<select id="kind"><option value="">Todos los motivos</option><option>Diferencia</option><option>Ampliar</option><option>Entorno</option><option>Documentación</option></select></label>
+<button id="all" type="button">Restablecer</button><output id="count" aria-live="polite"></output>
+</fieldset>
+<div class="scroll"><table id="groups"><thead><tr><th>Grupo</th><th>Qué se ha comprobado</th><th>Qué falta</th><th>Pruebas</th></tr></thead><tbody>%%GROUPS%%</tbody></table></div>
+<h2 id="tecnico">Qué contabiliza Rust Anything</h2>
+<p>El inventario de la revisión de lotes y el ensayo independiente de 84 casos corresponden a la misma referencia Python. La comprobación local deja 1.213 entradas pendientes en Windows y 1.215 en Ubuntu. El ensayo aislado de 84 casos acredita otras 76 y 69, respectivamente. El cruce por identificador descuenta solo las entradas nuevas. Este cálculo mantiene separadas ambas grabaciones y conserva el resultado oficial de la comprobación local.</p>
+<div class="scroll"><table id="totals"><thead><tr><th>Tipo de entrada</th><th>Total</th><th>Pendiente en Windows</th><th>Pendiente en Ubuntu</th></tr></thead><tbody>%%TOTALS%%</tbody><tfoot><tr><th>Tras el cruce</th><td>1.306</td><td>1.137</td><td>1.146</td></tr></tfoot></table></div>
+<p>Hay 163 entradas de mantenimiento y empaquetado en cada columna pendiente. Los símbolos de Python incluyen funciones, constantes y campos. También existen ensayos directos que el inventario no enlaza. Por ejemplo, hay pruebas de <code>batch-develop</code> aunque siga figurando como pendiente.</p>
+<h2 id="filtro">Consulta por identificador</h2>
+<p>«Automático» y «Vinculado» proceden de las grabaciones locales. «Ensayo aislado» añade una prueba externa a ese conjunto. «Pendiente» significa que falta una correspondencia en estas dos series. Se puede consultar la entrada exacta de Python, incluidos argumentos y errores.</p>
+<fieldset>
+<label>Nombre o mensaje<input type="search" id="needle" placeholder="batch-develop, perfil…"></label>
+<label>Tipo<select id="family"><option value="">Todos</option><option>Comandos</option><option>Argumentos</option><option>Variables de entorno</option><option>Rutas de error</option><option>Símbolos de Python</option></select></label>
+<label>Ámbito<select id="area"><option value="">Todos</option><option>Aplicación</option><option>Auxiliares</option><option>Entorno</option></select></label>
+<label>Prueba<select id="where"><option value="either">Pendiente en algún sistema</option><option value="win">Pendiente en Windows</option><option value="linux">Pendiente en Ubuntu</option><option value="diff">Solo pendiente en Ubuntu</option><option value="extra">Vínculo adicional</option><option value="all">Todo el inventario</option></select></label>
+<button id="reset" type="button">Restablecer</button>
+</fieldset>
+<output id="number" aria-live="polite"></output>
+<div class="scroll"><table id="details"><thead><tr><th>Tipo</th><th>Ámbito</th><th>Identificador de Rust Anything</th><th>Windows</th><th>Ubuntu</th></tr></thead><tbody id="data"></tbody></table></div>
+<p><a href="../paralelismo/results/windows/resultado.json">Resultado de Windows</a> · <a href="../paralelismo/results/linux/resultado.json">Resultado de Ubuntu</a> · <a href="../HANDOFF.md">Registro de incidencias</a></p>
+</main>
+<script>
+"use strict";
+const entries=%%DATA%%;
+const el=id=>document.getElementById(id);
+const lower=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function groups(){
+ const rows=Array.from(el("groups").tBodies[0].rows);
+ const q=lower(el("query").value.trim()),k=el("kind").value;
+ let count=0;
+ for(const row of rows){
+   row.hidden=!(lower(row.textContent).includes(q)&&(!k||row.dataset.kind===k));
+   if(!row.hidden) count++;
+ }
+ el("count").textContent=count+" de "+rows.length+" grupos";
+}
+function inventory(){
+ const q=lower(el("needle").value.trim()),type=el("family").value,area=el("area").value;
+ const out=document.createDocumentFragment();
+ let count=0;
+ for(const line of entries){
+   const [f,d,key,w,l]=line;
+   const win=w==="Pendiente",linux=l==="Pendiente";
+   const options={either:win||linux,win,linux,diff:linux&&!win,extra:[w,l].includes("Ensayo aislado"),all:true};
+   if(!options[el("where").value]||(type&&type!==f)||(area&&area!==d)||!lower(key).includes(q))continue;
+   const tr=document.createElement("tr");
+   line.forEach((value,i)=>{
+      const cell=tr.insertCell();
+      const text=i===2?cell.appendChild(document.createElement("code")):cell;
+      text.textContent=value;
+      if(value==="Pendiente")cell.className="pending";
+   });
+   count++;
+   out.appendChild(tr);
+ }
+ el("data").replaceChildren(out);
+ el("number").textContent=count+" de "+entries.length+" entradas";
+ el("details").parentElement.scrollTop=0;
+}
+function setup(ids,reset,show){
+ for(const id of ids) el(id).addEventListener("input",show);
+ el(reset).onclick=()=>{for(const id of ids){const input=el(id);if(input.tagName==="SELECT")input.selectedIndex=0;else input.value=""}show()};
+ show();
+}
+setup(["query","kind"],"all",groups);
+setup(["needle","family","area","where"],"reset",inventory);
+</script>
+</html>

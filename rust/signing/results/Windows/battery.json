@@ -1,0 +1,114 @@
+{
+  "platform": "Windows",
+  "python": "3.12.4",
+  "cli_sha256": "150e839805a0a74d3c671522eea164b255d9f5468cc096f73ceac3dbc35ce451",
+  "desktop_sha256": "2135c658f01c3a87946ea9d7240a3cdc9098a6d7bc7d49d55ceb120ad157d55d",
+  "tests": {
+    "cli": {
+      "script": "fixtures/check_native.py",
+      "script_sha256": "059b8a606f9221dd37ce07d4056802c326e2dd729050faa55736a267743a17ce",
+      "exit": 0,
+      "log_sha256": "5a6902474cf72f7548995f19474e6d2eb79915a675b5a491a1125c46bcdf51eb",
+      "seconds": 16.78
+    },
+    "args": {
+      "script": "fixtures/check_usage.py",
+      "script_sha256": "e183e94abe1f956452c6eb914b1796f9a81d104eeea4e1583744d2d4dadf540a",
+      "exit": 0,
+      "log_sha256": "78109cc63afbbda8f123ac6d76b77957220013ce32d331265d520f4aa61f31fb",
+      "seconds": 11.94
+    },
+    "raster": {
+      "script": "fixtures/check_formats.py",
+      "script_sha256": "fbe852c8f52e8aab840bd297f79d0bedad92e6c1806cad5bfff745ba65e0ea2c",
+      "exit": 0,
+      "log_sha256": "6d90f7580f4602bf210b509960422a20d35617eecc06d9874de4ea3c3e393007",
+      "seconds": 10.84
+    },
+    "batch": {
+      "script": "fixtures/check_batch.py",
+      "script_sha256": "5ba27cdbf47102db9fd8ba3ea1a61858ace7d7d939ca418651e535eb020d6a79",
+      "exit": 0,
+      "log_sha256": "a2c4b46aabf2595a082ab93f7db5250a6f766086a051e6e29d9f13f3bd21432a",
+      "seconds": 7.97,
+      "cases": 9
+    },
+    "builder": {
+      "script": "fixtures/builder_verify.py",
+      "script_sha256": "1ae8c92e0947f565742fad4cf95e8be6dc90d95b641705ca387a47d940b69a6f",
+      "exit": 0,
+      "log_sha256": "aa17eee25a0f628e56f22850cc731d8a357ebc35c6ccf9df519c38ac89154241",
+      "seconds": 47.94,
+      "cases": 11
+    },
+    "icc": {
+      "script": "fixtures/profile_check.py",
+      "script_sha256": "9ff5443b4f44e515ecb8997b3a8de971d8955a4eb7dc1787c9eb260f3db6674c",
+      "exit": 0,
+      "log_sha256": "ca1ccfd3dd0424df322d2be121727baee1c346a4410a5ba4618ba90988ca9531",
+      "seconds": 6.34
+    },
+    "proof": {
+      "script": "fixtures/proof_verify.py",
+      "script_sha256": "e2e30d9cbd9c236d9a41cc4534248a1f54d7614dfd2c9aa13c49cc1067d21605",
+      "exit": 0,
+      "log_sha256": "b9ff77401b5388d7f671ed921f53132e94dd2383d58d766ff06a197363fd3b61",
+      "seconds": 8.16
+    },
+    "c2pa": {
+      "script": "fixtures/c2pa_verify.py",
+      "script_sha256": "202dd2614ea7ed238bd78b16da5bd447ede991029b388195b07c765ad9f1f9a1",
+      "exit": 0,
+      "log_sha256": "ac4f8ca0f30de2771ac98278130ce9c8f0559a69a0e953186b85d6d0861753cc",
+      "seconds": 4.98,
+      "comparisons": 23,
+      "sdk_missing": false
+    },
+    "metadata": {
+      "script": "fixtures/metadata_verify.py",
+      "script_sha256": "7f9c2a52527abe75130860ed12118ddd23b47f49ae2d433974ac596f94bc46e3",
+      "exit": 0,
+      "log_sha256": "962652eb34d35de21d41b26ef51a2259d60af4df77f6ea0437a039bbf6f5946a",
+      "seconds": 19.09,
+      "delegated": 1,
+      "lines": 37
+    },
+    "sessions": {
+      "script": "desktop/tests/sessions.py",
+      "script_sha256": "a66bf4685b63f0d721d8be81e38601216955ebe440065885c09a97886ea9c5d6",
+      "exit": 0,
+      "log_sha256": "69edefd91687f58c3ea236b62bf620912db191d24b9bfee896c0f5970baeaef6",
+      "seconds": 6.31,
+      "cases": 6
+    },
+    "inspector": {
+      "script": "desktop/tests/inspector.py",
+      "script_sha256": "677018b3bf2e5f6ab3f697326621e7b81ac1c492c5ab18c28f81d2edc28073ac",
+      "exit": 0,
+      "log_sha256": "8557ce1384176efef939547a4af35507797c2df40b4e50768ad26aad4f14824f",
+      "seconds": 5.19
+    },
+    "nef": {
+      "script": "fixtures/check_nef.py",
+      "script_sha256": "0dc9692721520e3518b5e982d27f30d6759dd05dcb0d50722a9bdde9c1de10a9",
+      "exit": 0,
+      "log_sha256": "94e09abbf6f15187125587e040a042950ffc316fc44fa4412e87ad94488f6c1c",
+      "seconds": 34.97
+    },
+    "desktop": {
+      "script": "desktop/tests/verify.py",
+      "script_sha256": "53cb171ee5b047695db73ebe375787d1ac3941b8281dcd798262843df3df7e67",
+      "exit": 1,
+      "log_sha256": "e8d9bdd650be780d860ed92e07b7d323134270cbb45a0acd308cff9d9c40c236",
+      "seconds": 171.2,
+      "groups": 9
+    },
+    "switches": {
+      "script": "fixtures/check_release.py",
+      "script_sha256": "431ed7df364cd291494a4d71bccda203c291442ec02446742d45acb090dc8bf8",
+      "exit": 0,
+      "log_sha256": "0a2993b697a7fbc9a76d9cea0253e0b0350416aaa8921a9dfd169a2c2e4731c9",
+      "seconds": 68.67
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "attempts": [
+    "parallel AssertionError 434 ('parallel', 'python', 2, b\"See the installation guide for more information: https://www.colour-science.org/installation-guide/\\r\\n  warn(*args, **kwargs)\\r\\nERROR: [Errno 13] Permission denied: 'render\\\\\\\\_profiles\\\\\\\\sRGB.icm'\\r\\n\")",
+    "parallel AssertionError 434 ('parallel', 'python', 2, b'ormation: https://www.colour-science.org/installation-guide/\\r\\n  warn(*args, **kwargs)\\r\\nERROR: [WinError 32] El proceso no tiene acceso al archivo porque est\\xc3\\xa1 siendo utilizado por otro proceso\\r\\n')",
+    "parallel AssertionError 434 ('parallel', 'python', 2, b'ormation: https://www.colour-science.org/installation-guide/\\r\\n  warn(*args, **kwargs)\\r\\nERROR: [WinError 32] El proceso no tiene acceso al archivo porque est\\xc3\\xa1 siendo utilizado por otro proceso\\r\\n')",
+    "parallel AssertionError 434 ('parallel', 'python', 2, b'ormation: https://www.colour-science.org/installation-guide/\\r\\n  warn(*args, **kwargs)\\r\\nERROR: [WinError 32] El proceso no tiene acceso al archivo porque est\\xc3\\xa1 siendo utilizado por otro proceso\\r\\n')",
+    "parallel 0 2 ['stdout', 'stderr', 'render/a.tiff', 'render/a.tiff.probraw.proof.json', 'render/b.tiff', 'render/b.tiff.probraw.proof.json', 'render/batch_manifest.json']"
+  ],
+  "repeat": {
+    "platform": "Windows",
+    "python": "3.12.4",
+    "cli_sha256": "be0a54fec32afbf0ed89258ada407f6996aaee77fba192206f8676efd3ea743d",
+    "desktop_sha256": "980a2a588b1c0e962a469522770e2b2cddf843995055f7e0f0c28b9632764ba9",
+    "cases": {
+      "parallel": {
+        "rust": {
+          "exit": 0,
+          "stdout": "5fe9f4273f299148b75b4cb39d562c24e11a65cf294ac356037786583e5b0617",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "outputs": {
+            "render": "dir",
+            "render/_linear_audit": "dir",
+            "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_linear_audit/b.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_profiles": "dir",
+            "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "render/a.tiff": "8bfe00e417c27cef0cdd62257b860d87655dcbe6f571a635f51b0d7090cc45f2",
+            "render/a.tiff.probraw.proof.json": "af0ab757e4288dfba1ba7749a40025e1dcca7b3a3156ed5c04d555b11fd32176",
+            "render/b.tiff": "98559b5612e54cb85b647e753c41b2518e7579a6a41b6a2f4ffddbcd7c048a42",
+            "render/b.tiff.probraw.proof.json": "440bef43d521b0ce1a836930c521b9caa2c088422628c889b96a7d174580f941",
+            "render/batch_manifest.json": "d95dce74655417b53d0dd65f6d0cc6f5bff0d5e44bdac696aa8fca50d73c1507"
+          }
+        },
+        "python": {
+          "exit": 0,
+          "stdout": "a1e216f85d6477dea464d5768c327485940d1a59d4d0390903bff552b53f764d",
+          "stderr": "638d4610a4a53e6875e845e8b07baa628f692dc2c40beda1b6c405a29b95f931",
+          "outputs": {
+            "render": "dir",
+            "render/_linear_audit": "dir",
+            "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_linear_audit/b.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+            "render/_profiles": "dir",
+            "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "render/a.tiff": "b8d25cb7fbe9bc68b72975058fb182f752645ea350adecf38a69c23b9b67fcb6",
+            "render/a.tiff.probraw.proof.json": "c8dcf061830beef2c2319f167d4bf2b378b5384c7d8d5a6cda7613c736bb4078",
+            "render/b.tiff": "583938447e3413fe303ea2a0fe4cdb4e1a264e670ed3dbc1ad087f666f855aaa",
+            "render/b.tiff.probraw.proof.json": "60fad5f1ffd9be45a423b46aeaba808f9f4a7e40e331edbf602ffdec576d0f0a",
+            "render/batch_manifest.json": "d35152ef99e19c57f2449403cb5a1f7e7ba752e368b7ea58a38ac71fcaa52517"
+          }
+        },
+        "checks": {
+          "rust": [
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "e90565c99dc389e83e11a354b4a0106e863591d1d6356ce107a2ab17e686a09b",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "7b16e343caf09576261b80fe5d52b8c08fa020644b0a2d6eef3a256af8944c7f",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            },
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "5e738a2efff9406ec983c467277539a5d8b757df6800f854b806c7250a56a283",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "d1016da492129ba4afa3d86772cce923b0629a173c0fe928f4322f2fe1c99d83",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            }
+          ],
+          "python": [
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "e8ee536b8fbf62581942f7735a408aafedc14f0b81f00718063231a308d7c772",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "16bca7f41d41ba8f981f0e0ef3ddbbef3a9eb645ce5acdcc3fea40969a00f8e1",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            },
+            {
+              "image": {
+                "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+                "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+                "dimensions": [
+                  16,
+                  24,
+                  3
+                ],
+                "bits": 16
+              },
+              "status": "signed",
+              "checks": {
+                "proof": {
+                  "exit": 0,
+                  "stdout": "e6b5800e0da09f44e410d8b3122f3dd5b720f7cc2a92a1742850294ef6578f0b",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "c2pa": {
+                  "exit": 0,
+                  "stdout": "6ab91488dea1682057f449a906c2399fc0453aafcc7b41d1f4411607ad65918b",
+                  "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              },
+              "algorithm": "Ps256",
+              "timestamp": true,
+              "identity": "local_self_issued",
+              "ingredients": 1,
+              "link_matches": true,
+              "actions_match": true,
+              "proof_regenerated": true,
+              "untrusted_only": true
+            }
+          ]
+        },
+        "direct_differences": {
+          "stdout": [],
+          "stderr": [],
+          "render/a.tiff": [],
+          "render/a.tiff.probraw.proof.json": [
+            ".c2pa.status.output_sha256_after_signing",
+            ".generated_at_utc",
+            ".signature.signed_payload_sha256",
+            ".signature.value",
+            ".subject.output_tiff.sha256"
+          ],
+          "render/b.tiff": [],
+          "render/b.tiff.probraw.proof.json": [
+            ".c2pa.status.output_sha256_after_signing",
+            ".generated_at_utc",
+            ".signature.signed_payload_sha256",
+            ".signature.value",
+            ".subject.output_tiff.sha256"
+          ],
+          "render/batch_manifest.json": [
+            ".entries[0].output_sha256",
+            ".entries[0].proof_sha256",
+            ".entries[1].output_sha256",
+            ".entries[1].proof_sha256"
+          ]
+        },
+        "originals_unchanged": true,
+        "identity_unchanged": true,
+        "delegations": 0,
+        "stamps": 2,
+        "failed_requests": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+"""Compile only the temporary driver with isolated Qt settings."""
+
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+from reinicio import compilar
+
+if __name__ == "__main__":
+    compilar.HERE = HERE
+    compilar.OUT = HERE.parent / "target/functional-zoom"
+    compilar.build()

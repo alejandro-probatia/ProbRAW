@@ -1,0 +1,1466 @@
+{
+  "platform": "Windows",
+  "python": "3.12.4",
+  "cli_sha256": "8a262e42645f6902cec60eaf17ff1c9c026485d0f94c30f4f5635c2bb20d12c0",
+  "desktop_sha256": "8fc7b09c30f7eca68d3d355f9bbf44ee951ae430b5b0c525e1122482c3e8babf",
+  "tests": {
+    "bad_cert": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "44908e847670534812dbf69a81960520ea3f750f0ed5818e30d00be9aed3a725",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Error signing file: Other: COSE Signer does not contain signing certificate"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "44908e847670534812dbf69a81960520ea3f750f0ed5818e30d00be9aed3a725",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Error signing file: Other: COSE Signer does not contain signing certificate"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "bad_manifest": {
+      "rust": {
+        "exit": 0,
+        "stdout": "b2aeb4ed2c6e89e1e58e63c1b65bf476ed562a91bd6dddcedac0e1d0ecee295e",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "af07c03c6a15653bd10f6cb2cd0d4a103d7c000be1583495034409ac5af39f73",
+          "render/a.tiff.probraw.proof.json": "165bb51fea21db7675297996235a352588f9dd92e2f8e2e33d12fbc6032922ab",
+          "render/batch_manifest.json": "1dd930a7c88f6aea39015cf55755c0659323e14e16e78e9fb8bad2b7434d717b"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "a80f485a937917fddfab43c45bc9953b5cfd34ae6260fd88d217c3c7fa0c736e",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "ceda0e4a2193dab109e570ab03eb597a3ccc2bc16e6c23c4499e30caf8c8d1af",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "f237b2539a512f1234824ea059caf03fe665bd058455528023450862b62c500a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "0e7d06a929ab3e66d5d51e2e217f91cfa196eecf403296efb1d308a55c2729ae",
+          "render/a.tiff.probraw.proof.json": "1d30e121bdf255e3d8d8dc7dc039d2ac575d49113615a394e0e315527f005a43",
+          "render/batch_manifest.json": "457b2058f6458c201fa9b83a20f95377327d2fbd6ea6fb406389b687075fa90b"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "e5bca077a447b75c0e22d943a1aa0e1ce6863c363aa017c164202be2d8253035",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "70d34fd767f54545e8ac7ffce9557926043d4d96c4c0eabeba34f94c09b41196",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "cert_dir": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "9df237145f0d2d146e38002171347b936f1b6f6eaa7228974fb8c86eb667b61c",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: [Errno 13] Permission denied: 'targets'"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "9df237145f0d2d146e38002171347b936f1b6f6eaa7228974fb8c86eb667b61c",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: [Errno 13] Permission denied: 'targets'"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "ec_for_rsa": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "8e8994d354c9e6242b5143d9fd8f783cd6e0b6fd318479176bcbd69a7797d302",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (unsupported private key algorithm (1.2.840.10045.2.1))"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "8e8994d354c9e6242b5143d9fd8f783cd6e0b6fd318479176bcbd69a7797d302",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (unsupported private key algorithm (1.2.840.10045.2.1))"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "ed25519": {
+      "rust": {
+        "exit": 0,
+        "stdout": "661e11446db3348313be956bf65f4fe6ee5e5247ebc57d213214e5aed0c9b116",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "7034f6f4dea1d2a5f8cae9a5dd01f76e4a80a4df90f918df4f9b02dfe3f431cd",
+          "render/a.tiff.probraw.proof.json": "693e276a90d859e3c1ef8cfd7a42db59c06ac9543de8a95c53398caaa705b3c7",
+          "render/batch_manifest.json": "d10b3b2e67641abfdaf5e32bff1a45a86f707a24ffdd3c96c80fb940d1748ef8"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "df6a82905d28cf8dbb4fefe049b5e18af1e627c6ef9ccc437e69458937534595",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "22f0bbc3b6ad4d3f543de5d43331f70f6d5e959b44c43ad6db27548c334a62c8",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ed25519",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "55ee1840e6483a08e4e575b8cb3646393fdac489e3c23ea84183688df4dafdd8",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "fa97643a01a609ec12f4ec4dce2fa2f00fa8ad9a1c5ae0407594173d42beb515",
+          "render/a.tiff.probraw.proof.json": "ca60b80b73221b62b5124c5366402565e5862d7e611a589a01427156de681e83",
+          "render/batch_manifest.json": "9448b2abb19687b1b25e482b8c72f9454142973063ca5708ed93b7424339ba7a"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "543eeb9ab6bbd5aea973d2b6b71683c4aa78c2ca28ca3c1cdaf515214b72510a",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "8c89f3bcfc126345581c08759ae9c08d97db64191d8df53ee1933815c5871cdc",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ed25519",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "empty_alg": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "c9278a55d03c3b1402f5895c6a35aa858a672d5dda41b90578622c8f2b488fa4",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Algoritmo C2PA no soportado:"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "c9278a55d03c3b1402f5895c6a35aa858a672d5dda41b90578622c8f2b488fa4",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Algoritmo C2PA no soportado:"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "empty_certificate": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30aaa5bc69ec25066f7a0b10acc80f04f0484ad6a5ae2244f3cc77cb52c5aaf0",
+        "outputs": {},
+        "stamps": 0,
+        "error": "ERROR: Configura --c2pa-cert y --c2pa-key, o usa --c2pa-sign con variables de entorno"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30aaa5bc69ec25066f7a0b10acc80f04f0484ad6a5ae2244f3cc77cb52c5aaf0",
+        "outputs": {},
+        "stamps": 0,
+        "error": "ERROR: Configura --c2pa-cert y --c2pa-key, o usa --c2pa-sign con variables de entorno"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "empty_key": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30aaa5bc69ec25066f7a0b10acc80f04f0484ad6a5ae2244f3cc77cb52c5aaf0",
+        "outputs": {},
+        "stamps": 0,
+        "error": "ERROR: Configura --c2pa-cert y --c2pa-key, o usa --c2pa-sign con variables de entorno"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30aaa5bc69ec25066f7a0b10acc80f04f0484ad6a5ae2244f3cc77cb52c5aaf0",
+        "outputs": {},
+        "stamps": 0,
+        "error": "ERROR: Configura --c2pa-cert y --c2pa-key, o usa --c2pa-sign con variables de entorno"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "es256": {
+      "rust": {
+        "exit": 0,
+        "stdout": "36a6c823d6e8e6d982b932afc3bfc6bb3297a3da4650e662343b5fb748ace827",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "42e8a8fc61c41fc0126bb2fc60fc9959a4d68f5141dd0696fbc0323cfb52474a",
+          "render/a.tiff.probraw.proof.json": "6ca05ac8746eaf26a830498c31bd5069a873ce0ac9083cfe06ee5b83253ea15d",
+          "render/batch_manifest.json": "8d16b2d08f743aafcd0aa22f1c0a3baf25465f768c4410c751898a0304523d34"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "ed8c7be7a3db3a5f73efeb453c92d1d88cc66ad3886541e8c058058da21bb90b",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "6e0e12c966c381bf8dd3ef567e4e59fa77e2710122511abab21891ce59fa1560",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Es256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "c8d0022a93ddefedbf07eacca864e7babb38fe8575c2d9810465b8f0189e0935",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "db26c0a0923f2c33b9f2d8d6791a0ee12746b92e968c4caa132fc7f80e6777ef",
+          "render/a.tiff.probraw.proof.json": "369923cfce4d618d2978389bca13d1ec6115027b260ae6979921579a4039d443",
+          "render/batch_manifest.json": "1c4addead85acbd667f92957791cd320419aa4bc416dd158fcc5ce9b0f2a90ff"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "8dd51f1b92daadddf5d9a2cccae1862c786bc5ba6be7c41cd50369ec9236faaf",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "29969491b9fbe940ad6111e453745993c44aadb1b3b238a483b31463491d88b5",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Es256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "es384": {
+      "rust": {
+        "exit": 0,
+        "stdout": "13461e91a3bc342e8936ec0e982001c3c7ff164d6a5071d2e3371d5955f3a6af",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "b08b55c16170e2e8cbf5d43f070df27c5386aaa99dbdccf558cd32d3d2efc4f8",
+          "render/a.tiff.probraw.proof.json": "8385ee95bf09452eaa121eccf65c0fd6590bd8a51190b4dfde3406ac014f65ef",
+          "render/batch_manifest.json": "a5a1f6541f359a175e56e0d8bea1b4fe4043f724581ca8166887def133a3d5dd"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "2d6688367811f46e3cdf9b715823a30b7febdb09b1514c0c1001bc5354d83b7d",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "5e696614623d8d9e97df7fb7691a1e351ffdc32b6e92ca8fb6f281eba8813aa3",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Es384",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "c18d52af1aaa32e9768a1f143e1beea2eb307aea7b91e26fc82afc8405e64784",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "d8835d4de14af120b699e2c1a7258ba8220bfb026ca14c7d2abfc762a1b2f829",
+          "render/a.tiff.probraw.proof.json": "76c0f9a482070804aff59542b35bd1dc70ebd7d3e1b91411a8c732d7b3fa9dd2",
+          "render/batch_manifest.json": "02bbe90f97cb91a7c532e3278b0a6b281339cd3d453316fa74d516a4c7f0b4db"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "49e83d54e9aeeced12e63b892e7a360e65380ca5db609d0789338a4043e42af8",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "76003bf39ae6401a8cd9b2f0ce9a505039c345d3b5dcf7c93088f1bbc8a11fb0",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Es384",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "es512": {
+      "rust": {
+        "exit": 0,
+        "stdout": "ea36eff1b2268534a770faac6b603e0a7ab578124bac17dd1e3510f5601a8d04",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "fd54fe2bf497a91ed04f83f245da0dc2e08bd1492a7bb46573ab679c385d592f",
+          "render/a.tiff.probraw.proof.json": "ef032a32ea7e4f7bd994f44857c13f91349b41b0c0afec5cf3026f4fba6fed71",
+          "render/batch_manifest.json": "f4881a23980fc43d5e71ef77bc876581a2aac8b2e9bd17b13da3c6c5ef5bcda5"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "342a76016b86a524df32d5fdf0be9d9a51f9912d415c7f57f163730efece2ea9",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "331df2d4c7711bf915b06e9c233bda678d1ed9a6c9f54a81f33d7cda5b3f6c16",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Es512",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "f7fcc4d7918a2ff99c101c135f2dfc380a2bf256c511e9e4129c283abd01d07a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "0513e937640b9f2ef2a0cccc5fe23dad304963309d46ef959a68123215f1a5bb",
+          "render/a.tiff.probraw.proof.json": "550aa62122df2738f855203ab3eb1ea4643a2da367ae05ca76ad5be0bbb25446",
+          "render/batch_manifest.json": "3fa8405c6ac5dcbd126cb4e3d25a75b65cbcee0916009c5774ed01980481c08a"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "128f5bdfbcbd5092ca429d597718609376aba83ac43e9bcd4e6709a51ff90251",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "e6ad538fa60568fb9583ef03e4ae106114e1a20b59d63b63c20d96888040787f",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Es512",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "invalid_utf8": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "5019cb06073fcc800ef9ae6046c6fd358fe9c1e45ba761808bf81d48fa788a03",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (PEM error: PEM preamble contains invalid data (NUL byte))"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "5019cb06073fcc800ef9ae6046c6fd358fe9c1e45ba761808bf81d48fa788a03",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (PEM error: PEM preamble contains invalid data (NUL byte))"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "key_dir": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "9df237145f0d2d146e38002171347b936f1b6f6eaa7228974fb8c86eb667b61c",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: [Errno 13] Permission denied: 'targets'"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "9df237145f0d2d146e38002171347b936f1b6f6eaa7228974fb8c86eb667b61c",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: [Errno 13] Permission denied: 'targets'"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "legacy_secret": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "1600f898a3ea8432c5546b00fc1986481e52834d0a4b8985b527502c425f5619",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (PEM error: PEM headers disallowed by RFC7468)"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "1600f898a3ea8432c5546b00fc1986481e52834d0a4b8985b527502c425f5619",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (PEM error: PEM headers disallowed by RFC7468)"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "missing_manifest": {
+      "rust": {
+        "exit": 0,
+        "stdout": "35fe5273920576837c49e9d2dc01ab36861c66ba6ea878d4a7ac811280faf97f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "8ff8d2e256b8b57d2c7b885865da6b9aad3a86349fe14ef29d18305516068da3",
+          "render/a.tiff.probraw.proof.json": "404d064d887760853640de3753fc0aa08a501afaaa73414b39e6c41db3c09524",
+          "render/batch_manifest.json": "687f82d45a0898ffe497970d2921a134a8294622ce3e8267d83cbf275c7d3e37"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "ba7980006358d48d89f1789f4e7ff38859c7dab1acc7db73374c4502dd16c9d6",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "08fbbe8bdd8a850969bb973a824493e29a9a47cc27c2cc0a23db74fe4c66b50e",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "7e8b83fbe43ad6c57d4072af7eda6ad4e61fe63a0997ee097eeab4ea76ad3653",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "9d938a1a833ff6571a5a6f3fbb9a0575c8c45c66d26973ed9b62d56751f2a7d3",
+          "render/a.tiff.probraw.proof.json": "4889dbe273dd94be04a1bb81a1be00c085bf42e2bb979079f6afbbe29e887bc2",
+          "render/batch_manifest.json": "cc6b3f310d07fd3253df9d6c582163be1d2e501a302b957ff9072eac85663005"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "6de3d027dc8da59bf04a02601184014ca55dd2b3e691c16336e3c3ff5e7d3be7",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "f898ade20fb3906942e168cace9e8136700970d2b28b697503ab1fea6004de0b",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "no_password": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "11f685b97936c03389a98a0ea6b7ab669f92fc34195165ae2f18e80e5bf39e24",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (unexpected PEM type label: expecting \"PRIVATE KEY\")"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "11f685b97936c03389a98a0ea6b7ab669f92fc34195165ae2f18e80e5bf39e24",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (unexpected PEM type label: expecting \"PRIVATE KEY\")"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "no_url": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "6af22597653d4876ee2f45e3f6c493cc28cde5be4588a8c1592a73db412c4afd",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: c2pa-python requiere una URL TSA RFC 3161 para firmar"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "6af22597653d4876ee2f45e3f6c493cc28cde5be4588a8c1592a73db412c4afd",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: c2pa-python requiere una URL TSA RFC 3161 para firmar"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "ps256": {
+      "rust": {
+        "exit": 0,
+        "stdout": "92d698a694b0dcb0bc9d997d41f2318ed5ded1093472f1b6b1bbd87e8309cadb",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "09e3b807f20eb42a5cb116a68055c32f4e2bd5c18e043baf474ae0724e88a797",
+          "render/a.tiff.probraw.proof.json": "8750a18b6c462867360f46faa45dbd83083ca0e842e1211135fdb1613feaf9aa",
+          "render/batch_manifest.json": "338ea2c87c4c349eefe325668b3fb8a9c46e5e0dd3fcaae52e8ed5d8af43cab3"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "11b04321c6c350b1be957f930e03db4f0cd47f6379776ff975801d0695579ce5",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "2df6a8bd580f581a27d7e8fa469295ad53f96f59e84807f2a01f4688840a892a",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "6e667458eec7a9775e71d86b53d87b09d5c1c079c6e87f0239345bb8b6c29370",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "220dee14cbb9d8e343b165d1eb40399484004cd3e4c35197e0881ca7b67895ec",
+          "render/a.tiff.probraw.proof.json": "85c294dd34bbac49d9107d3fce174e7c7150f627f4accc5b783ae4c887ad00b8",
+          "render/batch_manifest.json": "74af5c2049f59d5bd98dd8b1397d92d24d7cbeac9ff9f6bcf88d84e0c3985c8f"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "8569e2474f58ff045a6996dca5498a478f7ad75f07bb0c4edc2d4edee8faaf71",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "2aafaaeac1e2ed69422882e97af0412da3751602a94f77f55a3197080be73425",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps256",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "ps384": {
+      "rust": {
+        "exit": 0,
+        "stdout": "d588f21a280a38bfa16ac5b5dc030d0828c0885602758c19fd36c088395f399d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "57bacda1f93565c9e374d434fd55e364a69fa5bf8033ec89885c84733505150e",
+          "render/a.tiff.probraw.proof.json": "de072fb1d8f6e2ba7cc1a15d707e9029cf4079b3d95905df17d4a5194a8bd172",
+          "render/batch_manifest.json": "d12f7102978ee446f9a69290a9f1af87943c12c2e1e5caa1e6bd7808f8d04cc6"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "3d5d970c0a25407d2209b340e57d021908acc4a77e06b7ca6a682830e37ac28f",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "c8cdb486398b7b8978cbf5ce6fbeb80ba3a08814300d29b5f895295a067fd85a",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps384",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "6c1d9168ed586160ad00028a8f7fb0723acfc470a4ead7e51fa6283c8a977943",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "d5b9614a92207b0d5fa3884877904a15e60eac396c6d6eb378f7c7138c71edc4",
+          "render/a.tiff.probraw.proof.json": "3fe8a958937ef06d7782949c28cbd97b9ba881f111ee057dd2c18decf9cb4476",
+          "render/batch_manifest.json": "06df85758181991bffa3e660f199b476a1034b7b9043587c266e5176f9617888"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "1267e1cc78fd2b4f88e3b40efa16b2d2495fddf94160e4d9d3075e3fadb9ec3e",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "c85b748df18622b284ac75b4d9e79ef3273b21bd2c3c84a0ca64a1b59282d584",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps384",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "ps512": {
+      "rust": {
+        "exit": 0,
+        "stdout": "1f3032ac8991def4bd725c723c4e1673f76436f5d79449e31aaabc6f772bb98b",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "b3c4950cb9437bf64f404b08634fbf8c9070fe83c63d4f6aa5853d30a5a7c439",
+          "render/a.tiff.probraw.proof.json": "b7310282dc9711a283b71510d83443b33223dad65bfde8adb90fb0abcd98f054",
+          "render/batch_manifest.json": "22d87444d25431cfde125b488fbb53ac4c9361d434ad1d28162ace4531fd66eb"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "4a0ea49ed3cc8c668753ca8c97f34d7286429f00d6fd226ceb422726e889bfa4",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "fff80a8a7651b78a14405deafb8b7b1c069d27f0bd653002739770e47332a3f9",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps512",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "python": {
+        "exit": 0,
+        "stdout": "86d19532c45148e6cba6407218e337c2e6e8005e30a338486371dc444c9539e2",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+          "render/a.tiff": "d642280dfe313beeb5fc885ad59f94cc326535fc474ebccec193c81845a56c97",
+          "render/a.tiff.probraw.proof.json": "d9906b5120f133c0b2cd3af1d0ba29a8341fc07ed37697f6b1b6585063bc94d7",
+          "render/batch_manifest.json": "7cfb045e6588449623d6bc3680eada8188b897e73a573c454396a1059e74b1d6"
+        },
+        "stamps": 1,
+        "tested": {
+          "image": {
+            "pixels": "543f7961d89c84af98d35749c6958927f11e24ac4e649653daa0f2c25d626e1a",
+            "icc": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+            "dimensions": [
+              16,
+              24,
+              3
+            ],
+            "bits": 16
+          },
+          "status": "signed",
+          "checks": {
+            "proof": {
+              "exit": 0,
+              "stdout": "fa08d603f3955ba1e46680f84a66240248b4b340b0be59ed736603a3190bc0e2",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "c2pa": {
+              "exit": 0,
+              "stdout": "2e4375a6a98c96f845dcc97ead7e6cb74df0b66927b34151f250c4762263d083",
+              "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "algorithm": "Ps512",
+          "timestamp": true,
+          "identity": "configured",
+          "ingredients": 1,
+          "link_matches": true,
+          "actions_match": true,
+          "proof_regenerated": true,
+          "untrusted_only": true
+        }
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {
+        "render/a.tiff": [],
+        "render/a.tiff.probraw.proof.json": [
+          ".c2pa.status.output_sha256_after_signing",
+          ".generated_at_utc",
+          ".signature.signed_payload_sha256",
+          ".signature.value",
+          ".subject.output_tiff.sha256"
+        ],
+        "render/batch_manifest.json": [
+          ".entries[0].output_sha256",
+          ".entries[0].proof_sha256"
+        ],
+        "stdout": []
+      }
+    },
+    "rsa_for_ec": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "354070ab3a0e3454219d31afe5bf634d7ad3c5fea49b9e2b3c2e57901caf11b3",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (invalid ES256 private key: public key error: unknown/unsupported algorithm OID: 1.2.840.10045.2.1)"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "354070ab3a0e3454219d31afe5bf634d7ad3c5fea49b9e2b3c2e57901caf11b3",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (invalid ES256 private key: public key error: unknown/unsupported algorithm OID: 1.2.840.10045.2.1)"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    },
+    "wrong_curve": {
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "4c138bde53d4d67c565dd100e22585b34944903d4c5459614135a8af66b5cecb",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (invalid ES384 private key: public key error: unknown/unsupported algorithm OID: 1.3.132.0.34)"
+      },
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "4c138bde53d4d67c565dd100e22585b34944903d4c5459614135a8af66b5cecb",
+        "outputs": {
+          "render": "dir",
+          "render/_linear_audit": "dir",
+          "render/_linear_audit/a.scene_linear.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "render/_profiles": "dir",
+          "render/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a"
+        },
+        "stamps": 0,
+        "error": "ERROR: Firma C2PA fallida para TIFF final a.tiff: Signature: invalid signing credentials (invalid ES384 private key: public key error: unknown/unsupported algorithm OID: 1.3.132.0.34)"
+      },
+      "originals_unchanged": true,
+      "delegations": 0,
+      "differences": {}
+    }
+  }
+}

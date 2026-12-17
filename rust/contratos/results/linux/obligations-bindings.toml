@@ -1,0 +1,415 @@
+[[bind]]
+obligation = "command:src/probraw/cli.py#build-develop-profile"
+reason = "El caso neutral-options-first ejecuta build-develop-profile con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:neutral-options-first"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#compare-qa-reports"
+reason = "El caso qa-unicode ejecuta compare-qa-reports con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:qa-unicode"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#detect-chart"
+reason = "El caso manual-it8 ejecuta detect-chart con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:manual-it8"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#develop"
+reason = "El caso tiff-linear ejecuta develop con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:tiff-linear"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#mtf-roi-worker"
+reason = "El caso roi-worker ejecuta mtf-roi-worker con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#raw-info"
+reason = "El caso raw-info-mock ejecuta raw-info con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:raw-info-mock"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#sample-chart"
+reason = "El caso sample-patch ejecuta sample-chart con éxito. Se reproducen las salidas y los archivos generados."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "error:src/probraw/chart/sampling.py#ReferenceCatalog.validate:raise RuntimeError(\"Referencia de carta invalida: \" + \"; \".j"
+reason = "Se observó RuntimeError en src/probraw/chart/sampling.py L69. La salida de error que empieza por «Referencia de carta invalida» y el código 2 coinciden."
+cases = ["cli:sample-reject-illuminant"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/builder.py#_samples_to_arrays:raise RuntimeError(\"No hay parches con reference_lab para co"
+reason = "Se observó RuntimeError en src/probraw/profile/builder.py L326. La salida de error que empieza por «No hay parches con reference_lab» y el código 2 coinciden."
+cases = ["cli:no-lab-reference"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/builder.py#validate_profile:raise FileNotFoundError(f\"No existe perfil ICC: {profile_pat"
+reason = "Se observó FileNotFoundError en src/probraw/profile/builder.py L193. La salida de error que empieza por «No existe perfil ICC» y el código 2 coinciden."
+cases = ["cli:profile-missing"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/development.py#build_development_profile:raise RuntimeError( \"Los parches neutros validos estan satur"
+reason = "Se observó RuntimeError en src/probraw/profile/development.py L43. La salida de error que empieza por «Los parches neutros validos estan saturados» y el código 2 coinciden."
+cases = ["cli:neutrals-4"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/development.py#build_development_profile:raise RuntimeError(\"Se necesitan al menos 3 parches neutros "
+reason = "Se observó RuntimeError en src/probraw/profile/development.py L30. La salida de error que empieza por «Se necesitan al menos 3 parches neutros» y el código 2 coinciden."
+cases = ["cli:empty-profile"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/export.py#batch_develop:raise RuntimeError(f\"No se encontraron RAWs ni imagenes comp"
+reason = "Se observó RuntimeError en src/probraw/profile/export.py L93. La salida de error que empieza por «No se encontraron RAWs ni imagenes compatibles» y el código 2 coinciden."
+cases = ["cli:batch-empty"]
+
+[[bind]]
+obligation = "error:src/probraw/qa_compare.py#compare_qa_reports:raise RuntimeError(\"Se necesitan al menos dos reportes QA pa"
+reason = "Se observó RuntimeError en src/probraw/qa_compare.py L12. La salida de error que empieza por «Se necesitan al menos dos reportes QA» y el código 2 coinciden."
+cases = ["cli:qa-short"]
+
+[[bind]]
+obligation = "error:src/probraw/raw/metadata.py#raw_info:raise FileNotFoundError(f\"RAW no encontrado: {path}\")"
+reason = "Se observó FileNotFoundError en src/probraw/raw/metadata.py L16. La salida de error que empieza por «RAW no encontrado» y el código 2 coinciden."
+cases = ["cli:missing-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#build_full_resolution_base_roi"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L77, función build_full_resolution_base_roi. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#clip_roi_to_dimensions"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L46, función clip_roi_to_dimensions. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#main"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L155, función main. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#normalize_full_resolution_image"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L15, función normalize_full_resolution_image. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#padded_roi"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L59, función padded_roi. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#roi_for_analysis_dimensions"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L24, función roi_for_analysis_dimensions. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/analysis/mtf_roi.py#write_base_roi_cache"
+reason = "Entrada observada en src/probraw/analysis/mtf_roi.py L115, función write_base_roi_cache. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#detect_chart_from_corners"
+reason = "Entrada observada en src/probraw/chart/detection.py L66, función detect_chart_from_corners. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:manual-it8", "cli:tiff-manual-chart"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#detect_chart_from_corners_array"
+reason = "Entrada observada en src/probraw/chart/detection.py L78, función detect_chart_from_corners_array. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:manual-it8", "cli:tiff-manual-chart"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#chart_detection_from_json"
+reason = "Entrada observada en src/probraw/chart/sampling.py L303, función chart_detection_from_json. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#sample_chart"
+reason = "Entrada observada en src/probraw/chart/sampling.py L164, función sample_chart. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#sample_chart_from_array"
+reason = "Entrada observada en src/probraw/chart/sampling.py L183, función sample_chart_from_array. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#sampleset_from_json"
+reason = "Entrada observada en src/probraw/chart/sampling.py L329, función sampleset_from_json. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1"]
+
+[[bind]]
+obligation = "export:src/probraw/cli.py#build_parser"
+reason = "Entrada observada en src/probraw/cli.py L83, función build_parser. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/cli.py#main"
+reason = "Entrada observada en src/probraw/cli.py L320, función main. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#bundled_tool_dirs"
+reason = "Entrada observada en src/probraw/core/external.py L13, función bundled_tool_dirs. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:raw-info-mock"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#check_output_external"
+reason = "Entrada observada en src/probraw/core/external.py L95, función check_output_external. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:raw-info-mock", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#external_tool_path"
+reason = "Entrada observada en src/probraw/core/external.py L61, función external_tool_path. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:raw-info-mock"]
+
+[[bind]]
+obligation = "export:src/probraw/core/models.py#read_json"
+reason = "Entrada observada en src/probraw/core/models.py L32, función read_json. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:sample-patch"]
+
+[[bind]]
+obligation = "export:src/probraw/core/models.py#to_json_dict"
+reason = "Entrada observada en src/probraw/core/models.py L19, función to_json_dict. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:raw-info-mock", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/models.py#write_json"
+reason = "Entrada observada en src/probraw/core/models.py L23, función write_json. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:manual-it8", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-unicode", "cli:sample-patch", "cli:tiff-manual-chart"]
+
+[[bind]]
+obligation = "export:src/probraw/core/recipe.py#load_recipe"
+reason = "Entrada observada en src/probraw/core/recipe.py L11, función load_recipe. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/recipe.py#save_recipe"
+reason = "Entrada observada en src/probraw/core/recipe.py L32, función save_recipe. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1"]
+
+[[bind]]
+obligation = "export:src/probraw/core/recipe.py#scientific_guard"
+reason = "Entrada observada en src/probraw/core/recipe.py L42, función scientific_guard. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#ensure_parent"
+reason = "Entrada observada en src/probraw/core/utils.py L44, función ensure_parent. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#normalize_tiff_compression"
+reason = "Entrada observada en src/probraw/core/utils.py L98, función normalize_tiff_compression. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#read_image"
+reason = "Entrada observada en src/probraw/core/utils.py L75, función read_image. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#robust_trimmed_mean"
+reason = "Entrada observada en src/probraw/core/utils.py L219, función robust_trimmed_mean. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#sha256_file"
+reason = "Entrada observada en src/probraw/core/utils.py L33, función sha256_file. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:raw-info-mock", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#versioned_output_path"
+reason = "Entrada observada en src/probraw/core/utils.py L48, función versioned_output_path. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#write_tiff16"
+reason = "Entrada observada en src/probraw/core/utils.py L167, función write_tiff16. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#configure_runtime"
+reason = "Entrada observada en src/probraw/performance.py L161, función configure_runtime. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#configured_policy_path"
+reason = "Entrada observada en src/probraw/performance.py L220, función configured_policy_path. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#detect_hardware"
+reason = "Entrada observada en src/probraw/performance.py L97, función detect_hardware. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#load_configured_policy"
+reason = "Entrada observada en src/probraw/performance.py L184, función load_configured_policy. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#recommend_policy"
+reason = "Entrada observada en src/probraw/performance.py L119, función recommend_policy. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:manual-it8", "cli:multiple-outputs", "cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1", "cli:nonascii", "cli:qa-empty", "cli:qa-unicode", "cli:raw-info-mock", "cli:roi-worker", "cli:sample-patch", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-manual-chart", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/profile/development.py#build_development_profile"
+reason = "Entrada observada en src/probraw/profile/development.py L14, función build_development_profile. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:neutral-options-first", "cli:neutrals-0", "cli:neutrals-1"]
+
+[[bind]]
+obligation = "export:src/probraw/qa_compare.py#compare_qa_reports"
+reason = "Entrada observada en src/probraw/qa_compare.py L10, función compare_qa_reports. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:nonascii", "cli:qa-empty", "cli:qa-unicode"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/compat.py#open_rawpy"
+reason = "Entrada observada en src/probraw/raw/compat.py L20, función open_rawpy. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:raw-info-mock"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/metadata.py#raw_info"
+reason = "Entrada observada en src/probraw/raw/metadata.py L14, función raw_info. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:raw-info-mock"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#canonical_standard_output_space"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L489, función canonical_standard_output_space. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#develop_controlled"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L81, función develop_controlled. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#develop_scene_linear_array"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L127, función develop_scene_linear_array. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#is_standard_output_space"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L494, función is_standard_output_space. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#rawpy_feature_flags"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L532, función rawpy_feature_flags. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#render_recipe_output_array"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L182, función render_recipe_output_array. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "export:src/probraw/reporting.py#gather_run_context"
+reason = "Entrada observada en src/probraw/reporting.py L90, función gather_run_context. La consola completa coincide en la repetición instrumentada y en Rust."
+cases = ["cli:develop-options-first", "cli:multiple-outputs", "cli:tiff-exposure", "cli:tiff-gamma", "cli:tiff-linear", "cli:tiff-negative-ev", "cli:tiff-srgb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#build-develop-profile/--calibrated-recipe"
+reason = "El caso neutral-options-first ejecuta build-develop-profile con éxito. Se reproducen las salidas y los archivos generados. El argumento --calibrated-recipe recibe cal.json."
+cases = ["cli:neutral-options-first"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#build-develop-profile/--out"
+reason = "El caso neutral-options-first ejecuta build-develop-profile con éxito. Se reproducen las salidas y los archivos generados. El argumento --out recibe profile.json."
+cases = ["cli:neutral-options-first"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#build-develop-profile/--recipe"
+reason = "El caso neutral-options-first ejecuta build-develop-profile con éxito. Se reproducen las salidas y los archivos generados. El argumento --recipe recibe r.json."
+cases = ["cli:neutral-options-first"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#build-develop-profile/<samples>"
+reason = "El caso neutral-options-first ejecuta build-develop-profile con éxito. Se reproducen las salidas y los archivos generados. El argumento <samples> recibe samples.json."
+cases = ["cli:neutral-options-first"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#compare-qa-reports/--out"
+reason = "El caso qa-unicode ejecuta compare-qa-reports con éxito. Se reproducen las salidas y los archivos generados. El argumento --out recibe comparacion.json."
+cases = ["cli:qa-unicode"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#compare-qa-reports/<reports...>"
+reason = "El caso qa-unicode ejecuta compare-qa-reports con éxito. Se reproducen las salidas y los archivos generados. El argumento <reports...> recibe a.json."
+cases = ["cli:qa-unicode"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--chart-type"
+reason = "El caso manual-it8 ejecuta detect-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento --chart-type recibe it8."
+cases = ["cli:manual-it8"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--manual-corners"
+reason = "El caso manual-it8 ejecuta detect-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento --manual-corners recibe 0,0."
+cases = ["cli:manual-it8"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--out"
+reason = "El caso manual-it8 ejecuta detect-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento --out recibe it8.json."
+cases = ["cli:manual-it8"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/<input>"
+reason = "El caso manual-it8 ejecuta detect-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento <input> recibe rust/fixtures/images/ramp.tiff."
+cases = ["cli:manual-it8"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--audit-linear"
+reason = "El caso tiff-linear ejecuta develop con éxito. Se reproducen las salidas y los archivos generados. El argumento --audit-linear recibe audit.tiff."
+cases = ["cli:tiff-linear"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--out"
+reason = "El caso tiff-linear ejecuta develop con éxito. Se reproducen las salidas y los archivos generados. El argumento --out recibe out.tiff."
+cases = ["cli:tiff-linear"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--recipe"
+reason = "El caso tiff-linear ejecuta develop con éxito. Se reproducen las salidas y los archivos generados. El argumento --recipe recibe r.yml."
+cases = ["cli:tiff-linear"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/<input>"
+reason = "El caso tiff-linear ejecuta develop con éxito. Se reproducen las salidas y los archivos generados. El argumento <input> recibe rust/fixtures/images/ramp.tiff."
+cases = ["cli:tiff-linear"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#mtf-roi-worker/<output>"
+reason = "El caso roi-worker ejecuta mtf-roi-worker con éxito. Se reproducen las salidas y los archivos generados. El argumento <output> recibe region.npz."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#mtf-roi-worker/<request>"
+reason = "El caso roi-worker ejecuta mtf-roi-worker con éxito. Se reproducen las salidas y los archivos generados. El argumento <request> recibe request.json."
+cases = ["cli:roi-worker"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#raw-info/<input>"
+reason = "El caso raw-info-mock ejecuta raw-info con éxito. Se reproducen las salidas y los archivos generados. El argumento <input> recibe mock.nef."
+cases = ["cli:raw-info-mock"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--detection"
+reason = "El caso sample-patch ejecuta sample-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento --detection recibe det.json."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--out"
+reason = "El caso sample-patch ejecuta sample-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento --out recibe samples.json."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--reference"
+reason = "El caso sample-patch ejecuta sample-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento --reference recibe ref.json."
+cases = ["cli:sample-patch"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/<input>"
+reason = "El caso sample-patch ejecuta sample-chart con éxito. Se reproducen las salidas y los archivos generados. El argumento <input> recibe rust/fixtures/images/ramp.tiff."
+cases = ["cli:sample-patch"]
+

@@ -1,0 +1,286 @@
+{
+  "states": {
+    "fija": {
+      "begin": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Vista previa cargada: A.dng"
+      },
+      "when": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Vista previa cargada: A.dng"
+      },
+      "after": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Ejecutando: Revelado a TIFF"
+      },
+      "end": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Completado: Revelado a TIFF"
+      },
+      "prompt": [
+        {
+          "selected": "Uno/A.dng",
+          "shown": "Uno/A.dng",
+          "delay": false,
+          "status": "Vista previa cargada: A.dng",
+          "title": "Guardar TIFF revelado",
+          "suggestion": "A.tiff"
+        }
+      ],
+      "errors": []
+    },
+    "menu": {
+      "begin": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Completado: Revelado a TIFF"
+      },
+      "when": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": true,
+        "status": "Seleccionado: B.dng. Cargando vista previa..."
+      },
+      "after": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": true,
+        "status": "Ejecutando: Revelado a TIFF"
+      },
+      "end": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": false,
+        "status": "Error en: Revelado a TIFF"
+      },
+      "prompt": [
+        {
+          "selected": "Uno/B.dng",
+          "shown": "Uno/B.dng",
+          "delay": true,
+          "status": "Seleccionado: B.dng. Cargando vista previa...",
+          "title": "Guardar TIFF revelado",
+          "suggestion": "B.tiff"
+        }
+      ],
+      "errors": [
+        "RuntimeError: Fallo de paridad colorimetrica vista previa/exportacion: media=0.323, p99=3.000, max=13. No se acepta el TIFF porque no reproduce la imagen visualizada."
+      ]
+    },
+    "estable": {
+      "begin": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": false,
+        "status": "Error en: Revelado a TIFF"
+      },
+      "when": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": false,
+        "status": "Error en: Revelado a TIFF"
+      },
+      "after": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": false,
+        "status": "Ejecutando: Revelado a TIFF"
+      },
+      "end": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": false,
+        "status": "Error en: Revelado a TIFF"
+      },
+      "prompt": [
+        {
+          "selected": "Uno/B.dng",
+          "shown": "Uno/B.dng",
+          "delay": false,
+          "status": "Error en: Revelado a TIFF",
+          "title": "Guardar TIFF revelado",
+          "suggestion": "B.tiff"
+        }
+      ],
+      "errors": [
+        "RuntimeError: Fallo de paridad colorimetrica vista previa/exportacion: media=0.323, p99=3.000, max=13. No se acepta el TIFF porque no reproduce la imagen visualizada."
+      ]
+    },
+    "rapida": {
+      "begin": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Vista previa en caché: A.dng"
+      },
+      "when": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": true,
+        "status": "Seleccionado: B.dng. Cargando vista previa..."
+      },
+      "after": {
+        "selected": "Uno/B.dng",
+        "shown": "Uno/B.dng",
+        "delay": true,
+        "status": "Ejecutando: Revelado a TIFF"
+      },
+      "end": {
+        "selected": "Uno/C.dng",
+        "shown": "Uno/C.dng",
+        "delay": false,
+        "status": "Error en: Revelado a TIFF"
+      },
+      "prompt": [
+        {
+          "selected": "Uno/B.dng",
+          "shown": "Uno/B.dng",
+          "delay": true,
+          "status": "Seleccionado: B.dng. Cargando vista previa...",
+          "title": "Guardar TIFF revelado",
+          "suggestion": "B.tiff"
+        }
+      ],
+      "errors": [
+        "RuntimeError: Fallo de paridad colorimetrica vista previa/exportacion: media=0.323, p99=3.000, max=13. No se acepta el TIFF porque no reproduce la imagen visualizada."
+      ]
+    },
+    "fallida": {
+      "begin": {
+        "selected": "Uno/A.dng",
+        "shown": "Uno/A.dng",
+        "delay": false,
+        "status": "Vista previa en caché: A.dng"
+      },
+      "when": {
+        "selected": "Uno/D.dng",
+        "shown": "Uno/D.dng",
+        "delay": true,
+        "status": "Seleccionado: D.dng. Cargando vista previa..."
+      },
+      "after": {
+        "selected": "Uno/D.dng",
+        "shown": "Uno/D.dng",
+        "delay": true,
+        "status": "Ejecutando: Revelado a TIFF"
+      },
+      "end": {
+        "selected": "Uno/D.dng",
+        "shown": "Uno/D.dng",
+        "delay": false,
+        "status": "Error de vista previa: D.dng"
+      },
+      "prompt": [
+        {
+          "selected": "Uno/D.dng",
+          "shown": "Uno/D.dng",
+          "delay": true,
+          "status": "Seleccionado: D.dng. Cargando vista previa...",
+          "title": "Guardar TIFF revelado",
+          "suggestion": "D.tiff"
+        }
+      ],
+      "errors": [
+        "RuntimeError: Fallo de decodificacion RAW con LibRaw/rawpy: b'Unsupported file format or not RAW file'"
+      ]
+    }
+  },
+  "outputs": {
+    "estable.tiff": {
+      "tiff": "cddf10edeb4d58e441db03e6505d365ae0f86730fa8e3f198278d9525544ee1a",
+      "proof": "b6dba79fb116287831fcde838adfd02741f13bdf606ef5569c2d10c180f23f24",
+      "verified": true,
+      "source": "Uno/B.dng",
+      "original": "c6df1b859c72ddcf26fa18deff9393d30323ece6e227f3669691d41816c5b884",
+      "detail": 0.0,
+      "shape": [
+        480,
+        720,
+        3
+      ],
+      "dtype": "uint16",
+      "pixels": "6bb7f3dd284fc746d44130b3c8dfca9bbdb9fa4c3dffd64f1a0cead8cf4b2a31"
+    },
+    "fija.tiff": {
+      "tiff": "9bfff479aba0f2af916a44f3b4101f9f593ece6b8c6c459b770ad697b5e085f5",
+      "proof": "a1ea7ef281f13d0d362e04f2df112f633a3eb7c4aa2999814364356a7ce3a512",
+      "verified": true,
+      "source": "Uno/A.dng",
+      "original": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+      "detail": 0.0,
+      "shape": [
+        480,
+        720,
+        3
+      ],
+      "dtype": "uint16",
+      "pixels": "48a9c00e4268929b47b97f6bc71d45f86406fdb2c5a85a2a30005a88e22e7abc"
+    },
+    "menu.tiff": {
+      "tiff": "52361b9045fdc371a046a946ec99323cafa6c19158b230ce70c230c152d9a915",
+      "proof": "e92680d5e48ff24749742bc96a640e848f20535414922c8100a4d3a08d8c61ec",
+      "verified": true,
+      "source": "Uno/B.dng",
+      "original": "c6df1b859c72ddcf26fa18deff9393d30323ece6e227f3669691d41816c5b884",
+      "detail": 0.0,
+      "shape": [
+        480,
+        720,
+        3
+      ],
+      "dtype": "uint16",
+      "pixels": "6bb7f3dd284fc746d44130b3c8dfca9bbdb9fa4c3dffd64f1a0cead8cf4b2a31"
+    },
+    "rapida.tiff": {
+      "tiff": "2f40d8a63d0752a0c6b20d3a31ef686e0f592f4c49567fbf53eb4c2bea1b2011",
+      "proof": "e8cb44a69516effab7d62683bc6b9fb49f2a217b445f2d0945e1af33f67d157a",
+      "verified": true,
+      "source": "Uno/B.dng",
+      "original": "c6df1b859c72ddcf26fa18deff9393d30323ece6e227f3669691d41816c5b884",
+      "detail": 0.0,
+      "shape": [
+        480,
+        720,
+        3
+      ],
+      "dtype": "uint16",
+      "pixels": "6bb7f3dd284fc746d44130b3c8dfca9bbdb9fa4c3dffd64f1a0cead8cf4b2a31"
+    }
+  },
+  "history": {
+    "Uno/A.dng": {
+      "outputs": [
+        "fija.tiff"
+      ],
+      "sharpen": 0,
+      "source": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+      "sha256": "76e451a0c1ede4b128ed07a3891b330d10093ac9b4df2f38a6e285889492de6f"
+    }
+  },
+  "originals": {
+    "Dos/A.dng": "c6df1b859c72ddcf26fa18deff9393d30323ece6e227f3669691d41816c5b884",
+    "Dos/B.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+    "Dos/C.dng": "c6df1b859c72ddcf26fa18deff9393d30323ece6e227f3669691d41816c5b884",
+    "Dos/D.dng": "714bcfbeba199d5a16698dc9ffbfec1c9c612dcb76f15757a02e8b032de7679c",
+    "Tomas/A-error.tiff": "e14e7408990dc136663693d7e57816e5e10b2c0668ede991ca62072d380c3d7a",
+    "Tomas/B ñ.tiff": "1b467e1bbf8d9cbe22b9f9094bc018d2a2d2dc75a2f83938046ee436d40b9d24",
+    "Tomas/C toma de control y referencia 02.tiff": "bca7126a4b01d41a5100461a893b63e1499135fe769b30a850b9040adbb38caa",
+    "Tomas/D & 03.tiff": "1f34fac8f5dd8a7b92b8801e8ec1fdb5b2c726bd401fce44882b992ab04395d8",
+    "Uno/A.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+    "Uno/B.dng": "c6df1b859c72ddcf26fa18deff9393d30323ece6e227f3669691d41816c5b884",
+    "Uno/C.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+    "Uno/D.dng": "714bcfbeba199d5a16698dc9ffbfec1c9c612dcb76f15757a02e8b032de7679c"
+  },
+  "side": "python",
+  "cli": "98fa5aec4670c0111f1fee44f65953ccd851d59aa9579e455117d42696223e98",
+  "screens": {}
+}

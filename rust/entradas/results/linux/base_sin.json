@@ -1,0 +1,661 @@
+{
+  "cli": "fc5ac94da842b7fe4c55a6b6958acae2bfb5e5d5648b6f141c97feca28e530dd",
+  "exif": null,
+  "cases": [
+    {
+      "args": [
+        "raw-info",
+        "folder"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "5fdf011250d93113070ff5ea4c2f1a08e2edcee26ecc9f676875eda96399c9fb",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "folder",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "32c94b6462aed2bae2531276bc9b0cf669924ba00e438d3d22c431d8272bf325",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "561284619ae93383982afc599d1804d0710badcf84015a46f7016b552cc67828"
+        }
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr",
+        "files"
+      ]
+    },
+    {
+      "args": [
+        "raw-info",
+        "empty.nef"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "f9a5964769a0e2616d2c89174589ea92f516c1eef1b0617cf312e1dd746b1954",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "empty.nef",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "ab9343ac03d821db6cfb245431fb95a5af101e56347db38c31ea9a18359e6f40",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "0112646321e8bf5a79888bffd35180fca05c9d9a6fa5f60ac6e6174e04b22498"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "ab9343ac03d821db6cfb245431fb95a5af101e56347db38c31ea9a18359e6f40",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "0112646321e8bf5a79888bffd35180fca05c9d9a6fa5f60ac6e6174e04b22498"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "damaged.nef"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "43c8e7cde38ec991e8fc1f2786e9db8af7eeff18e54cea851500e51bdcab9d54",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "damaged.nef",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "7370f899886cfcabc6d671d2ae1072c2449625c116cb430b0efe8c15de5240f9",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "176f24a8dbdf3a075bde54bef1919a9ad6fd256fce09015a9cb80dfd2423fdf3"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "7370f899886cfcabc6d671d2ae1072c2449625c116cb430b0efe8c15de5240f9",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "176f24a8dbdf3a075bde54bef1919a9ad6fd256fce09015a9cb80dfd2423fdf3"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "broken.DNG"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "c03b92550e128fef5176d41b15d51b3d0f8f23e81d2bad5678af9d8effae52a8",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "broken.DNG",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "ac00c471a1c6530debaab831ffd2a28133a956176a2a7a4b1c5ad723139d87b0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "db1477267a76de8895e7e7ef712aec9141c8f5c8896b26ecfb22bcb8f2e2e00d"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "ac00c471a1c6530debaab831ffd2a28133a956176a2a7a4b1c5ad723139d87b0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "db1477267a76de8895e7e7ef712aec9141c8f5c8896b26ecfb22bcb8f2e2e00d"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "sample.xyz"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "73d6466855d0806e4c59bdbc00560e4de0a2333700e5ca319648c9a2a97b6635",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "sample.xyz",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "8b1c396dda17b775b8cffa61661ef7df4c560ffee48c0e0885e20693bdc6ca14",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "81375b2fb7d957314e2c8357ba53c36112ce453f85eb1d8f0ac3ed3d92c78959"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "8b1c396dda17b775b8cffa61661ef7df4c560ffee48c0e0885e20693bdc6ca14",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "81375b2fb7d957314e2c8357ba53c36112ce453f85eb1d8f0ac3ed3d92c78959"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "cámara ñ.raw"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "b92446d9460ab044455ff839384ebfbcb2c0477d16e6a1d9c66d2cad4030b4ad",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "cámara ñ.raw",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "f34e8f0e3c91425b17fb6e2fca7e0fb39766936ecf8867a3778880e349e02985",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "5f33fecf6fb4c763170529985c41093e0fabdab738bd030d74afa11c6905b554"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "f34e8f0e3c91425b17fb6e2fca7e0fb39766936ecf8867a3778880e349e02985",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "5f33fecf6fb4c763170529985c41093e0fabdab738bd030d74afa11c6905b554"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "bad.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "34a1e6a47f59466b0a4ea294f7fe7acc6c72bdc8966356833982752112600677",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "34a1e6a47f59466b0a4ea294f7fe7acc6c72bdc8966356833982752112600677",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "bad.tiff",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "5722bb5a35d031f0d0ccb12231a2ad6b5fe631a282fdb084ac5104eaad69a443",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "2e9dd831c9277d68ce6688b4797b2a79ad19658768874c2c027736c00a647d95"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "5722bb5a35d031f0d0ccb12231a2ad6b5fe631a282fdb084ac5104eaad69a443",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "2e9dd831c9277d68ce6688b4797b2a79ad19658768874c2c027736c00a647d95"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "bad.png"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "409d075944e698f5898948422d5542e59e19edc386645c6ad3f358d3ac44a6e0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "409d075944e698f5898948422d5542e59e19edc386645c6ad3f358d3ac44a6e0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "bad.png",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "eece67898e38df61c794f3a8ffd57145ac974a62c410873175605b4fb21f9482",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a45510d937ac435eebe4ebc87efbcc89c28c21d3b00ec0748a0fb551de0d6222"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "eece67898e38df61c794f3a8ffd57145ac974a62c410873175605b4fb21f9482",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a45510d937ac435eebe4ebc87efbcc89c28c21d3b00ec0748a0fb551de0d6222"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "carta.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "edbe9a054cc2339b99f9b80ab30174ad3daae2213f7cc96c4f16d95fd9744944",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "edbe9a054cc2339b99f9b80ab30174ad3daae2213f7cc96c4f16d95fd9744944",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "carta.tiff",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "adf5826ff3736e82c0c6299e60726a98c8cc8a3b5555edf4d9585f22d54faa89",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "6b5f0568693c4a5f2ac7ded474b496177d90061faa9e6ceba59a03817269b182"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "adf5826ff3736e82c0c6299e60726a98c8cc8a3b5555edf4d9585f22d54faa89",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "6b5f0568693c4a5f2ac7ded474b496177d90061faa9e6ceba59a03817269b182"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "missing.NEF"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "38d02fe73ca9ac8a26ef11a761f3c7031402f80291a762e08cf25f87efa8289f",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "38d02fe73ca9ac8a26ef11a761f3c7031402f80291a762e08cf25f87efa8289f",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "missing.NEF",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "8f3f726ba00becc98aba800fd9765f5ef6e30353c2644f145cc36691108e10d4",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "8f3f726ba00becc98aba800fd9765f5ef6e30353c2644f145cc36691108e10d4",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "camera.NEF"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "4f44ce06813f92a86c9415eef630d0090713e5236d10bc4eede50ee74b08135d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "camera.NEF",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "19c48438989b45c03dbc73e011acb6e051c10db966434150972eb2a02a1e0d01",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a2796d4d77690e0456e5424d8eae4de23bfe1d33d0efbdac713cde1b59d19671"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "19c48438989b45c03dbc73e011acb6e051c10db966434150972eb2a02a1e0d01",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a2796d4d77690e0456e5424d8eae4de23bfe1d33d0efbdac713cde1b59d19671"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "develop",
+        "folder",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "5fdf011250d93113070ff5ea4c2f1a08e2edcee26ecc9f676875eda96399c9fb",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "empty.nef",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "46e6a8a53f7ee2a9fa91574e1f9ebcb3ebc1106f5c4b4815f5a131b5ea341abe",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "broken.DNG",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "46e6a8a53f7ee2a9fa91574e1f9ebcb3ebc1106f5c4b4815f5a131b5ea341abe",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "cámara ñ.raw",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "46e6a8a53f7ee2a9fa91574e1f9ebcb3ebc1106f5c4b4815f5a131b5ea341abe",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    }
+  ],
+  "inputs": {
+    "array.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bad.png": "4c4b6a3be1314ab86138bef4314dde022e600960d8689a2c8f8631802d20dab6",
+    "bad.tiff": "2aba11a149b5001985bc25da1796938c6b4ccfa7a379769bbf5e4cd26b4b3e7f",
+    "big.tif": "ea50985d8479da131a150350cb5fc7a94f80a33df6ee4fd53e368624fdff64dd",
+    "broken.DNG": "e14e7408990dc136663693d7e57816e5e10b2c0668ede991ca62072d380c3d7a",
+    "camera.NEF": "6fcf5d4079368f7a2ac1c4c9b7638b524bcfe83c8209a2a91d3afed5d12e8cc7",
+    "carta.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+    "cámara ñ.raw": "f526795c95399cea27c055c842c3d6ab018ed0fa4f66f701c28ab22dec28237b",
+    "damaged.nef": "c4b2220b1d5e0e668f474c2b3b50a0ae8a4fd5f48c4a6f05ce1efd5edd74a332",
+    "empty.nef": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "empty.tif": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "firma.dat": "0f530bbaaf4d1bb18b28a4ab4a64d1a99d4efe12073a3fa2d59f18a7b472e6fd",
+    "folder": "dir",
+    "incomplete.tif": "669a62e8636dffaf789522e8c2a45576439b40bf3002b714fb9160e632dee423",
+    "little.tiff": "75a2a13326b2a4a0b2265dbc2d0a91bfc7b540f0b10b5b9abd2a3fc9d7b83016",
+    "nulo.json": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "objeto.json": "15b5eb78d0419c1007789aab49c0c7f6d079142a815ed17e6bd7b367e9612617",
+    "otro.sufijo": "8ea2f9238ed6a16b2e0d80b5aa0a9d5a1cfdf44b39a7618abbd73271f105eeb5",
+    "r.yml": "2c7d7cfb7bc83d5a0a3b10045fbd4dc3607fd095b00a46397afc06174de7799e",
+    "sample.xyz": "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb",
+    "sin_nombre": "0f530bbaaf4d1bb18b28a4ab4a64d1a99d4efe12073a3fa2d59f18a7b472e6fd",
+    "texto": "4299d8d784c238edab2c3f6bc3bfda62f0e9c24701490736a7f482a87a90bab0",
+    "texto.json": "3171dd9691582f8a8c412771ca9df6b8edfaded99286d9be9ab35cf9dc83b168",
+    "truncated.png": "e5ae3b46c1dc663f820dc298a7ae94cd46e966d5d995344ee4d2306a41436488",
+    "vacio.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "version.tif": "61bd52a9a2752a0fb8a62e73dc878c38f77ace02075ab1420afad21d3cd7f3f0",
+    "zero.jpg": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "originals": true
+}

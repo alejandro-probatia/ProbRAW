@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProbRAW · Comprobación funcional</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#163140;font:16px/1.52 system-ui,sans-serif}
+main,header>div{max-width:1140px;margin:auto;padding:30px 26px}
+header{background:#102f41;color:white;border-bottom:5px solid #1a9389}
+nav,p{margin:.75rem 0}header p{color:#d1e1e9;max-width:78ch}header small{font-weight:700;letter-spacing:.16em;color:#8ee8d5}
+h1,h2,h3{margin:0;line-height:1.2}h1{font-size:clamp(1.65rem,4vw,2.65rem);margin:.5rem 0}h2{margin-top:1.4em}
+header a{color:#baf4e8}a{color:#00586a;text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:14px}
+.grid>div,article,.table{background:white;border-radius:9px;padding:20px;border:1px solid #d6dfe4}
+.grid>div{border-top:4px solid #b33f32}.grid b{font-size:1.13rem}.grid p{margin:.4rem 0 0}
+article{margin:10px 0;display:grid;grid-template-columns:minmax(208px,29%) 1fr;gap:22px}
+article p{margin:0 0 .5rem}article h3{font-size:1.05rem;margin:.45rem 0}
+span{display:inline-block;color:#38556d;background:#e8eef3;font-weight:650;font-size:.86rem;border-radius:5px;padding:2px 8px}
+.s0,.blocked{background:#fce5df;color:#952a1a}.s1,.s3,.different{background:#fff0ca;color:#764300}
+.s5,.matched,.matched_error{background:#d6f4e9;color:#125649}
+code{font: .89rem/1.45 ui-monospace,monospace;background:#eff3f6;padding:2px 4px;overflow-wrap:anywhere}
+summary{cursor:pointer;color:#065869;font-weight:600;font-size:.93rem}
+details p{margin:.5rem 0;color:#364e5d;font-size:.92rem}
+input{position:absolute;opacity:0}label{display:inline-block;margin:3px 4px 5px 0;padding:6px 13px;border-radius:24px;background:white;border:1px solid #aec2cd;cursor:pointer;font-size:.92rem}
+input:checked+label{background:#12495a;border-color:#12495a;color:white}
+input:focus-visible+label,summary:focus-visible{outline:3px solid #c37612}
+.table{overflow:auto;padding:12px}table{width:100%;border-collapse:collapse;text-align:left}
+td,th{padding:9px;border-bottom:1px solid #dee6ea}small{font-size:.83rem}
+@media(max-width:680px){article{display:block}article p{margin-top:.6rem}main,header>div{padding:18px 14px}}
+@media print{header{background:white;color:black}header p,header a,header small{color:#163140}input,label{display:none}
+article{display:grid!important}article,tr,.grid>div{break-inside:avoid}.table{overflow:visible}body{font-size:11pt}}
+
+#f0:checked ~ section article:not(.r0){display:none}
+#f1:checked ~ section article:not(.r1){display:none}
+#f2:checked ~ section article:not(.r2){display:none}
+#f3:checked ~ section article:not(.r3){display:none}
+#f4:checked ~ section article:not(.r4){display:none}
+#f5:checked ~ section article:not(.r5){display:none}
+</style></head><body>
+<header><div><small>PROBRAW 0.4.4 &nbsp; / &nbsp; 14 DIC 2026</small>
+<h1>Comprobación funcional de la versión Rust</h1>
+<p>La migración sigue en verificación. Mantener Python como referencia y para los flujos de trabajo que requieren exportación completa.</p>
+<nav><a href="#matriz">Acciones</a> &nbsp; · &nbsp; <a href="#casos">Pruebas de consola</a> &nbsp; · &nbsp; <a href="#datos">Evidencias</a> &nbsp; · &nbsp; <a href="INFORME.md">Informe técnico</a></nav></div></header>
+<main><div class="grid">
+<div><b>Ajustes por foto</b><p>La mochila indica +0,85 EV. Rust mantiene −1,25 EV de la foto anterior. El siguiente NEF sin mochila hereda +0,65 EV.</p></div>
+<div><b>Color de los TIFF</b><p>Para cada original, elegir sRGB o ProPhoto RGB produce el mismo archivo de 16 bits, sin ICC. Ocurre con un TIFF y con un NEF.</p></div>
+<div><b>Entrega del lote</b><p>Se pudo añadir una imagen. El botón para procesar la cola está inactivo. Generar un ICC desde la interfaz también está pendiente.</p></div>
+</div>
+<h2 id="matriz">Matriz de acciones</h2>
+<p>Contraste entre el manual, los menús de Python y Rust y los botones de Rust. Cada grupo puede incluir varias acciones. La valoración se limita al alcance descrito. Un comando relacionado puede cubrir solo una parte.</p>
+<input id="all" name="filter" type="radio" checked><label for="all">Todos · 34</label>
+<input id="f0" name="filter" type="radio"><label for="f0">Bloqueo · 4</label>
+<input id="f1" name="filter" type="radio"><label for="f1">Parcial · 11</label>
+<input id="f2" name="filter" type="radio"><label for="f2">Pendiente · 7</label>
+<input id="f3" name="filter" type="radio"><label for="f3">Diferencia · 3</label>
+<input id="f4" name="filter" type="radio"><label for="f4">Inspección · 5</label>
+<input id="f5" name="filter" type="radio"><label for="f5">Probado · 4</label>
+<section aria-label="Acciones por función">
+<article class="r0"><div><span class="s0">Bloqueo</span><h3>Ajustes por imagen y mochila</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L80">Manual · línea 80</a></small></div><div><p>Dos pruebas de escritorio con y sin mochila. Se omite el +0,85 guardado y el siguiente NEF hereda +0,65 EV. Tampoco apareció una mochila nueva al cambiar de foto.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Editar/Eliminar ajustes</p>
+</details>
+</div></article>
+<article class="r0"><div><span class="s0">Bloqueo</span><h3>Calibración e ICC de sesión</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L704">Manual · línea 704</a></small></div><div><p>Receta calibrada y pruebas acotadas de ArgyllCMS. Generar está inactivo. El lote automático con el NEF sin carta válida necesita Python. Falta captura de referencia válida.</p>
+<p><code>build-develop-profile</code> <code>build-profile</code> <code>validate-profile</code> <code>auto-profile-batch</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Perfil ICC/Usar perfil generado</p>
+<p><b>Botones Rust</b><br>Generar ICC con carta</p>
+</details>
+</div></article>
+<article class="r0"><div><span class="s0">Bloqueo</span><h3>TIFF final sin carta</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L457">Manual · línea 457</a></small></div><div><p>El botón guarda RGB de 16 bits sin ICC. sRGB y ProPhoto RGB producen bytes idénticos para cada original. El lote genérico por CLI requiere Python.</p>
+<p><code>develop</code> <code>batch-develop</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Rust</b><br>Archivo/Exportar TIFF...</p>
+<p><b>Botones Rust</b><br>Exportar TIFF de 16 bits</p>
+</details>
+</div></article>
+<article class="r0"><div><span class="s0">Bloqueo</span><h3>Revelar cola y derivados</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L545">Manual · línea 545</a></small></div><div><p>No se puede iniciar desde la interfaz. Pasan lotes TIFF en serie con ICC y claves explícitas. RAW, JPEG y dos trabajadores requieren Python.</p>
+<p><code>batch-develop</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Aplicar a selección · Aplicar a carpeta · Revelar cola</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Imágenes y miniaturas</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L249">Manual · línea 249</a></small></div><div><p>Cuatro selecciones desde la tira, incluida la carga del NEF completo. El explorador nativo filtra TIFF, PNG y NEF. Sin prueba positiva de DNG.</p>
+<p><code>raw-info</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Rust</b><br>Archivo/Abrir imagen... · Vista/Imagen anterior · Vista/Imagen siguiente</p>
+<p><b>Botones Rust</b><br>Anterior · Siguiente · Actualizar</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Recetas</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L735">Manual · línea 735</a></small></div><div><p>Se compararon recetas de revelado y su serialización. El restablecimiento se ofrece como botón. Falta validar el recorrido interactivo completo.</p>
+<p><code>develop</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Configuracion/Cargar receta... · Configuracion/Guardar receta...</p>
+<p><b>Solo en el menú Python</b><br>Configuracion/Receta por defecto</p>
+<p><b>Botones Rust</b><br>Cargar receta · Guardar receta · Receta por defecto</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Color, tono, detalle y ruido</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L564">Manual · línea 564</a></small></div><div><p>La exposición actúa sobre la receta. Vibrancia y enfoque están deshabilitados. Faltan los ajustes visuales independientes y su persistencia.</p>
+<p><code>develop</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Cuentagotas neutro · Restablecer color · Restablecer nitidez</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Revelado RAW y balance</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L735">Manual · línea 735</a></small></div><div><p>NEF científico y balance fijo contrastados. El balance de cámara y AHD devuelven 125. La disponibilidad local de AMaZE varía entre plataformas.</p>
+<p><code>raw-info</code> <code>develop</code> <code>check-amaze</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Aplicar balance fijo</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Carta, esquinas y parches</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L285">Manual · línea 285</a></small></div><div><p>Esquinas manuales y muestreo sintético coinciden. La detección automática requiere Python. No hay edición ni rejilla operativa en el escritorio.</p>
+<p><code>detect-chart</code> <code>sample-chart</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Importar JSON · Nueva personalizada · Editar tabla · Validar · Mostrar rejilla en el visor · Limpiar rejilla</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Consulta y aplicación del ICC</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L689">Manual · línea 689</a></small></div><div><p>Se puede consultar un perfil y elegir espacio de vista. La aplicación del perfil activo a cada foto y al TIFF final sigue pendiente.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Perfil ICC/Cargar perfil activo...</p>
+<p><b>Solo en el menú Rust</b><br>Perfil ICC/Consultar perfil...</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Monitor e histograma</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L804">Manual · línea 804</a></small></div><div><p>Los diagnósticos coinciden. Cambiaron la vista y la entrada del histograma del TIFF al cambiar de espacio de imagen. No cambiaron en NEF. Falta monitor físico.</p>
+<p><code>check-display-profile</code> <code>check-color-environment</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Rust</b><br>Perfil ICC/Perfil de monitor · Perfil ICC/Entorno de color</p>
+<p><b>Botones Rust</b><br>Perfil de monitor · Entorno de color</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Gestionar la cola</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L520">Manual · línea 520</a></small></div><div><p>Añadir produjo una fila. El ensayo de sesiones conserva cola y perfiles. Falta recorrer la gestión de errores por fila.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Rust</b><br>Archivo/Añadir selección a la cola</p>
+<p><b>Botones Rust</b><br>Añadir selección a la cola · Añadir selección · Añadir RAW de sesión · Asignar perfil activo · Quitar seleccionados · Limpiar cola</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Identidades y Proof</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L835">Manual · línea 835</a></small></div><div><p>Claves efímeras, creación en lote acotado, prueba válida y manipulación comprobadas. La entrega completa desde la cola sigue bloqueada.</p>
+<p><code>proof-keygen</code> <code>verify-proof</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Rust</b><br>Ajustes de imagen/Verificar Proof…</p>
+<p><b>Botones Rust</b><br>Verificar Proof…</p>
+</details>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>C2PA</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L784">Manual · línea 784</a></small></div><div><p>Se ejercitaron diagnóstico y verificación con muestras. Falta demostrar firma integrada en los derivados de la aplicación.</p>
+<p><code>check-c2pa</code> <code>verify-c2pa</code></p>
+</div></article>
+<article class="r1"><div><span class="s1">Parcial</span><h3>Herramientas</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L221">Manual · línea 221</a></small></div><div><p>Informe de herramientas verificado en la consola. Falta la entrada de diagnóstico del menú original.</p>
+<p><code>check-tools</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Ayuda/Diagnóstico herramientas...</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Guardar perfiles y copiar ajustes</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L486">Manual · línea 486</a></small></div><div><p>Los tres grupos de botones están deshabilitados. Leer un identificador de perfil al encolar cubre solo una parte del flujo.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Archivo/Aplicar ajustes a selección</p>
+<p><b>Botones Rust</b><br>Guardar ×3 · Aplicar a controles ×3 · Aplicar a seleccion ×3 · Copiar de imagen ×3 · Pegar a imagen ×3</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Recorte y nivelado</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L249">Manual · línea 249</a></small></div><div><p>Herramientas inactivas en la barra nativa. Faltan las órdenes de limpieza del menú de referencia.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Ajustes de imagen/Seleccionar recorte · Ajustes de imagen/Limpiar recorte · Ajustes de imagen/Nivelar horizontal · Ajustes de imagen/Nivelar vertical · Ajustes de imagen/Limpiar nivelado</p>
+<p><b>Botones Rust</b><br>Seleccionar recorte · Nivelar horizontal · Nivelar vertical</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Nitidez y medición MTF</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L616">Manual · línea 616</a></small></div><div><p>Coincidió el recorte NPZ del trabajador interno. La selección de borde, medición, ampliación del gráfico y exportación están inactivas.</p>
+<p><code>mtf-roi-worker</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Seleccionar borde · Actualizar · Nitidez automática · Ampliar · Copiar datos · Exportar CSV · Limpiar</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Gamut, muestras Lab y ΔE</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L405">Manual · línea 405</a></small></div><div><p>El cuentagotas está inactivo. Falta demostrar comparación 3D y 2D, lectura en píxel real y comparación entre conjuntos.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Cuentagotas Lab</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Caché del visor</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L851">Manual · línea 851</a></small></div><div><p>Coincidió el caso de caché de develop. Están inactivos los botones 1:1 de archivo y carpeta.</p>
+<p><code>develop</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Botones Rust</b><br>Caché 1:1 actual · Caché 1:1 carpeta</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Configuración global e idioma</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L772">Manual · línea 772</a></small></div><div><p>No se encontró el diálogo equivalente de configuración global. Queda contrastar persistencia, idiomas, firma y ajustes de monitor.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Configuracion/Configuracion global...</p>
+</details>
+</div></article>
+<article class="r2"><div><span class="s2">Pendiente</span><h3>Actualización asistida</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L144">Manual · línea 144</a></small></div><div><p>Falta la orden del menú. Una prueba Python de selección de instalador falla en Linux. Sin descargas ni actualización real.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Python</b><br>Ayuda/Buscar actualizaciones...</p>
+</details>
+</div></article>
+<article class="r3"><div><span class="s3">Diferencia</span><h3>Intercambio CGATS</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L285">Manual · línea 285</a></small></div><div><p>En ejecución libre cambió CREATED. Con idéntico instante UTC se reprodujeron 14 TI3 completos y tres errores.</p>
+<p><code>export-cgats</code></p>
+</div></article>
+<article class="r3"><div><span class="s3">Diferencia</span><h3>Metadatos</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L231">Manual · línea 231</a></small></div><div><p>En copias distintas cambian fechas del sistema de archivos. Sobre el mismo archivo con tiempos controlados se obtuvo igualdad. Dos variantes delegadas.</p>
+<p><code>metadata</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Solo en el menú Rust</b><br>Ajustes de imagen/Metadatos</p>
+<p><b>Botones Rust</b><br>Metadatos</p>
+</details>
+</div></article>
+<article class="r3"><div><span class="s3">Diferencia</span><h3>Rendimiento</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L851">Manual · línea 851</a></small></div><div><p>La memoria disponible cambió en Linux incluso entre lecturas del mismo motor. La recomendación observada se mantuvo.</p>
+<p><code>tune-performance</code></p>
+</div></article>
+<article class="r4"><div><span class="s4">Inspección</span><h3>Carpetas, recientes y estadísticas</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L185">Manual · línea 185</a></small></div><div><p>Hay controles para explorar, actualizar y elegir carpetas. Falta recorrer recientes, ubicaciones desconectadas y todos los cuadros de sistema.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Archivo/Abrir carpeta...</p>
+<p><b>Botones Rust</b><br>Inicio · Abrir carpeta... · Recargar · Usar carpeta actual ×2 · Abrir reciente · Actualizar lista · Actualizar estadísticas</p>
+</details>
+</div></article>
+<article class="r4"><div><span class="s4">Inspección</span><h3>Pestañas y paneles</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L160">Manual · línea 160</a></small></div><div><p>Se usaron las tres pestañas. Los títulos de secciones despliegan controles. Abrir el panel no demuestra que los ajustes se apliquen.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Configuracion/Ir a pestaña Sesión · Configuracion/Ir a pestaña Revelado · Configuracion/Ir a pestaña Cola · Vista/Ir a Nitidez</p>
+<p><b>Solo en el menú Rust</b><br>Ajustes de imagen/Color y contraste · Ajustes de imagen/RAW / exportación</p>
+<p><b>Botones Rust</b><br>RAW Global · Color · Claro · Gradacion de color · Revelado base · Exportar derivados</p>
+</details>
+</div></article>
+<article class="r4"><div><span class="s4">Inspección</span><h3>Vista, zoom y comparación</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L249">Manual · línea 249</a></small></div><div><p>Acciones visuales conectadas en Qt. El giro afecta a la vista. Queda revisar a escala real con monitor y eventos físicos.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Vista/Comparar original/resultado · Vista/Pantalla completa · Vista/Restablecer distribución</p>
+<p><b>Solo en el menú Rust</b><br>Vista/Ampliar · Vista/Reducir · Vista/Zoom 1:1 · Vista/Encajar</p>
+<p><b>Botones Rust</b><br>Pantalla completa · Comparar original / resultado · Enfocar visor · Reducir · Ampliar · Zoom 1:1 · Encajar · Girar izquierda · Girar derecha</p>
+</details>
+</div></article>
+<article class="r4"><div><span class="s4">Inspección</span><h3>Guardar vista PNG</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L249">Manual · línea 249</a></small></div><div><p>El manejador escribe el búfer colorimétrico. No se ejercitó el diálogo de guardado PNG.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Archivo/Guardar vista previa PNG</p>
+</details>
+</div></article>
+<article class="r4"><div><span class="s4">Inspección</span><h3>Información y salida</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L134">Manual · línea 134</a></small></div><div><p>Acciones propias de la ventana. Se comprobaron las conexiones en el código. Sin interacción con los diálogos del sistema.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Archivo/Salir · Ayuda/Acerca de ProbRAW</p>
+</details>
+</div></article>
+<article class="r5"><div><span class="s5">Probado</span><h3>Sesión y rutas</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L168">Manual · línea 168</a></small></div><div><p>Se creó y guardó la sesión de ensayo. Seis cotejos de escritura y reapertura cubren formato actual, anterior, rutas, cola y perfiles.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Archivo/Crear sesión... · Archivo/Abrir sesión... · Archivo/Guardar sesión</p>
+<p><b>Botones Rust</b><br>Crear sesión · Abrir sesión · Guardar sesión</p>
+</details>
+</div></article>
+<article class="r5"><div><span class="s5">Probado</span><h3>Deshacer y rehacer exposición</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L580">Manual · línea 580</a></small></div><div><p>Los manejadores del historial devolvieron 0 y después −1,25 EV. La exportación de control cambió de huella.</p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Editar/Deshacer · Editar/Rehacer</p>
+</details>
+</div></article>
+<article class="r5"><div><span class="s5">Probado</span><h3>Informes de calidad</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L376">Manual · línea 376</a></small></div><div><p>Comparación de dos informes de ensayo con coincidencia estricta por CLI. No califica la exactitud de una cámara.</p>
+<p><code>compare-qa-reports</code></p>
+<details><summary>Ver acciones registradas</summary>
+<p><b>Menú en ambas interfaces</b><br>Perfil ICC/Comparar reportes QA...</p>
+<p><b>Botones Rust</b><br>Comparar informes QA…</p>
+</details>
+</div></article>
+<article class="r5"><div><span class="s5">Probado</span><h3>Protección de originales y versiones</h3><small><a href="../../docs/MANUAL_USUARIO.es.md#L923">Manual · línea 923</a></small></div><div><p>En la muestra no cambiaron los archivos previos. El conflicto produjo kept_v003.tiff y kept-audit_v002.tiff sin sobrescribir.</p>
+<p><code>develop</code> <code>batch-develop</code></p>
+</div></article>
+</section><h2 id="casos">Consola sin delegación</h2>
+<p>Los 28 escenarios se ejecutaron en cada entorno. Los números corresponden a los códigos de salida de Python y Rust, en ese orden. El código 125 exige recurrir a la referencia. Un error idéntico cuenta como coincidencia del diagnóstico.</p>
+<div class="table"><table><thead><tr><th>Escenario</th><th>Windows</th><th>Linux bajo WSL2</th></tr></thead><tbody>
+<tr><th scope="row">check-tools</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">check-color-environment</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">check-display-profile</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">check-amaze</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched_error">Mismo error</span> <small>2 / 2</small></td>
+</tr>
+<tr><th scope="row">check-c2pa</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">tune-performance</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="different">Diferencia</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">qa</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">roi</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">metadata</th>
+<td><span class="different">Diferencia</span> <small>0 / 0</small></td>
+<td><span class="different">Diferencia</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">chart-manual</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">chart-auto</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+<tr><th scope="row">sample</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">cgats</th>
+<td><span class="different">Diferencia</span> <small>0 / 0</small></td>
+<td><span class="different">Diferencia</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">calibrate</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">auto-batch</th>
+<td><span class="matched_error">Mismo error</span> <small>2 / 2</small></td>
+<td><span class="matched_error">Mismo error</span> <small>2 / 2</small></td>
+</tr>
+<tr><th scope="row">auto-nef</th>
+<td><span class="blocked">Requiere Python</span> <small>2 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>2 / 125</small></td>
+</tr>
+<tr><th scope="row">linear</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">tone</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">existing</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">malformed</th>
+<td><span class="blocked">Requiere Python</span> <small>2 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>2 / 125</small></td>
+</tr>
+<tr><th scope="row">bad-algorithm</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">cache</th>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+<td><span class="matched">Coincide</span> <small>0 / 0</small></td>
+</tr>
+<tr><th scope="row">nef-ahd</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+<tr><th scope="row">nef-camera</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+<tr><th scope="row">generic</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+<tr><th scope="row">jpeg</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+<tr><th scope="row">parallel</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+<tr><th scope="row">batch-nef</th>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+<td><span class="blocked">Requiere Python</span> <small>0 / 125</small></td>
+</tr>
+</tbody></table></div><h2 id="datos">Evidencias</h2>
+<p>Ensayos locales sin pantalla en Windows y Ubuntu 22.04 bajo WSL2. Un único NEF real, reutilizado para probar el cambio de fotografía. Sin validación de macOS, de un monitor físico ni de la calibración con una carta real.</p>
+<h3>Windows</h3><p><a href="results/Windows/batch-repeat.json">batch-repeat</a> · <a href="results/Windows/battery.json">battery</a> · <a href="results/Windows/controls.json">controls</a> · <a href="results/Windows/desktop-probe.json">desktop-probe</a> · <a href="results/Windows/desktop-seeded.json">desktop-seeded</a> · <a href="results/Windows/hybrid.json">hybrid</a> · <a href="results/Windows/paths.json">paths</a> · <a href="results/Windows/python.json">python</a> · <a href="results/Windows/reference.json">reference</a></p>
+<h3>Linux</h3><p><a href="results/Linux/batch-repeat.json">batch-repeat</a> · <a href="results/Linux/battery.json">battery</a> · <a href="results/Linux/controls.json">controls</a> · <a href="results/Linux/desktop-probe.json">desktop-probe</a> · <a href="results/Linux/desktop-seeded.json">desktop-seeded</a> · <a href="results/Linux/hybrid.json">hybrid</a> · <a href="results/Linux/paths.json">paths</a> · <a href="results/Linux/python.json">python</a> · <a href="results/Linux/reference.json">reference</a></p>
+<p><a href="SHA256SUMS">Huellas de verificación</a> · <a href="INFORME.md">Alcance y criterios de aceptación</a></p></main></body></html>

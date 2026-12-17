@@ -1,0 +1,1641 @@
+{
+  "cli": "60f10f4b38b8466a96178144456d0ca3d0b72b4211d0fb2bb4c87336621cbabd",
+  "probe": "8fb804947cd5ebfbab1b16859bdacdcb1574df8889219581e5926b61285298df",
+  "checks": {
+    "python": {
+      "inicio": {
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/01-bien.TIF",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "tasks": [],
+        "activity": "Sin tareas en ejecución",
+        "status": "Sesion activa: Procesado",
+        "summary": "Elementos: 4 | Pendientes: 4 | OK: 0 | Error: 0",
+        "log": "",
+        "monitor": [
+          1,
+          0
+        ],
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/01-bien.TIF",
+            "development_profile_id": "",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "development_profile_id": "",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "development_profile_id": "",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "development_profile_id": "",
+            "status": "pending",
+            "output_tiff": "",
+            "message": ""
+          }
+        ],
+        "count": "4",
+        "prompts": []
+      },
+      "mixta-progress": [
+        [
+          0,
+          "queued",
+          0,
+          "En cola",
+          "En cola",
+          0,
+          "1 tarea activa | En cola: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          1,
+          "queued",
+          0,
+          "En cola",
+          "En cola",
+          0,
+          "1 tarea activa | En cola: $ROOT/Ensayo/01_ORG/02-rota.jpg",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          5,
+          "5%",
+          "Leyendo imagen",
+          2,
+          "1 tarea activa | Leyendo imagen: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          35,
+          "35%",
+          "Aplicando ajustes",
+          18,
+          "1 tarea activa | Aplicando ajustes: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          70,
+          "70%",
+          "Escribiendo TIFF",
+          35,
+          "1 tarea activa | Escribiendo TIFF: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "done",
+          100,
+          "100%",
+          "Completado",
+          50,
+          "1 tarea activa | Completado: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          1,
+          "processing",
+          5,
+          "5%",
+          "Leyendo imagen",
+          52,
+          "1 tarea activa | Leyendo imagen: $ROOT/Ensayo/01_ORG/02-rota.jpg",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          1,
+          "error",
+          100,
+          "Error",
+          "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+          100,
+          "1 tarea activa | cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+          "Ejecutando: Procesar cola de revelado"
+        ]
+      ],
+      "mixta": {
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 3 | Pendientes: 0 | OK: 0 | Error: 3",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Completado: OK",
+          "Finalizado",
+          "Sin tareas en ejecución",
+          1,
+          1
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          }
+        ],
+        "count": "3",
+        "prompts": []
+      },
+      "reposo": {
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 3 | Pendientes: 0 | OK: 0 | Error: 3",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          }
+        ],
+        "count": "3",
+        "prompts": []
+      },
+      "recuperada": {
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "error",
+            [
+              0,
+              "Error"
+            ],
+            "",
+            "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "error",
+            [
+              0,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              0,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Sesion activa: Procesado",
+        "summary": "Elementos: 3 | Pendientes: 0 | OK: 0 | Error: 3",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          },
+          {
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          }
+        ],
+        "count": "3",
+        "prompts": []
+      },
+      "reintento-progress": [
+        [
+          0,
+          "queued",
+          0,
+          "En cola",
+          "En cola",
+          0,
+          "1 tarea activa | En cola: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          5,
+          "5%",
+          "Leyendo imagen",
+          5,
+          "1 tarea activa | Leyendo imagen: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          35,
+          "35%",
+          "Aplicando ajustes",
+          35,
+          "1 tarea activa | Aplicando ajustes: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          70,
+          "70%",
+          "Escribiendo TIFF",
+          70,
+          "1 tarea activa | Escribiendo TIFF: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "done",
+          100,
+          "100%",
+          "Completado",
+          100,
+          "1 tarea activa | Completado: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ]
+      ],
+      "reintento": {
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 1 | Pendientes: 0 | OK: 0 | Error: 1",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Completado: OK",
+          "Finalizado",
+          "Sin tareas en ejecución",
+          1,
+          1
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          }
+        ],
+        "count": "1",
+        "prompts": []
+      },
+      "invalida-progress": [],
+      "invalida": {
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 1 | Pendientes: 0 | OK: 0 | Error: 1",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "session": [
+          {
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "development_profile_id": "",
+            "status": "error",
+            "output_tiff": "",
+            "message": "Archivo no encontrado o extensión incompatible"
+          }
+        ],
+        "count": "1",
+        "prompts": [
+          [
+            "Info",
+            "No hay archivos válidos para procesar en la cola."
+          ]
+        ]
+      },
+      "limpia": {
+        "queue": [],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Cola vaciada",
+        "summary": "Elementos: 0 | Pendientes: 0 | OK: 0 | Error: 0",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "session": [],
+        "count": "0",
+        "prompts": []
+      },
+      "vacia-progress": [],
+      "vacia": {
+        "queue": [],
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ],
+        "activity": "Sin tareas en ejecucion",
+        "status": "Cola vaciada",
+        "summary": "Elementos: 0 | Pendientes: 0 | OK: 0 | Error: 0",
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "session": [],
+        "count": "0",
+        "prompts": [
+          [
+            "Info",
+            "No hay elementos en cola."
+          ]
+        ]
+      }
+    },
+    "rust": {
+      "inicio": {
+        "activity": "Sin tareas en ejecución",
+        "count": "4",
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          0
+        ],
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/01-bien.TIF",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "pending",
+            [
+              0,
+              "0%"
+            ],
+            "",
+            ""
+          ]
+        ],
+        "session": [
+          {
+            "development_profile_id": "",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/01-bien.TIF",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "status": "pending"
+          },
+          {
+            "development_profile_id": "",
+            "message": "",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "status": "pending"
+          }
+        ],
+        "status": "Sesion activa: Procesado",
+        "summary": "Elementos: 4 | Pendientes: 4 | OK: 0 | Error: 0",
+        "tasks": []
+      },
+      "invalida": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "1",
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [
+          [
+            "Info",
+            "No hay archivos válidos para procesar en la cola."
+          ]
+        ],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "session": [
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "status": "error"
+          }
+        ],
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 1 | Pendientes: 0 | OK: 0 | Error: 1",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "invalida-progress": [],
+      "limpia": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "0",
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [],
+        "queue": [],
+        "session": [],
+        "status": "Cola vaciada",
+        "summary": "Elementos: 0 | Pendientes: 0 | OK: 0 | Error: 0",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "mixta": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "3",
+        "global": [
+          "Completado: OK",
+          "Finalizado",
+          "Sin tareas en ejecución",
+          1,
+          1
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "session": [
+          {
+            "development_profile_id": "",
+            "message": "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "status": "error"
+          },
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "status": "error"
+          },
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "status": "error"
+          }
+        ],
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 3 | Pendientes: 0 | OK: 0 | Error: 3",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "mixta-progress": [
+        [
+          0,
+          "queued",
+          0,
+          "En cola",
+          "En cola",
+          0,
+          "1 tarea activa | En cola: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          1,
+          "queued",
+          0,
+          "En cola",
+          "En cola",
+          0,
+          "1 tarea activa | En cola: $ROOT/Ensayo/01_ORG/02-rota.jpg",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          5,
+          "5%",
+          "Leyendo imagen",
+          2,
+          "1 tarea activa | Leyendo imagen: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          35,
+          "35%",
+          "Aplicando ajustes",
+          18,
+          "1 tarea activa | Aplicando ajustes: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          70,
+          "70%",
+          "Escribiendo TIFF",
+          35,
+          "1 tarea activa | Escribiendo TIFF: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "done",
+          100,
+          "100%",
+          "Completado",
+          50,
+          "1 tarea activa | Completado: $ROOT/Ensayo/01_ORG/01-bien.TIF",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          1,
+          "processing",
+          5,
+          "5%",
+          "Leyendo imagen",
+          52,
+          "1 tarea activa | Leyendo imagen: $ROOT/Ensayo/01_ORG/02-rota.jpg",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          1,
+          "error",
+          100,
+          "Error",
+          "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+          100,
+          "1 tarea activa | cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+          "Ejecutando: Procesar cola de revelado"
+        ]
+      ],
+      "recuperada": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "3",
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "error",
+            [
+              0,
+              "Error"
+            ],
+            "",
+            "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "error",
+            [
+              0,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              0,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "session": [
+          {
+            "development_profile_id": "",
+            "message": "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "status": "error"
+          },
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "status": "error"
+          },
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "status": "error"
+          }
+        ],
+        "status": "Sesion activa: Procesado",
+        "summary": "Elementos: 3 | Pendientes: 0 | OK: 0 | Error: 3",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "reintento": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "1",
+        "global": [
+          "Completado: OK",
+          "Finalizado",
+          "Sin tareas en ejecución",
+          1,
+          1
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "session": [
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "status": "error"
+          }
+        ],
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 1 | Pendientes: 0 | OK: 0 | Error: 1",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "reintento-progress": [
+        [
+          0,
+          "queued",
+          0,
+          "En cola",
+          "En cola",
+          0,
+          "1 tarea activa | En cola: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          5,
+          "5%",
+          "Leyendo imagen",
+          5,
+          "1 tarea activa | Leyendo imagen: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          35,
+          "35%",
+          "Aplicando ajustes",
+          35,
+          "1 tarea activa | Aplicando ajustes: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "processing",
+          70,
+          "70%",
+          "Escribiendo TIFF",
+          70,
+          "1 tarea activa | Escribiendo TIFF: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ],
+        [
+          0,
+          "done",
+          100,
+          "100%",
+          "Completado",
+          100,
+          "1 tarea activa | Completado: $ROOT/Ensayo/01_ORG/03-nueva.png",
+          "Ejecutando: Procesar cola de revelado"
+        ]
+      ],
+      "reposo": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "3",
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [],
+        "queue": [
+          [
+            "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ],
+          [
+            "$ROOT/Ensayo/01_ORG/04.txt",
+            "Actual",
+            "error",
+            [
+              100,
+              "Error"
+            ],
+            "",
+            "Archivo no encontrado o extensión incompatible"
+          ]
+        ],
+        "session": [
+          {
+            "development_profile_id": "",
+            "message": "cannot identify image file '$ROOT/Ensayo/01_ORG/02-rota.jpg'",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/02-rota.jpg",
+            "status": "error"
+          },
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/03-nueva.png",
+            "status": "error"
+          },
+          {
+            "development_profile_id": "",
+            "message": "Archivo no encontrado o extensión incompatible",
+            "output_tiff": "",
+            "source": "$ROOT/Ensayo/01_ORG/04.txt",
+            "status": "error"
+          }
+        ],
+        "status": "Completado: Procesar cola de revelado",
+        "summary": "Elementos: 3 | Pendientes: 0 | OK: 0 | Error: 3",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "vacia": {
+        "activity": "Sin tareas en ejecucion",
+        "count": "0",
+        "global": [
+          "Listo",
+          "Tiempo: --",
+          "Sin operación en curso",
+          1,
+          0
+        ],
+        "log": "",
+        "monitor": [
+          1,
+          1
+        ],
+        "prompts": [
+          [
+            "Info",
+            "No hay elementos en cola."
+          ]
+        ],
+        "queue": [],
+        "session": [],
+        "status": "Cola vaciada",
+        "summary": "Elementos: 0 | Pendientes: 0 | OK: 0 | Error: 0",
+        "tasks": [
+          [
+            "1",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ],
+          [
+            "2",
+            "Procesar cola de revelado",
+            "Completado",
+            "OK"
+          ]
+        ]
+      },
+      "vacia-progress": []
+    }
+  },
+  "screens": {
+    "inicio": {
+      "python": "46714c4f8849bb81a3607d95b6e348238cd3a8e4bfa82ff5177f2ad07893fb32",
+      "rust": "46714c4f8849bb81a3607d95b6e348238cd3a8e4bfa82ff5177f2ad07893fb32",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "mixta": {
+      "python": "17bca7eb593f6a1c0afd6bd7ebdbe07a7071eba45cfa255b5b5ec8635c4218d8",
+      "rust": "17bca7eb593f6a1c0afd6bd7ebdbe07a7071eba45cfa255b5b5ec8635c4218d8",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "reposo": {
+      "python": "2b2861f6e67913ad45ae3fba6ccf1b679c206ce4e55d60d14829b9add0548cb0",
+      "rust": "2b2861f6e67913ad45ae3fba6ccf1b679c206ce4e55d60d14829b9add0548cb0",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "recuperada": {
+      "python": "f3f6a48bc19c79c0a4b934c56f9cad957f58f59940911d132fdc5038c6db8442",
+      "rust": "f3f6a48bc19c79c0a4b934c56f9cad957f58f59940911d132fdc5038c6db8442",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "reintento": {
+      "python": "60e17e58a079cc6829aa3a385b6460674f78d7e45f3d9e5cc4d8511b00e13d32",
+      "rust": "60e17e58a079cc6829aa3a385b6460674f78d7e45f3d9e5cc4d8511b00e13d32",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "invalida": {
+      "python": "8fcd4fc0241a1d3c6aa3a3647c8a50ec0f6ea1eb05352491555473b88564115e",
+      "rust": "8fcd4fc0241a1d3c6aa3a3647c8a50ec0f6ea1eb05352491555473b88564115e",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "limpia": {
+      "python": "ad3ca395913e440271f94fe85ae4e54d5b2057de566ca21636700465aa668798",
+      "rust": "ad3ca395913e440271f94fe85ae4e54d5b2057de566ca21636700465aa668798",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    },
+    "vacia": {
+      "python": "ad3ca395913e440271f94fe85ae4e54d5b2057de566ca21636700465aa668798",
+      "rust": "ad3ca395913e440271f94fe85ae4e54d5b2057de566ca21636700465aa668798",
+      "pixels": 0,
+      "dimensions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "bounds": null
+    }
+  },
+  "files": {
+    "python": {
+      "02_DRV/03-nueva.tiff.probraw.proof.json": "65be9d09ae64b3654894c6d7b097ce277e00dc850bcb3858d57cab020e7807f1",
+      "02_DRV/01-bien_v002.tiff.probraw.proof.json": "ed0b100e3d2f3a6cf501e6aaa5a4590b1b60ea76660aa72dcb10fa359ff9e871",
+      "02_DRV/01-bien.tiff": "6da0633528deaa0144e7b058315f0b753ec0b945163a72bf96a0d18180f9de0d",
+      "02_DRV/01-bien_v002.tiff": "6639df82d9f31d5d3a5d6c9c23bf7803009e268b606a7fba5aedc11bca45f933",
+      "02_DRV/03-nueva.tiff": "28a9ddb4bdbf63f3dacd0a1c925cabc86a4c951d2ef191203c161f0c92de88a7"
+    },
+    "rust": {
+      "02_DRV/03-nueva.tiff.probraw.proof.json": "ff6a1acf65794530cd8b2d27eb62b16257963604b6b4808db564d02b00d12404",
+      "02_DRV/01-bien_v002.tiff.probraw.proof.json": "5f4b3a4f8b87d84f950b00177eb15c01125fab4f8924181560f5d078e156a6db",
+      "02_DRV/01-bien.tiff": "6da0633528deaa0144e7b058315f0b753ec0b945163a72bf96a0d18180f9de0d",
+      "02_DRV/01-bien_v002.tiff": "6639df82d9f31d5d3a5d6c9c23bf7803009e268b606a7fba5aedc11bca45f933",
+      "02_DRV/03-nueva.tiff": "28a9ddb4bdbf63f3dacd0a1c925cabc86a4c951d2ef191203c161f0c92de88a7"
+    }
+  },
+  "tiffs": {
+    "python": {
+      "01-bien_v002.tiff": {
+        "verified": true,
+        "settings": "e1c2240499c3cf775a0201caeecbfdfd2605a279b5e2a77b5681faa0d0928431",
+        "samples": "aabb707e372578a1292c9e6c2ad785bcdf5d12606bb2865a5f370b60f7b6d51d",
+        "icc": "45150dedf2140a39e86f134515849e7bffcac33f1b65729ff00aa2aba9519ddc",
+        "software": "tifffile.py",
+        "compression": 1,
+        "bytes": 52336,
+        "embedded": false,
+        "rgb": [
+          [
+            54441,
+            56519,
+            56460
+          ],
+          [
+            37052,
+            7793,
+            20963
+          ],
+          [
+            55958,
+            48073,
+            54641
+          ]
+        ]
+      },
+      "03-nueva.tiff": {
+        "verified": true,
+        "settings": "e1c2240499c3cf775a0201caeecbfdfd2605a279b5e2a77b5681faa0d0928431",
+        "samples": "9763a310b8a2a2c7b85445761e0278d62ef2112d3a389fba2ac419e7b2758ae6",
+        "icc": "45150dedf2140a39e86f134515849e7bffcac33f1b65729ff00aa2aba9519ddc",
+        "software": "tifffile.py",
+        "compression": 1,
+        "bytes": 60280,
+        "embedded": false,
+        "rgb": [
+          [
+            44975,
+            39578,
+            14392
+          ],
+          [
+            44975,
+            39578,
+            14392
+          ],
+          [
+            44975,
+            39578,
+            14392
+          ]
+        ]
+      }
+    },
+    "rust": {
+      "01-bien_v002.tiff": {
+        "verified": true,
+        "settings": "e1c2240499c3cf775a0201caeecbfdfd2605a279b5e2a77b5681faa0d0928431",
+        "samples": "aabb707e372578a1292c9e6c2ad785bcdf5d12606bb2865a5f370b60f7b6d51d",
+        "icc": "45150dedf2140a39e86f134515849e7bffcac33f1b65729ff00aa2aba9519ddc",
+        "software": "tifffile.py",
+        "compression": 1,
+        "bytes": 52336,
+        "embedded": false,
+        "rgb": [
+          [
+            54441,
+            56519,
+            56460
+          ],
+          [
+            37052,
+            7793,
+            20963
+          ],
+          [
+            55958,
+            48073,
+            54641
+          ]
+        ]
+      },
+      "03-nueva.tiff": {
+        "verified": true,
+        "settings": "e1c2240499c3cf775a0201caeecbfdfd2605a279b5e2a77b5681faa0d0928431",
+        "samples": "9763a310b8a2a2c7b85445761e0278d62ef2112d3a389fba2ac419e7b2758ae6",
+        "icc": "45150dedf2140a39e86f134515849e7bffcac33f1b65729ff00aa2aba9519ddc",
+        "software": "tifffile.py",
+        "compression": 1,
+        "bytes": 60280,
+        "embedded": false,
+        "rgb": [
+          [
+            44975,
+            39578,
+            14392
+          ],
+          [
+            44975,
+            39578,
+            14392
+          ],
+          [
+            44975,
+            39578,
+            14392
+          ]
+        ]
+      }
+    }
+  },
+  "proof_differences": {
+    "01-bien_v002.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value",
+      ".signer.public_key_pem",
+      ".signer.public_key_sha256"
+    ],
+    "03-nueva.tiff": [
+      ".generated_at_utc",
+      ".signature.signed_payload_sha256",
+      ".signature.value",
+      ".signer.public_key_pem",
+      ".signer.public_key_sha256"
+    ]
+  },
+  "different": []
+}

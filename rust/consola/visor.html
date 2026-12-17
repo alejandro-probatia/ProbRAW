@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>ProbRAW 0.4.4 · Comparación visual</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e5e9f1;background:#14181e;font:15px/1.45 system-ui,sans-serif}
+main{width:min(97%,2000px);margin:18px auto}h1{font-size:clamp(20px,2vw,29px);letter-spacing:-.03em;line-height:1.15;margin:0}
+header,nav,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px;justify-content:space-between}small,.hint{color:#adb8c6}
+nav{border-bottom:1px solid #364451;padding-bottom:15px;margin-bottom:12px}
+button,select{cursor:pointer;font:inherit;color:#e4e9f1;background:#232934;border:1px solid #485363;border-radius:6px;padding:.44rem .82rem}
+button:hover,select:hover{border-color:#9cadda}button[aria-pressed=true]{color:#fff;background:#294762;border-color:#76bdec}
+label{font-size:13px;color:#b8c5d5;display:flex;align-items:center;gap:6px}label select{font-size:15px}
+#stage{overflow:auto;max-height:76vh;margin:12px 0;background:#0d1015;border:1px solid #3d4651}
+#pair{position:relative;margin:0 auto;width:100%;user-select:none;--cut:50%}
+img{display:block;width:100%;height:auto}#original{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#cursor{position:absolute;left:var(--cut);top:0;bottom:0;border-left:2px solid #ffcd7a;box-shadow:0 0 5px #000;pointer-events:none}
+#drag{position:absolute;inset:0;cursor:col-resize;touch-action:pan-y}#drag:focus-visible{outline:2px solid #ffcd7a;outline-offset:-3px}
+#slider{min-width:140px;flex:1;accent-color:#ffcd7a}#counts{font-size:14px;font-variant-numeric:tabular-nums;color:#ffcd7a}
+.hint{font-size:13px;margin:6px 0 24px}#percent{font-variant-numeric:tabular-nums;min-width:4em;text-align:right}
+#py{border-color:#82c3f5}#rs{border-color:#7fcfbd}
+</style>
+<main>
+<header><div><h1>ProbRAW · Comparación visual</h1><small>Versión 0.4.4 · 15 de diciembre de 2026 · Pruebas fuera de pantalla · A/B, curva y Lab usan una compilación instrumentada</small></div><div id="counts" aria-live="polite"></div></header>
+<nav>
+<label>Sistema <select id="os"><option>Windows · Qt 6.11.0</option><option>WSL2 · Qt 6.11.0</option></select></label>
+<label>Vista <select id="view"><option value="0">1. Sesión</option><option selected value="3">2. Ajustar / Aplicar</option><option value="2">3. Cola de Revelado</option><option value="1">Ajustar sin imagen</option><option value="5">Color y contraste</option><option value="6">Nitidez</option><option value="7">RAW y exportación</option><option value="ab">Comparación A/B</option><option value="curve">Curva tonal</option><option value="empty">Cuentagotas Lab</option><option value="table">Lab · Tabla</option><option value="cards">Lab · Fichas</option></select></label>
+<label>Tamaño solicitado <select id="size"><option>1800x1020</option><option>1440x900</option><option>1366x768</option></select></label>
+<button id="zoom" aria-pressed="false">Escala 1∶1</button>
+</nav>
+<div class="tools">
+<button id="py">Solo Python</button><button id="half">Mitad</button><button id="rs">Solo Rust</button>
+<span>Python</span><input id="slider" aria-label="Porcentaje visible de Python" type="range" min="0" max="100" step="0.1" value="50"><span>Rust</span><output id="percent"></output>
+</div>
+<div id="stage"><div id="pair"><img id="rust" alt="Interfaz Rust"><img id="original" alt="Interfaz Python"><div id="cursor"></div><div id="drag" role="slider" aria-label="Separación entre versiones" aria-valuemin="0" aria-valuemax="100" tabindex="0"></div></div></div>
+<p class="hint">Arrastra la línea o usa las flechas. Python queda a la izquierda y Rust a la derecha. La cuenta incluye todos los píxeles de las capturas originales. La escala 1∶1 permite desplazarse por la ventana completa. El tamaño real figura en la cabecera.</p>
+</main>
+<script>
+const records=__PAIRS__;
+const get=id=>document.getElementById(id);
+const fmt=new Intl.NumberFormat("es-ES");
+function split(x){
+  const v=Math.max(0,Math.min(x,100));
+  get("slider").value=v;get("percent").textContent=Math.round(v)+" %";
+  get("pair").style.setProperty("--cut",v+"%");get("cursor").hidden=v===0||v===100;
+  get("drag").setAttribute("aria-valuenow",Math.round(v));
+}
+function draw(){
+  const view=get("view").value, size=get("size");
+
+  const row=records[get("os").selectedIndex][size.value+"-"+view];
+  const [w,h]=row.size;
+  get("counts").textContent=w+" × "+h+" · "+fmt.format(row.different_pixels)+" de "+fmt.format(w*h)+" píxeles distintos";
+  const native=get("zoom").getAttribute("aria-pressed")==="true";
+  get("pair").style.width=native?w+"px":"100%";get("pair").style.maxWidth=w+"px";
+  get("pair").style.aspectRatio=w+" / "+h;
+  get("rust").src=row.rust;get("original").src=row.python;
+}
+get("slider").oninput=e=>split(+e.target.value);
+get("py").onclick=()=>split(100);get("half").onclick=()=>split(50);get("rs").onclick=()=>split(0);
+for(const id of ["view","size","os"])get(id).onchange=draw;
+get("zoom").onclick=e=>{const b=e.currentTarget;b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");draw()};
+const drag=get("drag");
+function move(e){const r=drag.getBoundingClientRect();split(100*(e.clientX-r.left)/r.width)}
+drag.onpointerdown=e=>{drag.setPointerCapture(e.pointerId);move(e)};
+drag.onpointermove=e=>{if(drag.hasPointerCapture(e.pointerId))move(e)};
+drag.onkeydown=e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();split(+get("slider").value+(e.key==="ArrowLeft"?-1:1))}};
+split(50);draw();
+</script></html>

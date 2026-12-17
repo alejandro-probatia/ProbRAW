@@ -1,0 +1,21 @@
+[package]
+name = "probraw-c2pa-io"
+version = "0.4.4"
+edition = "2024"
+publish = false
+license = "AGPL-3.0-or-later"
+
+[dependencies]
+qa-rs = { path = "../qa-rs", default-features = false }
+c2pa-rs = { path = "../c2pa-rs", default-features = false }
+core-rs = { path = "../core-rs", default-features = false }
+probraw-canonical = { path = "../proof-rs/canonical" }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+libloading = "0.8"
+openssl = { version = "0.10", features = ["vendored"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+sha2 = "0.10"
+tempfile = "3"
+zeroize = "1"
+
+[workspace]

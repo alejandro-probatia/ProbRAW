@@ -20,7 +20,11 @@ To maintain full traceability, each change must:
 
 ## [Unreleased]
 
-No entries yet.
+### Windows Rust beta
+
+- Added the processing engine, command line, Qt desktop and migration tests. Python remains the beta reference.
+- Fixed exports of the wrong photo during rapid selection, a second tone curve on processed photos and inconsistent exposure across the viewer, batches and Proof.
+- Verified side-by-side installation on Windows x64. Strict comparison of color, signed files, reports, history and errors remains open. Review the [beta traceability notes](docs/MIGRACION_RUST.md) before relying on earlier exports.
 
 ## [0.4.4] - 2026-05-31
 

@@ -1,0 +1,110 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../fixtures",
+  "unit": "workflow_reference.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "workflow-rs",
+  "exports": [
+    {
+      "name": "partition",
+      "file": "workflow_reference.py",
+      "line": 8,
+      "params": [
+        {
+          "name": "captures",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "holdout",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "preferred",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int[][]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "measurement_recipe",
+      "file": "workflow_reference.py",
+      "line": 17,
+      "params": [
+        {
+          "name": "balance",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "multipliers",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "exposure",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "denoise",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sharpen",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "curve",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "linear",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "space",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "profiling",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

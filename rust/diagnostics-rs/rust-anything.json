@@ -1,0 +1,80 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../fixtures",
+  "unit": "diagnostics_reference.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "diagnostics-rs",
+  "exports": [
+    {
+      "name": "amaze",
+      "file": "diagnostics_reference.py",
+      "line": 10,
+      "params": [
+        {
+          "name": "rawpy",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "distribution",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "libraw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "flags",
+          "ts_type": "Record<string, boolean>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "c2pa_status",
+      "file": "diagnostics_reference.py",
+      "line": 22,
+      "params": [
+        {
+          "name": "distribution",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "symbols",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "libraries",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

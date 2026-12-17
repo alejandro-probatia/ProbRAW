@@ -1,0 +1,55 @@
+{
+  "cli": "3b20d84ba8b29842135ebe6f393b055343189b059afca9be49234630c8921cdd",
+  "check-amaze": {
+    "python": {
+      "exit": 0,
+      "status": "ok",
+      "report": "6f6bab322e85fdd19249691c58d63dd8a71336898d436bc41e4cd256b0a3ca8f"
+    },
+    "rust": {
+      "exit": 0,
+      "status": "ok",
+      "report": "6f6bab322e85fdd19249691c58d63dd8a71336898d436bc41e4cd256b0a3ca8f"
+    },
+    "equal": {
+      "stdout": true,
+      "stderr": true,
+      "file": true
+    },
+    "different": []
+  },
+  "check-c2pa": {
+    "python": {
+      "exit": 0,
+      "status": "ok",
+      "report": "e8665765154ea906d6dcbf0fdbaa92dbc2df59b4e940f28c7a2093a364698dec",
+      "module": "__init__.py",
+      "libraries": [
+        "c2pa_c.d",
+        "c2pa_c.dll",
+        "c2pa_c.dll.exp",
+        "c2pa_c.dll.lib",
+        "c2pa_c.lib",
+        "c2pa_c.pdb"
+      ]
+    },
+    "rust": {
+      "exit": 0,
+      "status": "ok",
+      "report": "7160cc034127b8d18ef82dabd8c704e0acb911ae570a5a9b25cbb685d11897a9",
+      "module": "c2pa_c.dll",
+      "libraries": [
+        "c2pa_c.dll"
+      ]
+    },
+    "equal": {
+      "stdout": false,
+      "stderr": true,
+      "file": false
+    },
+    "different": [
+      "module_path",
+      "native_libraries"
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "charts": {
+    "ext-chart-manual": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-auto": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-rotation": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": true
+    },
+    "ext-chart-plain": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-flip-manual": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-flip": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-skew": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-lattice": {
+      "mode": "automatic",
+      "patches": 24,
+      "rotation": true
+    },
+    "ext-chart-rotated": {
+      "mode": "automatic",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-correct-manual": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": true
+    },
+    "ext-chart-grid": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-inverse": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-it8": {
+      "mode": "manual",
+      "patches": 120,
+      "rotation": false
+    }
+  },
+  "differences": {
+    "ext-check-c2pa": {
+      "stdout": [
+        ".module_path",
+        ".native_libraries.0"
+      ],
+      "report.json": [
+        ".module_path",
+        ".native_libraries.0"
+      ]
+    },
+    "ext-tune": {
+      "stdout": [
+        ".hardware.available_memory_bytes",
+        ".recommended_policy.native_threads",
+        ".recommended_policy.opencv_threads",
+        ".recommended_policy.batch_native_threads",
+        ".recommended_policy.batch_worker_cap",
+        ".active_policy.mode",
+        ".active_policy.interactive_worker_cap"
+      ],
+      "policy.json": [
+        ".hardware.available_memory_bytes",
+        ".recommended_policy.native_threads",
+        ".recommended_policy.opencv_threads",
+        ".recommended_policy.batch_native_threads",
+        ".recommended_policy.batch_worker_cap",
+        ".active_policy.mode",
+        ".active_policy.interactive_worker_cap"
+      ]
+    },
+    "ext-tune-write": {
+      "local/policy.json": [
+        ".generated_at",
+        ".hardware.available_memory_bytes"
+      ],
+      "result.json": [
+        ".generated_at",
+        ".hardware.available_memory_bytes"
+      ]
+    },
+    "ext-cgats": {
+      "chart.ti3": [
+        "CREATED"
+      ]
+    }
+  },
+  "previous_cli": "634d74fab786b6a87141654f74e4fe17f83c1e9e7eab269185bc3f3b880ebc07",
+  "cli": "634d74fab786b6a87141654f74e4fe17f83c1e9e7eab269185bc3f3b880ebc07",
+  "inputs": {
+    "base.yml": "2c7d7cfb7bc83d5a0a3b10045fbd4dc3607fd095b00a46397afc06174de7799e",
+    "carta.icc": "aaa8ac2934985ba5c71a000b8fb82b3b2909d771978c63a5d3ba258aa3367b5d",
+    "carta.tiff": "9e8f73d43e9288713fc17634af77abea82dbb23ed87bc8e203332c22e93a23cc",
+    "det.json": "6686380dc44238aa702b277056f42059da10d67cdb8eb81b3593fe59a30f88a6",
+    "ec.pub": "f40e434dc94b730d8c3d6af14243bcc9fcb018fd7e149ba1727b1aaec82fa22e",
+    "grid.tiff": "9bb5579370ff17a7d3e5a7aaf5a0b2d87a2c675d70d7e56f7b40a5f364a5d053",
+    "inverse.tiff": "0d6ef998d0540b808af7dbc8bde4fc4c9f5e4fb38fe4f6fbb72c5f8f05ef1728",
+    "lattice.tiff": "3dd3bb52ab29fed43967fe70b57f8c1ee8b5cc2e3359bcb09bdc7c7a150fe2dc",
+    "other.pub": "8e5d2d26c796e3acdf5e175090daafc3ee0621759eed332130b7e8f03aed3ba7",
+    "rampa.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+    "receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "ref.json": "b1f1934b40fef8bbb231495a6b9a757a044a84c5082d400c20843e5828022817",
+    "renders/_linear_audit/chart.scene_linear.tiff": "f6dc2b5b87ce65ad4c1d69b2e27f94ba716d0321f70c2a3758ed85cf2d169746",
+    "renders/_profiles/sRGB.icm": "12a3bb4cbc91c48d1267aaa3342fa35e16aa862969dc93ec034b9b6e3c338ba5",
+    "renders/batch_manifest.json": "8e995318db609550954429b0a0a89a33173ea126c67068234d7570af85d527ed",
+    "renders/chart.tiff": "78bb120b47040c5caa5742fb8de824f408995b3b565173093383b1dac1f82512",
+    "renders/chart.tiff.probraw.proof.json": "a727f49464b0a5da1da9d311f887af1bba8867e2adc43a7056283555ae7b949d",
+    "reverse.tiff": "4c9d08d1c0375a3caee22e70027ec7f0283cce7d486394eb78563caee9d48ce4",
+    "rotated.tiff": "1ab4da9ba17cc74256ff8cf52ed46fcd4a36d791f63c39c67fb19c5d91afb1a4",
+    "samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308",
+    "sensor/chart.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+    "sensor/chart.dng.probraw.json": "f63a14c1407352bd07541c94e3939274f689319a082e6fc4d39bd70d88185b6e",
+    "srgb.json": "672522c6b36059726476a598d7a9d5990a2d40620314dd7cae3646629e3d948a",
+    "test.pub": "462c0e15ad8c2d708ac70456e8c237bb478e3cceddfef5fda45966fbca110b45"
+  },
+  "python_c2pa_repeat": []
+}

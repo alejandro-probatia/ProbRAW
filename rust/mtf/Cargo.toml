@@ -1,0 +1,21 @@
+[package]
+name = "probraw-mtf"
+version = "0.4.4"
+edition = "2024"
+publish = false
+license = "AGPL-3.0-or-later"
+
+[features]
+standalone = []
+
+[dependencies]
+libloading = "0.8"
+sha2 = "0.10"
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+json-rs = { path = "../json-rs" }
+
+[build-dependencies]
+cc = "1"
+sha2 = "0.10"
+
+[workspace]

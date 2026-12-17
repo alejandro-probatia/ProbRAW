@@ -1,0 +1,42 @@
+    // Send the actions before collecting a refresh, even if the worker
+    // finishes quickly. This includes the window before Qt polls the job.
+    sampleTable->setCurrentCell(1,0,QItemSelectionModel::ClearAndSelect|QItemSelectionModel::Rows);
+    sampleTable->selectionModel()->select(sampleTable->model()->index(3,0),QItemSelectionModel::Select|QItemSelectionModel::Rows);
+    capture("selection");
+    auto busy=[&](QString label,auto action){
+        statusBar()->clearMessage();
+        readSamples(false);
+        require(sampling,"No se inició el recálculo");
+        action();
+        auto notice=statusBar()->currentMessage();
+        auto running=sampling;
+        finishSamples(true);
+        capture(label);
+        auto s=states[label].toObject();
+        s["notice"]=notice;
+        s["running"]=running;
+        states[label]=s;
+    };
+    busy("clearBusy",[&]{clear->click();});
+    busy("groupBusy",[&]{groupRef->setCurrentIndex(1);});
+    busy("renameBusy",[&]{sampleTable->item(2,2)->setText("Renombrada");});
+    busy("deleteBusy",[&]{erase->click();});
+    groupRef->setCurrentIndex(1);
+    sampleTable->item(2,2)->setText("Renombrada");
+    capture("updated");
+    erase->click();
+    capture("deleted");
+    erase->click();
+    capture("repeated");
+    clear->click();
+    capture("cleared");
+    editor.flush_photo();
+    openImage(QDir(sample).absoluteFilePath("01_ORG/Otra.tiff"));
+    finishImage(true);
+    while(rendering)paintFrame(true);
+    settle();
+    openImage(QDir(sample).absoluteFilePath("01_ORG/Borde.tiff"));
+    finishImage(true);
+    while(rendering)paintFrame(true);
+    settle();
+    capture("saved");

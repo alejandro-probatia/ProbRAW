@@ -1,0 +1,98 @@
+{
+  "cli": "f2c1af0f44dde8ef7afeb39a4a78aeb9af9cf0d4054acf8de4c579bce98e607b",
+  "exif": "4acd688350aa87a5c84761415100bdc29f00914055f82d45a63ccf482cdae7d8",
+  "input": "6fcf5d4079368f7a2ac1c4c9b7638b524bcfe83c8209a2a91d3afed5d12e8cc7",
+  "cases": [
+    {
+      "args": [
+        "develop",
+        "camera.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "with_exif": true,
+      "python": {
+        "exit": 0,
+        "stdout": "b2d4e0074e6e05d57f86b19832b1b604645cb860f22624b0eee8199051cb70f5",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "b2d4e0074e6e05d57f86b19832b1b604645cb860f22624b0eee8199051cb70f5",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "equal": true
+    },
+    {
+      "args": [
+        "develop",
+        "cámara ñ.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "with_exif": true,
+      "python": {
+        "exit": 0,
+        "stdout": "244a0fb185b195b21a6ff4411edef9ff303425664a9b72015058a331ee2b8cc2",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "244a0fb185b195b21a6ff4411edef9ff303425664a9b72015058a331ee2b8cc2",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "equal": true
+    },
+    {
+      "args": [
+        "develop",
+        "camera.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "with_exif": false,
+      "python": {
+        "exit": 0,
+        "stdout": "7a23c75274c0af89caecdc71180ab62afe558a7b7a2071725ff4eac25b6da861",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": false
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "7a23c75274c0af89caecdc71180ab62afe558a7b7a2071725ff4eac25b6da861",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": false
+      },
+      "equal": true
+    }
+  ],
+  "originals": true
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/probraw/profile/development.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "calibration-rs",
+  "exports": [
+    {
+      "name": "build_development_profile",
+      "file": "src/probraw/profile/development.py",
+      "line": 14,
+      "params": [
+        {
+          "name": "samples",
+          "ts_type": "SampleSet",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "base_recipe",
+          "ts_type": "Recipe",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "neutral_patch_ids",
+          "ts_type": "tuple",
+          "optional": true,
+          "rest": false,
+          "default": "DEFAULT_NEUTRAL_PATCH_IDS",
+          "keyword_only": true
+        },
+        {
+          "name": "max_abs_ev",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "4.0",
+          "keyword_only": true
+        },
+        {
+          "name": "highlight_headroom",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.92",
+          "keyword_only": true
+        },
+        {
+          "name": "max_neutral_saturated_pixel_ratio",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.02",
+          "keyword_only": true
+        }
+      ],
+      "returns": "DevelopmentProfile",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ProbRAW · Comparación del explorador y las pestañas</title>
+<style>
+:root{color-scheme:dark;--bg:#131619;--surface:#1c2025;--line:#394048;--ink:#f2f5f6;--muted:#b6c1ca;--green:#83dec5;--hot:#ffcf91}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.48 system-ui,Segoe UI,sans-serif;margin:0}
+main{max-width:1390px;padding:30px clamp(16px,3vw,48px) 56px;margin:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+.brand{display:flex;gap:10px;align-items:center;font-size:18px;font-weight:730}
+.dot{background:var(--green);display:inline-block;width:16px;height:16px;border-radius:3px;box-shadow:inset 0 0 0 4px #387b68}
+.kicker, label,b.small{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:670;color:var(--muted)}
+h1{font-size:clamp(25px,3vw,42px);line-height:1.11;margin:26px 0 10px;letter-spacing:-.03em}
+p{max-width:95ch;color:var(--muted);margin:6px 0 16px}
+button,select{font:inherit;color:inherit;background:var(--surface);cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:8px 14px;min-height:40px}
+button:hover,select:hover{border-color:#91a2ac}
+button:focus-visible,select:focus-visible{outline:3px solid #aedefe;outline-offset:3px}
+button[aria-pressed=true]{background:#24453e;border-color:#65bca6;color:#b7f6e3}
+label{display:flex;flex-direction:column;gap:5px}
+select{font-size:14px;letter-spacing:normal;text-transform:none;min-width:130px;font-weight:500}
+nav,.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+nav{margin-top:22px}
+.controls{padding:18px 0 20px;gap:14px}
+.controls button{margin-left:auto;font-size:14px}
+[hidden]{display:none!important}
+h2{font-size:18px;margin:0 0 5px;line-height:1.2}
+.stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{border:1px solid var(--line);background:var(--surface);border-radius:9px;min-width:0;overflow:hidden;display:flex;flex-direction:column}
+article:last-child{border-color:#468070}
+section{padding:17px 18px 14px}
+.info{font-size:14px;line-height:1.5;color:var(--muted)}
+.flag{font-size:13px;color:var(--hot);font-weight:650;display:block;margin-bottom:4px}
+article:last-child .flag{color:var(--green)}
+.shot{background:#101214;border-block:1px solid var(--line);text-align:center;overflow:auto;padding:16px 8px;flex:1}
+.shot img{display:block;margin:0 auto;max-width:100%;height:auto}
+.panel .shot{max-height:310px}
+.panel.full .shot{max-height:none}
+.bar .shot{padding:32px 8px}
+.bar .detail{display:block;height:128px;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated;margin:22px auto 0;border:1px solid var(--line)}
+.panel .detail{display:none}
+figcaption{margin:10px 0 18px;color:var(--muted);font-size:13px}
+#legend{padding:16px 0;border-block:1px solid var(--line);margin:20px 0 14px}
+#legend strong{color:var(--green)}
+#caption{min-height:45px}
+footer{color:var(--muted);font-size:13px;margin-top:26px}
+@media(max-width:860px){.stage{grid-template-columns:1fr}.panel .shot{max-height:273px}.controls button{margin-left:0}#caption{min-height:0}main{padding-top:18px}}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="dot"></span>ProbRAW</div><span class="kicker">Ajustar / Aplicar &nbsp; · &nbsp; 16 dic 2026</span></header>
+<h1>Explorador y navegación por pestañas</h1>
+<p>Compara tres versiones con la misma anchura y escala de pantalla. Las capturas proceden de la aplicación en una sesión de prueba con una carta de color.</p>
+<nav aria-label="Parte de la aplicación">
+<button type="button" data-mode="panel" aria-pressed="true">Explorador</button>
+<button type="button" data-mode="ajustes" aria-pressed="false">Ajustes</button>
+<button type="button" data-mode="diagnostico" aria-pressed="false">Diagnóstico</button>
+</nav>
+<div class="controls">
+<label>Sistema<select id="os"><option value="windows">Windows</option><option value="linux">Ubuntu</option></select></label>
+<label>Escala virtual<select id="dpi"><option value="100">100 %</option><option value="125">125 %</option><option value="150">150 %</option><option value="200">200 %</option></select></label>
+<label>Ancho lateral<select id="width"></select></label>
+<label hidden id="move">Pulsación<select id="side"><option value="right">Hacia la derecha</option><option value="left">Hacia la izquierda</option></select></label>
+<button type="button" id="expand" aria-pressed="false">Ver panel completo</button>
+</div>
+<div id="caption" aria-live="polite"></div>
+<div class="stage panel" id="stage"></div>
+<figcaption id="note"></figcaption>
+<div id="legend"></div>
+<footer><span>Qt 6 · Windows x64 y Ubuntu 22.04 en WSL2</span><span>Capturas sin conexión · Revisión visual pendiente</span></footer>
+<script id="measurements" type="application/json">__JSON__</script>
+<script>
+const byId = id=>document.getElementById(id);
+const records = JSON.parse(byId("measurements").textContent);
+const headings=["Python beta","Rust anterior","Rust actual"];
+let mode="panel",open=false;
+const all = ()=>records[byId("os").value][byId("dpi").value];
+function choices(){
+ const el=byId("width"),first=all()[0],values=Object.keys(first[mode]);
+ const preferred={panel:"282",ajustes:"370",diagnostico:"280"}[mode];
+ const sel=values.includes(el.value)?el.value:preferred;
+ el.replaceChildren(...values.map(v=>new Option(v+" px",v)));el.value=sel;
+}
+function render(){
+ const width=byId("width").value, direction=byId("side").value;
+ const details=byId("stage"),explorer=mode==="panel";
+ byId("move").hidden=explorer;byId("expand").hidden=!explorer;
+ byId("expand").textContent=open?"Ver parte superior":"Ver panel completo";
+ byId("expand").setAttribute("aria-pressed",String(open));
+ details.className=explorer?"stage panel"+(open?" full":""):"stage bar";
+ details.replaceChildren();
+ byId("caption").textContent=explorer?
+ "Observa el texto de «Actualizar» y la carpeta «Retirar». La carpeta se eliminó del disco antes de pulsar el botón.":
+ "Las dos flechas desplazan la barra. Compara la zona ampliada de los botones y las pestañas accesibles después de pulsarlos.";
+ all().forEach((version,i)=>{
+   const datum=version[mode][width], test=explorer?datum:datum[direction];
+   const card=document.createElement("article"),head=document.createElement("section"),imagebox=document.createElement("div");
+   imagebox.className="shot";
+   const status=document.createElement("span"),h=document.createElement("h2"),info=document.createElement("div");
+   status.className="flag";info.className="info";h.textContent=headings[i];
+   const tip=explorer?(test.fit?(test.row?"Texto completo en una fila":"Texto completo en otra fila"):"Texto recortado"):(test.light?"Flecha visible":"Botón sin flecha visible");
+   status.textContent=tip;
+   info.textContent=explorer?(test.updated?"Árbol actualizado.":"La carpeta retirada sigue visible."):
+      (test.steps+" "+(test.steps===1?"pulsación":"pulsaciones")+" · "+test.reached+" de 6 selecciones correctas");
+   head.append(h,status,info);
+   const img=new Image();img.src=test.src;
+   img.alt=headings[i]+" · "+tip+" · "+width+" píxeles";
+   img.style.width=test.width+"px";imagebox.append(img);
+   if(!explorer){
+    const lens=document.createElement("canvas");lens.className="detail";lens.setAttribute("aria-label","Detalle de las flechas");
+    img.onload=()=>{
+       const ratio=img.naturalWidth/test.width;
+       const n=Math.round(44*ratio);
+       lens.width=n;lens.height=img.naturalHeight;
+       lens.getContext("2d").drawImage(img,img.naturalWidth-n,0,n,lens.height,0,0,n,lens.height);
+    };
+    imagebox.append(lens);
+   }
+   card.append(head,imagebox);details.append(card);
+ });
+ byId("note").textContent=explorer?
+ "El ancho lateral incluye la banda vertical de pestañas. Las rutas de las capturas son de ejemplo.":
+ "La ampliación conserva los píxeles del extremo derecho. La dirección elegida indica qué botón se iba a pulsar.";
+ byId("legend").innerHTML=explorer?
+ "<strong>Control de geometría.</strong> En la distribución inicial de los cuatro tamaños de ventana, el árbol recupera la altura y la posición de la beta. En paneles más estrechos, el botón pasa a otra fila si hace falta.":
+ "<strong>Control de navegación.</strong> Las pruebas incluyen pulsaciones en las dos direcciones y seis selecciones de pestaña por ancho. El botón ya recibía clics en las versiones anteriores aunque la flecha quedaba oculta.";
+}
+for(const btn of document.querySelectorAll("nav button")){
+ btn.onclick=()=>{mode=btn.dataset.mode;
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+ byId("width").replaceChildren();choices();render();};
+}
+for(const field of ["os","dpi","side","width"]) byId(field).onchange=()=>{choices();render();};
+byId("expand").onclick=()=>{open=!open;render();};
+choices();render();
+</script></main></body></html>

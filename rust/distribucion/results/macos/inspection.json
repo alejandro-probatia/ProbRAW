@@ -1,0 +1,187 @@
+{
+  "arm64": {
+    "files": {
+      "rawpy-0.28.0-cp312-cp312-macosx_11_0_arm64.whl": "60e4c82d2dbce6ae20f95d0894bcacf355d32b783cd017c374c800dfc4a0d9b3",
+      "numpy-2.4.6-cp312-cp312-macosx_11_0_arm64.whl": "ebfb099f8dcf083deef3ac1ca4c1503f387cf76296fcb3816b66f5ecb5f54fdb",
+      "c2pa_python-0.39.1-py3-none-macosx_11_0_arm64.whl": "0a10ef685952865a6343952248ef5ad6e2f37f1f6a1bde89fb118b6411f0398e"
+    },
+    "libraries": {
+      "rawpy/libraw_r.25.dylib": {
+        "kind": "raw",
+        "sha256": "b8e2afb84f367813cdb467580aecb88264c145ca141708ea3ef51654816ea1eb",
+        "dependencies": [
+          "rawpy/.dylibs/liblcms2.2.dylib",
+          "rawpy/.dylibs/libjpeg.8.3.2.dylib",
+          "rawpy/.dylibs/libjasper.7.0.0.dylib"
+        ],
+        "symbols": [
+          "libraw_close",
+          "libraw_dcraw_clear_mem",
+          "libraw_dcraw_make_mem_image",
+          "libraw_dcraw_process",
+          "libraw_get_cam_mul",
+          "libraw_init",
+          "libraw_open_buffer",
+          "libraw_open_file",
+          "libraw_set_demosaic",
+          "libraw_set_gamma",
+          "libraw_set_no_auto_bright",
+          "libraw_set_output_bps",
+          "libraw_set_output_color",
+          "libraw_set_user_mul",
+          "libraw_strerror",
+          "libraw_unpack",
+          "libraw_versionNumber"
+        ]
+      },
+      "rawpy/.dylibs/libjasper.7.0.0.dylib": {
+        "kind": "dependency",
+        "sha256": "bd244ea4efd4b1efe4dfc53ffb396d9d710362e0a5ddde4f677eb07469e1ab8e",
+        "dependencies": [
+          "rawpy/.dylibs/libjpeg.8.3.2.dylib"
+        ]
+      },
+      "rawpy/.dylibs/libjpeg.8.3.2.dylib": {
+        "kind": "dependency",
+        "sha256": "30f97a694f261620f46a8a26436772d2d80cc6c279847ff61b8f7b5c3f59218f",
+        "dependencies": []
+      },
+      "rawpy/.dylibs/liblcms2.2.dylib": {
+        "kind": "dependency",
+        "sha256": "b91cf87058d771e0bcea3bcf99088d5f881a6e63e828abcb8f9424c1805ead6c",
+        "dependencies": []
+      },
+      "numpy/.dylibs/libgcc_s.1.1.dylib": {
+        "kind": "dependency",
+        "sha256": "baee2e6118dd54c0852f881d718516d70884de84bfaa085de5d8d8f90baa3b06",
+        "dependencies": []
+      },
+      "numpy/.dylibs/libgfortran.5.dylib": {
+        "kind": "dependency",
+        "sha256": "728b8a719b0b015422632c74de2913ed14d82b319bc3a0643830bd506492662e",
+        "dependencies": [
+          "numpy/.dylibs/libquadmath.0.dylib",
+          "numpy/.dylibs/libgcc_s.1.1.dylib"
+        ]
+      },
+      "numpy/.dylibs/libquadmath.0.dylib": {
+        "kind": "dependency",
+        "sha256": "1b341ae276c4adcb30c070b774ec6e68e819c883e897f0de8941d553f7989a0d",
+        "dependencies": []
+      },
+      "numpy/.dylibs/libscipy_openblas64_.dylib": {
+        "kind": "blas",
+        "sha256": "bd3ad3014a7977f69921ceb2f5d7b0a8fb4b96dfb0653f87bd3bfba5af806d78",
+        "dependencies": [
+          "numpy/.dylibs/libgfortran.5.dylib"
+        ],
+        "symbols": [
+          "scipy_LAPACKE_dgelsd64_",
+          "scipy_LAPACKE_dgesv64_",
+          "scipy_cblas_ddot64_",
+          "scipy_cblas_dgemm64_",
+          "scipy_cblas_dgemv64_",
+          "scipy_cblas_sgemm64_",
+          "scipy_cblas_sgemv64_"
+        ]
+      },
+      "c2pa/libc2pa_c.dylib": {
+        "kind": "c2pa",
+        "sha256": "b597896efd234538c6559e8b9c04c37e67152d85f371b07e5935f8e3e567f472",
+        "dependencies": [],
+        "symbols": [
+          "c2pa_builder_add_ingredient_from_stream",
+          "c2pa_builder_from_context",
+          "c2pa_builder_sign",
+          "c2pa_builder_with_definition",
+          "c2pa_context_builder_build",
+          "c2pa_context_builder_new",
+          "c2pa_context_builder_set_settings",
+          "c2pa_create_stream",
+          "c2pa_error",
+          "c2pa_free",
+          "c2pa_reader_from_context",
+          "c2pa_reader_json",
+          "c2pa_reader_with_stream",
+          "c2pa_release_stream",
+          "c2pa_settings_new",
+          "c2pa_settings_update_from_string",
+          "c2pa_signer_from_info",
+          "c2pa_version"
+        ]
+      }
+    },
+    "raw": "inspected"
+  },
+  "x86_64": {
+    "files": {
+      "rawpy-0.28.0.tar.gz": "3176c865b786dfec4e54251759f98e5a00733035f1f256e8c09909c59b5353d2",
+      "numpy-2.4.6-cp312-cp312-macosx_10_13_x86_64.whl": "001fbb8e08d942dd57599e781f2472269ee7f2755fae407b4f67b2f0b17da3f1",
+      "c2pa_python-0.39.1-py3-none-macosx_10_9_x86_64.whl": "9a7534d2b6e6febad2c08ac17ae151ccaa612d69044c9bdfb90069473857d8b0"
+    },
+    "libraries": {
+      "numpy/.dylibs/libgcc_s.1.1.dylib": {
+        "kind": "dependency",
+        "sha256": "c09af95565433e66b4432a1e59aa6c1debe5b8af8908b5f1f89bbd7fea30b114",
+        "dependencies": []
+      },
+      "numpy/.dylibs/libgfortran.5.dylib": {
+        "kind": "dependency",
+        "sha256": "004e1800141f5159cf4b14006af30139147627f0a7886ddf2ebf08e4f61719d9",
+        "dependencies": [
+          "numpy/.dylibs/libquadmath.0.dylib",
+          "numpy/.dylibs/libgcc_s.1.1.dylib"
+        ]
+      },
+      "numpy/.dylibs/libquadmath.0.dylib": {
+        "kind": "dependency",
+        "sha256": "d290435604ce2ba8d1969ef6c46566689f543ef07a927d764500cc5eec78b761",
+        "dependencies": []
+      },
+      "numpy/.dylibs/libscipy_openblas64_.dylib": {
+        "kind": "blas",
+        "sha256": "84a9b0d84f4d190976ab837195b75a7bcafa8a24da0447ffa298d1918ea13b66",
+        "dependencies": [
+          "numpy/.dylibs/libgfortran.5.dylib",
+          "numpy/.dylibs/libquadmath.0.dylib",
+          "numpy/.dylibs/libgcc_s.1.1.dylib"
+        ],
+        "symbols": [
+          "scipy_LAPACKE_dgelsd64_",
+          "scipy_LAPACKE_dgesv64_",
+          "scipy_cblas_ddot64_",
+          "scipy_cblas_dgemm64_",
+          "scipy_cblas_dgemv64_",
+          "scipy_cblas_sgemm64_",
+          "scipy_cblas_sgemv64_"
+        ]
+      },
+      "c2pa/libc2pa_c.dylib": {
+        "kind": "c2pa",
+        "sha256": "33a7d4740693ec9b6e66e9a3b45ddcff0e016f49b41e546d959dffe59e2ce8e9",
+        "dependencies": [],
+        "symbols": [
+          "c2pa_builder_add_ingredient_from_stream",
+          "c2pa_builder_from_context",
+          "c2pa_builder_sign",
+          "c2pa_builder_with_definition",
+          "c2pa_context_builder_build",
+          "c2pa_context_builder_new",
+          "c2pa_context_builder_set_settings",
+          "c2pa_create_stream",
+          "c2pa_error",
+          "c2pa_free",
+          "c2pa_reader_from_context",
+          "c2pa_reader_json",
+          "c2pa_reader_with_stream",
+          "c2pa_release_stream",
+          "c2pa_settings_new",
+          "c2pa_settings_update_from_string",
+          "c2pa_signer_from_info",
+          "c2pa_version"
+        ]
+      }
+    },
+    "raw": "source_only"
+  }
+}

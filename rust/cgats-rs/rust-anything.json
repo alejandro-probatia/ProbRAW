@@ -1,0 +1,56 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../fixtures",
+  "unit": "cgats_session.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "cgats-rs",
+  "exports": [
+    {
+      "name": "cgats_text",
+      "file": "cgats_session.py",
+      "line": 14,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "cgats_bytes",
+      "file": "cgats_session.py",
+      "line": 19,
+      "params": [
+        {
+          "name": "samples",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "created_us",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

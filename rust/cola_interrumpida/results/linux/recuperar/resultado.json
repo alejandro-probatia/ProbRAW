@@ -1,0 +1,1944 @@
+{
+  "side": "rust",
+  "workers": 2,
+  "cli": "e728be41495cb81f11fe3f06ae24f05a50cd0f25f4b5959c8bdc51e05d268689",
+  "runs": {
+    "cancelar": {
+      "states": {
+        "cero": {
+          "activity": "Sin tareas en ejecucion",
+          "button": "Revelar cola",
+          "controls": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "count": "5",
+          "global": [
+            "Cancelado: 0 TIFF · 1 error · 4 pendientes",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            0
+          ],
+          "log": "Procesar cola de revelado · Cancelado: 0 TIFF · 1 error · 4 pendientes",
+          "monitor": [
+            1,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ]
+          ],
+          "running": false,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Cancelado: 0 TIFF · 1 error · 4 pendientes",
+          "summary": "Elementos: 5 | Pendientes: 4 | OK: 0 | Error: 1",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Cancelado",
+              "0 TIFF · 1 error · 4 pendientes"
+            ]
+          ]
+        },
+        "cero-antes": {
+          "activity": "Ejecutando: Procesar cola de revelado",
+          "button": "Cancelar tras esta imagen",
+          "controls": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "count": "5",
+          "global": [
+            "Ejecutando: Procesar cola de revelado",
+            "Avance: 0% | Transcurrido 0.0s",
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/05-verde.tiff",
+            100,
+            0
+          ],
+          "log": "",
+          "monitor": [
+            100,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ]
+          ],
+          "running": true,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Espere a que termine la tarea antes de cerrar.",
+          "summary": "Elementos: 5 | Pendientes: 4 | OK: 0 | Error: 1",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "En curso",
+              ""
+            ]
+          ]
+        },
+        "cero-cerrando": false,
+        "cero-cierre": false,
+        "cero-espera": {
+          "activity": "Ejecutando: Procesar cola de revelado",
+          "button": "Cancelar tras esta imagen",
+          "controls": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "count": "5",
+          "global": [
+            "Ejecutando: Procesar cola de revelado",
+            "Avance: 0% | Transcurrido 0.0s",
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/05-verde.tiff",
+            100,
+            0
+          ],
+          "log": "",
+          "monitor": [
+            100,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ]
+          ],
+          "running": true,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Espere a que termine la tarea antes de cerrar.",
+          "summary": "Elementos: 5 | Pendientes: 4 | OK: 0 | Error: 1",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "En curso",
+              ""
+            ]
+          ]
+        },
+        "cero-progress": [
+          [
+            0,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ]
+        ],
+        "fin-cierre": true,
+        "inicio": {
+          "activity": "Sin tareas en ejecución",
+          "button": "Revelar cola",
+          "controls": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "count": "5",
+          "global": [
+            "Listo",
+            "Tiempo: --",
+            "Sin operación en curso",
+            1,
+            0
+          ],
+          "log": "",
+          "monitor": [
+            1,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ]
+          ],
+          "running": false,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Sesion activa: Cola",
+          "summary": "Elementos: 5 | Pendientes: 5 | OK: 0 | Error: 0",
+          "tasks": []
+        },
+        "parar": {
+          "activity": "Sin tareas en ejecucion",
+          "button": "Revelar cola",
+          "controls": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "count": "5",
+          "global": [
+            "Cancelado: 0 TIFF · 3 errores · 2 pendientes",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            0
+          ],
+          "log": "Procesar cola de revelado · Cancelado: 0 TIFF · 1 error · 4 pendientes\nProcesar cola de revelado · Cancelado: 0 TIFF · 3 errores · 2 pendientes",
+          "monitor": [
+            1,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "No space left on device (os error 28) at path \"$ROOT/Cola/02_DRV/.tmpo5yYA1\""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ]
+          ],
+          "running": false,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "No space left on device (os error 28) at path \"$ROOT/Cola/02_DRV/.tmpo5yYA1\"",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Cancelado: 0 TIFF · 3 errores · 2 pendientes",
+          "summary": "Elementos: 5 | Pendientes: 2 | OK: 0 | Error: 3",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Cancelado",
+              "0 TIFF · 1 error · 4 pendientes"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "Cancelado",
+              "0 TIFF · 3 errores · 2 pendientes"
+            ]
+          ]
+        },
+        "parar-antes": {
+          "activity": "Ejecutando: Procesar cola de revelado",
+          "button": "Cancelar tras esta imagen",
+          "controls": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "count": "5",
+          "global": [
+            "Ejecutando: Procesar cola de revelado",
+            "Avance: 2% | Transcurrido 0.0s",
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/02-rota.jpg",
+            100,
+            2
+          ],
+          "log": "Procesar cola de revelado · Cancelado: 0 TIFF · 1 error · 4 pendientes",
+          "monitor": [
+            100,
+            2
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "processing",
+              [
+                5,
+                "5%"
+              ],
+              "",
+              "Leyendo imagen"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "processing",
+              [
+                5,
+                "5%"
+              ],
+              "",
+              "Leyendo imagen"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ]
+          ],
+          "running": true,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Espere a que termine la tarea antes de cerrar.",
+          "summary": "Elementos: 5 | Pendientes: 4 | OK: 0 | Error: 1",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Cancelado",
+              "0 TIFF · 1 error · 4 pendientes"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "En curso",
+              ""
+            ]
+          ]
+        },
+        "parar-cerrando": false,
+        "parar-cierre": false,
+        "parar-espera": {
+          "activity": "Ejecutando: Procesar cola de revelado",
+          "button": "Cancelar tras esta imagen",
+          "controls": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "count": "5",
+          "global": [
+            "Ejecutando: Procesar cola de revelado",
+            "Avance: 2% | Transcurrido 0.0s",
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/02-rota.jpg",
+            100,
+            2
+          ],
+          "log": "Procesar cola de revelado · Cancelado: 0 TIFF · 1 error · 4 pendientes",
+          "monitor": [
+            100,
+            2
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "processing",
+              [
+                5,
+                "5%"
+              ],
+              "",
+              "Leyendo imagen"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "processing",
+              [
+                5,
+                "5%"
+              ],
+              "",
+              "Leyendo imagen"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "queued",
+              [
+                0,
+                "En cola"
+              ],
+              "",
+              "En cola"
+            ]
+          ],
+          "running": true,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Espere a que termine la tarea antes de cerrar.",
+          "summary": "Elementos: 5 | Pendientes: 4 | OK: 0 | Error: 1",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Cancelado",
+              "0 TIFF · 1 error · 4 pendientes"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "En curso",
+              ""
+            ]
+          ]
+        },
+        "parar-progress": [
+          [
+            0,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            1,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            2,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            35,
+            "35%",
+            "Aplicando ajustes",
+            10,
+            "1 tarea activa | Aplicando ajustes: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            70,
+            "70%",
+            "Escribiendo TIFF",
+            19,
+            "1 tarea activa | Escribiendo TIFF: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "error",
+            100,
+            "Error",
+            "No space left on device (os error 28) at path \"$ROOT/Cola/02_DRV/.tmpo5yYA1\"",
+            26,
+            "1 tarea activa | No space left on device (os error 28) at path \"$ROOT/Cola/02_DRV/.tmpo5yYA1\": $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "error",
+            100,
+            "Error",
+            "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+            50,
+            "1 tarea activa | cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+            "Ejecutando: Procesar cola de revelado"
+          ]
+        ]
+      },
+      "files": {
+        "01-azul.tiff": "6da0633528deaa0144e7b058315f0b753ec0b945163a72bf96a0d18180f9de0d"
+      },
+      "checks": {}
+    },
+    "volver": {
+      "states": {
+        "errores": {
+          "activity": "Sin tareas en ejecucion",
+          "count": "2",
+          "global": [
+            "Error: 0 TIFF · 2 errores",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            0
+          ],
+          "log": "Procesar cola de revelado · Con errores: 3 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 2 errores",
+          "monitor": [
+            1,
+            0
+          ],
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ]
+          ],
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            }
+          ],
+          "status": "Error: 0 TIFF · 2 errores",
+          "summary": "Elementos: 2 | Pendientes: 0 | OK: 0 | Error: 2",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Con errores",
+              "3 TIFF · 2 errores"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 2 errores"
+            ]
+          ]
+        },
+        "errores-progress": [
+          [
+            0,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            5,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "error",
+            100,
+            "Error",
+            "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+            100,
+            "1 tarea activa | cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+            "Ejecutando: Procesar cola de revelado"
+          ]
+        ],
+        "fin-cierre": true,
+        "invalida": {
+          "activity": "Sin tareas en ejecucion",
+          "count": "1",
+          "global": [
+            "Error: 0 TIFF · 1 error",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            0
+          ],
+          "log": "Procesar cola de revelado · Con errores: 3 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 1 error",
+          "monitor": [
+            1,
+            0
+          ],
+          "prompts": [
+            [
+              "Info",
+              "No hay archivos válidos para procesar en la cola."
+            ]
+          ],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ]
+          ],
+          "session": [
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            }
+          ],
+          "status": "Error: 0 TIFF · 1 error",
+          "summary": "Elementos: 1 | Pendientes: 0 | OK: 0 | Error: 1",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Con errores",
+              "3 TIFF · 2 errores"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 2 errores"
+            ],
+            [
+              "3",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 1 error"
+            ]
+          ]
+        },
+        "invalida-progress": [],
+        "mixta": {
+          "activity": "Sin tareas en ejecucion",
+          "count": "2",
+          "global": [
+            "Con errores: 3 TIFF · 2 errores",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            0
+          ],
+          "log": "Procesar cola de revelado · Con errores: 3 TIFF · 2 errores",
+          "monitor": [
+            1,
+            0
+          ],
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ]
+          ],
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            }
+          ],
+          "status": "Con errores: 3 TIFF · 2 errores",
+          "summary": "Elementos: 2 | Pendientes: 0 | OK: 0 | Error: 2",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Con errores",
+              "3 TIFF · 2 errores"
+            ]
+          ]
+        },
+        "mixta-progress": [
+          [
+            0,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            1,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            2,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/02-rota.jpg",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            35,
+            "35%",
+            "Aplicando ajustes",
+            10,
+            "1 tarea activa | Aplicando ajustes: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            70,
+            "70%",
+            "Escribiendo TIFF",
+            19,
+            "1 tarea activa | Escribiendo TIFF: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            1,
+            "error",
+            100,
+            "Error",
+            "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+            42,
+            "1 tarea activa | cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            44,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "processing",
+            35,
+            "35%",
+            "Aplicando ajustes",
+            51,
+            "1 tarea activa | Aplicando ajustes: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "processing",
+            70,
+            "70%",
+            "Escribiendo TIFF",
+            60,
+            "1 tarea activa | Escribiendo TIFF: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "done",
+            100,
+            "100%",
+            "Completado",
+            68,
+            "1 tarea activa | Completado: $ROOT/Cola/01_ORG/01-azul.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            4,
+            "done",
+            100,
+            "100%",
+            "Completado",
+            75,
+            "1 tarea activa | Completado: $ROOT/Cola/01_ORG/05-verde.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            76,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "processing",
+            35,
+            "35%",
+            "Aplicando ajustes",
+            84,
+            "1 tarea activa | Aplicando ajustes: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "processing",
+            70,
+            "70%",
+            "Escribiendo TIFF",
+            92,
+            "1 tarea activa | Escribiendo TIFF: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            3,
+            "done",
+            100,
+            "100%",
+            "Completado",
+            100,
+            "1 tarea activa | Completado: $ROOT/Cola/01_ORG/04-ámbar.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ]
+        ],
+        "reabrir": {
+          "activity": "Sin tareas en ejecución",
+          "button": "Revelar cola",
+          "controls": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "count": "5",
+          "global": [
+            "Listo",
+            "Tiempo: --",
+            "Sin operación en curso",
+            1,
+            0
+          ],
+          "log": "",
+          "monitor": [
+            1,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "Ajuste A",
+              "error",
+              [
+                0,
+                "Error"
+              ],
+              "",
+              "No space left on device (os error 28) at path \"$ROOT/Cola/02_DRV/.tmpo5yYA1\""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "error",
+              [
+                0,
+                "Error"
+              ],
+              "",
+              "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                0,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "Ajuste B",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ],
+            [
+              "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "Ajuste A",
+              "pending",
+              [
+                0,
+                "0%"
+              ],
+              "",
+              ""
+            ]
+          ],
+          "running": false,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "No space left on device (os error 28) at path \"$ROOT/Cola/02_DRV/.tmpo5yYA1\"",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/01-azul.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/04-ámbar.tiff",
+              "status": "pending"
+            },
+            {
+              "development_profile_id": "A",
+              "message": "",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/05-verde.tiff",
+              "status": "pending"
+            }
+          ],
+          "status": "Sesion activa: Cola",
+          "summary": "Elementos: 5 | Pendientes: 2 | OK: 0 | Error: 3",
+          "tasks": []
+        },
+        "reparada": {
+          "activity": "Sin tareas en ejecucion",
+          "count": "0",
+          "global": [
+            "Completado: OK",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            1
+          ],
+          "log": "Procesar cola de revelado · Con errores: 3 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 1 error",
+          "monitor": [
+            1,
+            1
+          ],
+          "prompts": [],
+          "queue": [],
+          "session": [],
+          "status": "Completado: Procesar cola de revelado",
+          "summary": "Elementos: 0 | Pendientes: 0 | OK: 0 | Error: 0",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Con errores",
+              "3 TIFF · 2 errores"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 2 errores"
+            ],
+            [
+              "3",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 1 error"
+            ],
+            [
+              "4",
+              "Procesar cola de revelado",
+              "Completado",
+              "OK"
+            ]
+          ]
+        },
+        "reparada-progress": [
+          [
+            0,
+            "queued",
+            0,
+            "En cola",
+            "En cola",
+            0,
+            "1 tarea activa | En cola: $ROOT/Cola/01_ORG/03-ausente.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            5,
+            "5%",
+            "Leyendo imagen",
+            5,
+            "1 tarea activa | Leyendo imagen: $ROOT/Cola/01_ORG/03-ausente.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            35,
+            "35%",
+            "Aplicando ajustes",
+            35,
+            "1 tarea activa | Aplicando ajustes: $ROOT/Cola/01_ORG/03-ausente.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "processing",
+            70,
+            "70%",
+            "Escribiendo TIFF",
+            70,
+            "1 tarea activa | Escribiendo TIFF: $ROOT/Cola/01_ORG/03-ausente.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ],
+          [
+            0,
+            "done",
+            100,
+            "100%",
+            "Completado",
+            100,
+            "1 tarea activa | Completado: $ROOT/Cola/01_ORG/03-ausente.tiff",
+            "Ejecutando: Procesar cola de revelado"
+          ]
+        ],
+        "resultado": {
+          "activity": "Sin tareas en ejecucion",
+          "button": "Revelar cola",
+          "controls": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "count": "2",
+          "global": [
+            "Con errores: 3 TIFF · 2 errores",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            0
+          ],
+          "log": "Procesar cola de revelado · Con errores: 3 TIFF · 2 errores",
+          "monitor": [
+            1,
+            0
+          ],
+          "page": 2,
+          "prompts": [],
+          "queue": [
+            [
+              "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "Ajuste A",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'"
+            ],
+            [
+              "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "Ajuste B",
+              "error",
+              [
+                100,
+                "Error"
+              ],
+              "",
+              "Archivo no encontrado o extensión incompatible"
+            ]
+          ],
+          "running": false,
+          "session": [
+            {
+              "development_profile_id": "A",
+              "message": "cannot identify image file '$ROOT/Cola/01_ORG/02-rota.jpg'",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/02-rota.jpg",
+              "status": "error"
+            },
+            {
+              "development_profile_id": "B",
+              "message": "Archivo no encontrado o extensión incompatible",
+              "output_tiff": "",
+              "source": "$ROOT/Cola/01_ORG/03-ausente.tiff",
+              "status": "error"
+            }
+          ],
+          "status": "Con errores: 3 TIFF · 2 errores",
+          "summary": "Elementos: 2 | Pendientes: 0 | OK: 0 | Error: 2",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Con errores",
+              "3 TIFF · 2 errores"
+            ]
+          ]
+        },
+        "vacia": {
+          "activity": "Sin tareas en ejecucion",
+          "count": "0",
+          "global": [
+            "Completado: OK",
+            "Finalizado",
+            "Sin tareas en ejecución",
+            1,
+            1
+          ],
+          "log": "Procesar cola de revelado · Con errores: 3 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 2 errores\nProcesar cola de revelado · Error: 0 TIFF · 1 error",
+          "monitor": [
+            1,
+            1
+          ],
+          "prompts": [
+            [
+              "Info",
+              "No hay elementos en cola."
+            ]
+          ],
+          "queue": [],
+          "session": [],
+          "status": "Completado: Procesar cola de revelado",
+          "summary": "Elementos: 0 | Pendientes: 0 | OK: 0 | Error: 0",
+          "tasks": [
+            [
+              "1",
+              "Procesar cola de revelado",
+              "Con errores",
+              "3 TIFF · 2 errores"
+            ],
+            [
+              "2",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 2 errores"
+            ],
+            [
+              "3",
+              "Procesar cola de revelado",
+              "Error",
+              "0 TIFF · 1 error"
+            ],
+            [
+              "4",
+              "Procesar cola de revelado",
+              "Completado",
+              "OK"
+            ]
+          ]
+        },
+        "vacia-progress": []
+      },
+      "files": {
+        "03-ausente.tiff": "1658efc0a6aabf2c771becdb7c19cd3d9ae7a50e470622f9dd271e388d0a1a46",
+        "03-ausente.tiff.probraw.proof.json": "1110b9c62cd0f39c010ca982366d95c62d2cf4debe8840f90f65bc1536b969ca",
+        "04-ámbar.tiff": "f0a4b8c2859e01b131abcf21f1d6ef0ea2db52eaa62cc5615c3ee1a809f4b546",
+        "04-ámbar.tiff.probraw.proof.json": "e8c549d595b37e0f9323aad5082ad1d5f4fdbf350a8c315312bc462866f5edcf",
+        "05-verde.tiff": "046b795955f5b20ab541bd220c64ad0f044e5283a41a3f725f10cf63f34d63cd",
+        "05-verde.tiff.probraw.proof.json": "aed32bf817e33f294625f45b6f2b9e60ed12f2b7a1241a1db3bbd7fb605ee7eb",
+        "01-azul_v002.tiff": "04cbf160d36e0383dbff0084b4e3f0876634620760620a7baba47951c1de38cc",
+        "01-azul_v002.tiff.probraw.proof.json": "afee50c93e1ba288bb95462cb89b019f4e7788809c6f963d4253cffcc49a9d37",
+        "01-azul.tiff": "6da0633528deaa0144e7b058315f0b753ec0b945163a72bf96a0d18180f9de0d"
+      },
+      "checks": {
+        "03-ausente.tiff": {
+          "source": "c3bb1297a3e0282ef89a1e3059a0f77769cfa13c45f847bed40a6f7b49673a40",
+          "proof": "1110b9c62cd0f39c010ca982366d95c62d2cf4debe8840f90f65bc1536b969ca",
+          "verified": true,
+          "tiff": "1658efc0a6aabf2c771becdb7c19cd3d9ae7a50e470622f9dd271e388d0a1a46",
+          "compression": "ADOBE_DEFLATE",
+          "pixels": "01abb0868919ba4bce89ae66e92dbf6ec312fb7812987280a4a52c4e041d9392"
+        },
+        "04-ámbar.tiff": {
+          "source": "e8d96923508dcae31b5ea21d3579cbd662e7d5999f914d87f6a123baf611aa82",
+          "proof": "e8c549d595b37e0f9323aad5082ad1d5f4fdbf350a8c315312bc462866f5edcf",
+          "verified": true,
+          "tiff": "f0a4b8c2859e01b131abcf21f1d6ef0ea2db52eaa62cc5615c3ee1a809f4b546",
+          "compression": "ADOBE_DEFLATE",
+          "pixels": "2dd906ef984d3db108e72601f0a271979f115a1c260cdd19dde4ac751c1df55b"
+        },
+        "05-verde.tiff": {
+          "source": "1020e5f23d50347e6df9e918c607f860edcb1432a09626e51edb315b0b04e58f",
+          "proof": "aed32bf817e33f294625f45b6f2b9e60ed12f2b7a1241a1db3bbd7fb605ee7eb",
+          "verified": true,
+          "tiff": "046b795955f5b20ab541bd220c64ad0f044e5283a41a3f725f10cf63f34d63cd",
+          "compression": "ADOBE_DEFLATE",
+          "pixels": "3246f94560f312a83f2a16bca6c56e0a12a4fde039959c195ce749a684fc6007"
+        },
+        "01-azul_v002.tiff": {
+          "source": "c4a996031be65a0c24f8001957a69db8cb2ead3befa7d26d0b68db8caadee969",
+          "proof": "afee50c93e1ba288bb95462cb89b019f4e7788809c6f963d4253cffcc49a9d37",
+          "verified": true,
+          "tiff": "04cbf160d36e0383dbff0084b4e3f0876634620760620a7baba47951c1de38cc",
+          "compression": "ADOBE_DEFLATE",
+          "pixels": "97aa902a0d50d9ad7fc0187b579678d4dbd3216488cb7548fba91f7125b10cb9"
+        }
+      }
+    }
+  },
+  "probe": "99e907787672227ac7daa1672d32671117c26ebe3b61f10a8ef45eeb49bef4fa",
+  "desktop": "a15c27e2dc83a55b8af296c1097335dffa81df3cbe17d4b683513b8d69255a10",
+  "originals": {
+    "01_ORG/01-azul.tiff": "c4a996031be65a0c24f8001957a69db8cb2ead3befa7d26d0b68db8caadee969",
+    "01_ORG/02-rota.jpg": "060d086b31ac1d8b9dffb7216e0fe8578bca6e5f95659161a53cde82bcadf4ee",
+    "copia.tiff": "c3bb1297a3e0282ef89a1e3059a0f77769cfa13c45f847bed40a6f7b49673a40",
+    "01_ORG/04-ámbar.tiff": "e8d96923508dcae31b5ea21d3579cbd662e7d5999f914d87f6a123baf611aa82",
+    "01_ORG/05-verde.tiff": "1020e5f23d50347e6df9e918c607f860edcb1432a09626e51edb315b0b04e58f",
+    "02_DRV/01-azul.tiff": "6da0633528deaa0144e7b058315f0b753ec0b945163a72bf96a0d18180f9de0d"
+  }
+}

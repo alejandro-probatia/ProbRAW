@@ -1,0 +1,407 @@
+{
+  "cli": "4bf738be8f80d4d35f9176f923102a49c4f5d5cd3bbf4bfc60afa4eee652e5d7",
+  "exif": "a731bd095ac9075e54cb0ad8daf85951eefcd87f6d52f44ae711d3bc7afa03c5",
+  "cases": {
+    "nef": {
+      "names": [
+        "damaged.nef"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "1",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17da347b9e8bfc1707843f45fedff5a8014aac1490b0704c31d417d08a0acb74",
+        "last_line": "71b9e2975d7c1988ee3516b439013586ad528dc34290818b43dc4420bae8eb6b",
+        "warnings": 0,
+        "files": {
+          "out/_linear_audit": "dir"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "last_line": "0691fed4f1ccf4383f3f3d706dbcef720357fd2a14af9e570fe2d3535b4920b2",
+        "warnings": 0,
+        "files": {},
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "exit",
+        "stderr",
+        "out/_linear_audit"
+      ],
+      "documents": {}
+    },
+    "png": {
+      "names": [
+        "truncated.png"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "1",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "64db555d302dc11612085d8882e06a77bab760caca672166d1a8c4ab17a241a5",
+        "last_line": "d0b3d0c5dd1541dc27bc52be8ab4175da696f5aec076bda03a7707efcb87bcb7",
+        "warnings": 0,
+        "files": {
+          "out/_linear_audit": "dir"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "94f5b3ab07891b48e8c98190ed5822fa9948ec0dc89407d31d04c7da7161e005",
+        "last_line": "d48b7cd95c5847e21ecdc191bcd2980e4b9088d12d7377ece8a5695ffc1d5c40",
+        "warnings": 0,
+        "files": {
+          "out/_linear_audit": "dir"
+        },
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "stderr"
+      ],
+      "documents": {}
+    },
+    "tiff": {
+      "names": [
+        "bad.tiff"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "1",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "54d0c8e7621d6015197dc1ca96e9244150dfe9f49573f9038a862f38b3e839bd",
+        "last_line": "78f6c3434d1b7088932bea4be792843c321a17023bbac183f9e6d6530b7e34b2",
+        "warnings": 0,
+        "files": {
+          "out/_linear_audit": "dir"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "2330b301fd30c5c49cc3944565cfe89c474d3b61f9f470c005fc26b56de69c67",
+        "last_line": "1671e347e02ea64fc1699cc12631a81eae0b4cdc44881a20b3c116c7c04a2227",
+        "warnings": 0,
+        "files": {
+          "out/_linear_audit": "dir"
+        },
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "stderr"
+      ],
+      "documents": {}
+    },
+    "primero": {
+      "names": [
+        "broken.DNG",
+        "ok.dng"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "1",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17da347b9e8bfc1707843f45fedff5a8014aac1490b0704c31d417d08a0acb74",
+        "last_line": "71b9e2975d7c1988ee3516b439013586ad528dc34290818b43dc4420bae8eb6b",
+        "warnings": 0,
+        "files": {
+          "out/_linear_audit": "dir"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "last_line": "0691fed4f1ccf4383f3f3d706dbcef720357fd2a14af9e570fe2d3535b4920b2",
+        "warnings": 0,
+        "files": {},
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "exit",
+        "stderr",
+        "out/_linear_audit"
+      ],
+      "documents": {}
+    },
+    "ultimo": {
+      "names": [
+        "ok.dng",
+        "broken.DNG"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "1",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17da347b9e8bfc1707843f45fedff5a8014aac1490b0704c31d417d08a0acb74",
+        "last_line": "71b9e2975d7c1988ee3516b439013586ad528dc34290818b43dc4420bae8eb6b",
+        "warnings": 0,
+        "files": {
+          "out/01.tiff": "bac648c6eed9ea3575bebf4d29ee28c7fcf0cc48b67b62ecab2e7e7087355719",
+          "out/01.tiff.probraw.proof.json": "3110edfbb26e7d0a1ab59f7fc28493961cfb9666e7ba6bba0c124e72be81adb8",
+          "out/_linear_audit": "dir",
+          "out/_linear_audit/01.scene_linear.tiff": "f6dc2b5b87ce65ad4c1d69b2e27f94ba716d0321f70c2a3758ed85cf2d169746",
+          "src/01.dng.probraw.json": "26c2bfe5b90511fd76eaa3cf89572f9765e3663de194b37ad9fc01efedc722b9"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "last_line": "0691fed4f1ccf4383f3f3d706dbcef720357fd2a14af9e570fe2d3535b4920b2",
+        "warnings": 0,
+        "files": {},
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "exit",
+        "stderr",
+        "out/01.tiff",
+        "out/01.tiff.probraw.proof.json",
+        "out/_linear_audit",
+        "out/_linear_audit/01.scene_linear.tiff",
+        "src/01.dng.probraw.json"
+      ],
+      "documents": {}
+    },
+    "paralelo": {
+      "names": [
+        "broken.DNG",
+        "ok.dng"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "2",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "6962a75f510af4633db73678cd411d17efd5c823e9d97f4473e81a92e76bff58",
+        "last_line": "71b9e2975d7c1988ee3516b439013586ad528dc34290818b43dc4420bae8eb6b",
+        "warnings": 2,
+        "files": {
+          "out/02.tiff": "bac648c6eed9ea3575bebf4d29ee28c7fcf0cc48b67b62ecab2e7e7087355719",
+          "out/02.tiff.probraw.proof.json": "9dfa7fbdd2a9f3098a019a8c0d87805b1e8826d9fe5b39bb2ec67fee6ecfc626",
+          "out/_linear_audit": "dir",
+          "out/_linear_audit/02.scene_linear.tiff": "f6dc2b5b87ce65ad4c1d69b2e27f94ba716d0321f70c2a3758ed85cf2d169746",
+          "src/02.dng.probraw.json": "002e85f673a42c73f1e416d97ad5856c656c18bfaafa01d60b8942c644de19b2"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "last_line": "0691fed4f1ccf4383f3f3d706dbcef720357fd2a14af9e570fe2d3535b4920b2",
+        "warnings": 0,
+        "files": {},
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "exit",
+        "stderr",
+        "out/02.tiff",
+        "out/02.tiff.probraw.proof.json",
+        "out/_linear_audit",
+        "out/_linear_audit/02.scene_linear.tiff",
+        "src/02.dng.probraw.json"
+      ],
+      "documents": {}
+    },
+    "mixto": {
+      "names": [
+        "ok.dng",
+        "broken.DNG",
+        "ignored.tiff"
+      ],
+      "args": [
+        "batch-develop",
+        "src",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out",
+        "--no-c2pa",
+        "--profile",
+        "profile.icc",
+        "--proof-key",
+        "test.pem",
+        "--proof-public-key",
+        "pub.pem",
+        "--workers",
+        "2",
+        "--tiff-compression",
+        "none",
+        "--cache-dir",
+        "../cache"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "6962a75f510af4633db73678cd411d17efd5c823e9d97f4473e81a92e76bff58",
+        "last_line": "71b9e2975d7c1988ee3516b439013586ad528dc34290818b43dc4420bae8eb6b",
+        "warnings": 2,
+        "files": {
+          "out/01.tiff": "bac648c6eed9ea3575bebf4d29ee28c7fcf0cc48b67b62ecab2e7e7087355719",
+          "out/01.tiff.probraw.proof.json": "7787fbaeb894c3877d2eb3100e563f342c1d4b0500a38c3da5e30eff30273708",
+          "out/_linear_audit": "dir",
+          "out/_linear_audit/01.scene_linear.tiff": "f6dc2b5b87ce65ad4c1d69b2e27f94ba716d0321f70c2a3758ed85cf2d169746",
+          "src/01.dng.probraw.json": "ae24099fb34a2276b530b9fcb69f921d728eec5bc98955533b2e502272bb0afc"
+        },
+        "originals": true
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "last_line": "0691fed4f1ccf4383f3f3d706dbcef720357fd2a14af9e570fe2d3535b4920b2",
+        "warnings": 0,
+        "files": {},
+        "originals": true
+      },
+      "same_error": false,
+      "different": [
+        "exit",
+        "stderr",
+        "out/01.tiff",
+        "out/01.tiff.probraw.proof.json",
+        "out/_linear_audit",
+        "out/_linear_audit/01.scene_linear.tiff",
+        "src/01.dng.probraw.json"
+      ],
+      "documents": {}
+    }
+  },
+  "source": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832"
+}

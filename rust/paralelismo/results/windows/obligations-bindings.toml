@@ -1,0 +1,675 @@
+[[bind]]
+obligation = "command:src/probraw/cli.py#check-amaze"
+reason = "El caso ext-check-amaze ejecutó check-amaze con salida y archivos idénticos."
+cases = ["cli:ext-check-amaze"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#check-color-environment"
+reason = "El caso ext-check-color-environment ejecutó check-color-environment con salida y archivos idénticos."
+cases = ["cli:ext-check-color-environment"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#check-display-profile"
+reason = "El caso ext-check-display-profile ejecutó check-display-profile con salida y archivos idénticos."
+cases = ["cli:ext-check-display-profile"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#check-tools"
+reason = "El caso ext-check-tools ejecutó check-tools con salida y archivos idénticos."
+cases = ["cli:ext-check-tools"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#detect-chart"
+reason = "El caso ext-chart-skew ejecutó detect-chart con salida y archivos idénticos."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#develop"
+reason = "El caso ext-dng-wb ejecutó develop con salida y archivos idénticos."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#raw-info"
+reason = "El caso ext-raw ejecutó raw-info con salida y archivos idénticos."
+cases = ["cli:ext-raw"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#sample-chart"
+reason = "El caso ext-sample ejecutó sample-chart con salida y archivos idénticos."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#validate-profile"
+reason = "El caso ext-icc-validate ejecutó validate-profile con salida y archivos idénticos."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#verify-c2pa"
+reason = "El caso ext-c2pa-ok ejecutó verify-c2pa con salida y archivos idénticos."
+cases = ["cli:ext-c2pa-ok"]
+
+[[bind]]
+obligation = "command:src/probraw/cli.py#verify-proof"
+reason = "El caso ext-proof-ok ejecutó verify-proof con salida y archivos idénticos."
+cases = ["cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok"]
+
+[[bind]]
+obligation = "env:ICC_ENABLE_ROTATION"
+reason = "Con valor 1 se ejecutó el estimador y la detección registró el giro. Se cotejaron el JSON y el PNG."
+cases = ["cli:ext-chart-correct-manual", "cli:ext-chart-lattice", "cli:ext-chart-rotation"]
+
+[[bind]]
+obligation = "error:src/probraw/chart/sampling.py#sample_chart_from_array:raise RuntimeError(\"no se pudo muestrear ningun parche\")"
+reason = "RuntimeError observado en src/probraw/chart/sampling.py L226. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-no-patches"]
+
+[[bind]]
+obligation = "error:src/probraw/cli.py#main:raise RuntimeError(\"Configura --c2pa-cert y --c2pa-key, o us"
+reason = "RuntimeError observado en src/probraw/cli.py L442. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-no-cert", "cli:ext-batch-no-key"]
+
+[[bind]]
+obligation = "error:src/probraw/metadata_viewer.py#inspect_file_metadata:raise FileNotFoundError(f\"Archivo no encontrado: {path}\")"
+reason = "FileNotFoundError observado en src/probraw/metadata_viewer.py L54. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-meta-missing"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/builder.py#_lookup_lab_with_icc:raise RuntimeError(f\"Fallo validando ICC con {Path(xicclu).n"
+reason = "RuntimeError observado en src/probraw/profile/builder.py L263. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-icc-bad"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/builder.py#build_profile:raise RuntimeError( f\"profile_engine no soportado: {recipe.p"
+reason = "RuntimeError observado en src/probraw/profile/builder.py L57. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-icc-build"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/export.py#batch_develop:raise FileNotFoundError(f\"No existe perfil ICC: {profile_pat"
+reason = "FileNotFoundError observado en src/probraw/profile/export.py L96. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-missing-profile"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/export.py#batch_develop:raise RuntimeError( \"batch-develop sin --profile solo es val"
+reason = "RuntimeError observado en src/probraw/profile/export.py L98. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-no-profile"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/export.py#color_management_mode:raise RuntimeError( f\"output_space no soportado para export "
+reason = "RuntimeError observado en src/probraw/profile/export.py L553. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-space"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/export.py#color_management_mode:raise RuntimeError( f\"output_space={recipe.output_space} req"
+reason = "RuntimeError observado en src/probraw/profile/export.py L546. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-linear-profile"]
+
+[[bind]]
+obligation = "error:src/probraw/profile/export.py#color_management_mode_for_render:raise RuntimeError( f\"output_space={recipe.output_space} req"
+reason = "RuntimeError observado en src/probraw/profile/export.py L566. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-linear"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/c2pa.py#c2pa_config_from_environment:raise C2PASigningError( \"No hay credenciales C2PA configurad"
+reason = "C2PASigningError observado en src/probraw/provenance/c2pa.py L129. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-no-signing"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/c2pa.py#verify_c2pa_raw_link:raise C2PAVerificationError(f\"No se pudo leer/validar manifi"
+reason = "C2PAVerificationError observado en src/probraw/provenance/c2pa.py L698. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-c2pa-unsigned"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/c2pa.py#verify_c2pa_raw_link:raise FileNotFoundError(f\"No existe RAW fuente: {source_raw}"
+reason = "FileNotFoundError observado en src/probraw/provenance/c2pa.py L692. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-c2pa-missing-raw"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/c2pa.py#verify_c2pa_raw_link:raise FileNotFoundError(f\"No existe TIFF firmado: {signed_ti"
+reason = "FileNotFoundError observado en src/probraw/provenance/c2pa.py L690. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-c2pa-missing-tiff"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/probraw_proof.py#_load_private_key:raise FileNotFoundError(f\"No existe clave privada ProbRAW Pr"
+reason = "FileNotFoundError observado en src/probraw/provenance/probraw_proof.py L444. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-batch-missing-proof"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/probraw_proof.py#_load_public_key:raise ProbRawProofError(\"ProbRAW Proof requiere clave public"
+reason = "ProbRawProofError observado en src/probraw/provenance/probraw_proof.py L457. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-proof-ec-public"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/probraw_proof.py#_public_key_from_payload:raise ProbRawProofError(\"El proof no contiene clave publica "
+reason = "ProbRawProofError observado en src/probraw/provenance/probraw_proof.py L464. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-alter-empty-public"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/probraw_proof.py#_public_key_from_payload:raise ProbRawProofError(\"La clave publica embebida no es Ed2"
+reason = "ProbRawProofError observado en src/probraw/provenance/probraw_proof.py L467. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-alter-wrong-type"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/probraw_proof.py#generate_ed25519_identity:raise FileExistsError(f\"Ya existe la clave: {path}\")"
+reason = "FileExistsError observado en src/probraw/provenance/probraw_proof.py L129. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-key-exists", "cli:ext-pub-exists"]
+
+[[bind]]
+obligation = "error:src/probraw/provenance/probraw_proof.py#verify_probraw_proof:raise ProbRawProofError(\"El proof no contiene bloque de firm"
+reason = "ProbRawProofError observado en src/probraw/provenance/probraw_proof.py L344. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-alter-absent"]
+
+[[bind]]
+obligation = "error:src/probraw/raw/pipeline.py#_parse_int_mode_value:raise RuntimeError(f\"Valor invalido para {prefix} level: {ra"
+reason = "RuntimeError observado en src/probraw/raw/pipeline.py L626. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-dng-black", "cli:ext-dng-zero"]
+
+[[bind]]
+obligation = "error:src/probraw/raw/pipeline.py#develop_with_libraw:raise RuntimeError(f\"Fallo de decodificacion RAW con LibRaw/"
+reason = "RuntimeError observado en src/probraw/raw/pipeline.py L236. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-broken"]
+
+[[bind]]
+obligation = "error:src/probraw/workflow.py#_list_chart_capture_files:raise RuntimeError(f\"Directorio inválido: {folder}\")"
+reason = "RuntimeError observado en src/probraw/workflow.py L1883. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-auto-missing"]
+
+[[bind]]
+obligation = "error:src/probraw/workflow.py#auto_generate_profile_from_charts:raise RuntimeError( \"No hubo capturas de carta válidas para "
+reason = "RuntimeError observado en src/probraw/workflow.py L181. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-auto-invalid"]
+
+[[bind]]
+obligation = "error:src/probraw/workflow.py#auto_generate_profile_from_charts:raise RuntimeError(f\"No se encontraron capturas de carta en:"
+reason = "RuntimeError observado en src/probraw/workflow.py L139. Se comprobó el mensaje emitido y el código 2."
+cases = ["cli:ext-auto-empty"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#detect_chart"
+reason = "Entrada observada en src/probraw/chart/detection.py L25 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-flip", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-lattice", "cli:ext-chart-rotated", "cli:ext-chart-rotation"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#detect_chart_from_array"
+reason = "Entrada observada en src/probraw/chart/detection.py L30 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-flip", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-lattice", "cli:ext-chart-rotated", "cli:ext-chart-rotation"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#detect_chart_from_corners"
+reason = "Entrada observada en src/probraw/chart/detection.py L66 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-correct-manual", "cli:ext-chart-flip-manual", "cli:ext-chart-it8", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#detect_chart_from_corners_array"
+reason = "Entrada observada en src/probraw/chart/detection.py L78 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-correct-manual", "cli:ext-chart-flip-manual", "cli:ext-chart-it8", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#draw_detection_overlay"
+reason = "Entrada observada en src/probraw/chart/detection.py L199 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/detection.py#draw_detection_overlay_array"
+reason = "Entrada observada en src/probraw/chart/detection.py L204 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#chart_detection_from_json"
+reason = "Entrada observada en src/probraw/chart/sampling.py L303 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#sample_chart"
+reason = "Entrada observada en src/probraw/chart/sampling.py L164 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#sample_chart_from_array"
+reason = "Entrada observada en src/probraw/chart/sampling.py L183 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/chart/sampling.py#sampleset_from_json"
+reason = "Entrada observada en src/probraw/chart/sampling.py L329 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "export:src/probraw/cli.py#build_parser"
+reason = "Entrada observada en src/probraw/cli.py L83 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/cli.py#main"
+reason = "Entrada observada en src/probraw/cli.py L320 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/color.py#delta_e2000"
+reason = "Entrada observada en src/probraw/core/color.py L11 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "export:src/probraw/core/color.py#delta_e76"
+reason = "Entrada observada en src/probraw/core/color.py L7 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "export:src/probraw/core/color.py#summarize"
+reason = "Entrada observada en src/probraw/core/color.py L15 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#bundled_tool_dirs"
+reason = "Entrada observada en src/probraw/core/external.py L13 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#check_output_external"
+reason = "Entrada observada en src/probraw/core/external.py L95 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#external_tool_path"
+reason = "Entrada observada en src/probraw/core/external.py L61 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#hidden_subprocess_kwargs"
+reason = "Entrada observada en src/probraw/core/external.py L77 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/core/external.py#run_external"
+reason = "Entrada observada en src/probraw/core/external.py L91 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools", "cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "export:src/probraw/core/models.py#read_json"
+reason = "Entrada observada en src/probraw/core/models.py L32 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-icc-validate", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/models.py#to_json_dict"
+reason = "Entrada observada en src/probraw/core/models.py L19 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/models.py#write_json"
+reason = "Entrada observada en src/probraw/core/models.py L23 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-icc-validate", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/recipe.py#load_recipe"
+reason = "Entrada observada en src/probraw/core/recipe.py L11 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/recipe.py#scientific_guard"
+reason = "Entrada observada en src/probraw/core/recipe.py L42 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#ensure_parent"
+reason = "Entrada observada en src/probraw/core/utils.py L44 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#normalize_tiff_compression"
+reason = "Entrada observada en src/probraw/core/utils.py L98 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#read_image"
+reason = "Entrada observada en src/probraw/core/utils.py L75 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#robust_trimmed_mean"
+reason = "Entrada observada en src/probraw/core/utils.py L219 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#sha256_file"
+reason = "Entrada observada en src/probraw/core/utils.py L33 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-proof-embedded", "cli:ext-proof-ok", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#versioned_output_path"
+reason = "Entrada observada en src/probraw/core/utils.py L48 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/core/utils.py#write_tiff16"
+reason = "Entrada observada en src/probraw/core/utils.py L167 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/display_color.py#detect_system_display_profile"
+reason = "Entrada observada en src/probraw/display_color.py L141 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-display-profile"]
+
+[[bind]]
+obligation = "export:src/probraw/display_color.py#display_profile_label"
+reason = "Entrada observada en src/probraw/display_color.py L127 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-display-profile"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#configure_runtime"
+reason = "Entrada observada en src/probraw/performance.py L161 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#configured_policy_path"
+reason = "Entrada observada en src/probraw/performance.py L220 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#detect_hardware"
+reason = "Entrada observada en src/probraw/performance.py L97 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#load_configured_policy"
+reason = "Entrada observada en src/probraw/performance.py L184 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/performance.py#recommend_policy"
+reason = "Entrada observada en src/probraw/performance.py L119 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok", "cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew", "cli:ext-check-amaze", "cli:ext-check-color-environment", "cli:ext-check-display-profile", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-icc-validate", "cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok", "cli:ext-raw", "cli:ext-sample"]
+
+[[bind]]
+obligation = "export:src/probraw/profile/builder.py#validate_profile"
+reason = "Entrada observada en src/probraw/profile/builder.py L191 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "export:src/probraw/profile/generic.py#canonical_generic_output_space"
+reason = "Entrada observada en src/probraw/profile/generic.py L80 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools"]
+
+[[bind]]
+obligation = "export:src/probraw/profile/generic.py#find_standard_output_profile"
+reason = "Entrada observada en src/probraw/profile/generic.py L124 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools"]
+
+[[bind]]
+obligation = "export:src/probraw/profile/generic.py#generic_output_profile"
+reason = "Entrada observada en src/probraw/profile/generic.py L89 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment", "cli:ext-check-tools"]
+
+[[bind]]
+obligation = "export:src/probraw/provenance/c2pa.py#extract_raw_link_assertion"
+reason = "Entrada observada en src/probraw/provenance/c2pa.py L734 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok"]
+
+[[bind]]
+obligation = "export:src/probraw/provenance/c2pa.py#verify_c2pa_raw_link"
+reason = "Entrada observada en src/probraw/provenance/c2pa.py L680 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-c2pa-ok"]
+
+[[bind]]
+obligation = "export:src/probraw/provenance/probraw_proof.py#verify_probraw_proof"
+reason = "Entrada observada en src/probraw/provenance/probraw_proof.py L333 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/compat.py#open_rawpy"
+reason = "Entrada observada en src/probraw/raw/compat.py L20 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/metadata.py#raw_info"
+reason = "Entrada observada en src/probraw/raw/metadata.py L14 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb", "cli:ext-raw"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#apply_raw_demosaic_postprocess"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L445 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#canonical_standard_output_space"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L489 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#develop_controlled"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L81 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#develop_scene_linear_array"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L127 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#develop_with_libraw"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L220 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#is_standard_output_space"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L494 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#libraw_demosaic_value"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L514 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#rawpy_feature_flags"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L532 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-amaze", "cli:ext-check-tools", "cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#rawpy_postprocess_parameter_supported"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L541 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#render_recipe_output_array"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L182 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#suppress_false_color"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L465 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-detail"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#unavailable_demosaic_reason"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L576 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#unsupported_raw_backend_options"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L247 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/raw/pipeline.py#validate_raw_backend_recipe"
+reason = "Entrada observada en src/probraw/raw/pipeline.py L241 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "export:src/probraw/reporting.py#check_amaze_backend"
+reason = "Entrada observada en src/probraw/reporting.py L556 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-amaze"]
+
+[[bind]]
+obligation = "export:src/probraw/reporting.py#check_color_environment"
+reason = "Entrada observada en src/probraw/reporting.py L136 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-color-environment"]
+
+[[bind]]
+obligation = "export:src/probraw/reporting.py#check_external_tools"
+reason = "Entrada observada en src/probraw/reporting.py L113 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-check-tools"]
+
+[[bind]]
+obligation = "export:src/probraw/reporting.py#gather_run_context"
+reason = "Entrada observada en src/probraw/reporting.py L90 en una ejecución correcta con reproducción exacta."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#check-amaze/--out"
+reason = "Se ejercitó --out en check-amaze y se cotejaron las salidas."
+cases = ["cli:ext-check-amaze"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#check-color-environment/--out"
+reason = "Se ejercitó --out en check-color-environment y se cotejaron las salidas."
+cases = ["cli:ext-check-color-environment"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#check-color-environment/--strict"
+reason = "Se ejercitó --strict en check-color-environment y se cotejaron las salidas."
+cases = ["cli:ext-check-color-environment"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#check-display-profile/--out"
+reason = "Se ejercitó --out en check-display-profile y se cotejaron las salidas."
+cases = ["cli:ext-check-display-profile"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#check-tools/--out"
+reason = "Se ejercitó --out en check-tools y se cotejaron las salidas."
+cases = ["cli:ext-check-tools"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#check-tools/--strict"
+reason = "Se ejercitó --strict en check-tools y se cotejaron las salidas."
+cases = ["cli:ext-check-tools"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--chart-type"
+reason = "Se ejercitó --chart-type en detect-chart y se cotejaron las salidas."
+cases = ["cli:ext-chart-it8"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--manual-corners"
+reason = "Se ejercitó --manual-corners en detect-chart y se cotejaron las salidas."
+cases = ["cli:ext-chart-correct-manual", "cli:ext-chart-flip-manual", "cli:ext-chart-it8", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--out"
+reason = "Se ejercitó --out en detect-chart y se cotejaron las salidas."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/--preview"
+reason = "Se ejercitó --preview en detect-chart y se cotejaron las salidas."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#detect-chart/<input>"
+reason = "Se ejercitó <input> en detect-chart y se cotejaron las salidas."
+cases = ["cli:ext-chart-auto", "cli:ext-chart-correct-manual", "cli:ext-chart-flip", "cli:ext-chart-flip-manual", "cli:ext-chart-grid", "cli:ext-chart-inverse", "cli:ext-chart-it8", "cli:ext-chart-lattice", "cli:ext-chart-manual", "cli:ext-chart-plain", "cli:ext-chart-rotated", "cli:ext-chart-rotation", "cli:ext-chart-skew"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--audit-linear"
+reason = "Se ejercitó --audit-linear en develop y se cotejaron las salidas."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--cache-dir"
+reason = "Se ejercitó --cache-dir en develop y se cotejaron las salidas."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--out"
+reason = "Se ejercitó --out en develop y se cotejaron las salidas."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/--recipe"
+reason = "Se ejercitó --recipe en develop y se cotejaron las salidas."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#develop/<input>"
+reason = "Se ejercitó <input> en develop y se cotejaron las salidas."
+cases = ["cli:ext-dng-alias", "cli:ext-dng-base", "cli:ext-dng-default", "cli:ext-dng-detail", "cli:ext-dng-high", "cli:ext-dng-manual", "cli:ext-dng-tone", "cli:ext-dng-unicode", "cli:ext-dng-wb"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#raw-info/<input>"
+reason = "Se ejercitó <input> en raw-info y se cotejaron las salidas."
+cases = ["cli:ext-raw"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--detection"
+reason = "Se ejercitó --detection en sample-chart y se cotejaron las salidas."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--out"
+reason = "Se ejercitó --out en sample-chart y se cotejaron las salidas."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--recipe"
+reason = "Se ejercitó --recipe en sample-chart y se cotejaron las salidas."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/--reference"
+reason = "Se ejercitó --reference en sample-chart y se cotejaron las salidas."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#sample-chart/<input>"
+reason = "Se ejercitó <input> en sample-chart y se cotejaron las salidas."
+cases = ["cli:ext-sample"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#validate-profile/--out"
+reason = "Se ejercitó --out en validate-profile y se cotejaron las salidas."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#validate-profile/--profile"
+reason = "Se ejercitó --profile en validate-profile y se cotejaron las salidas."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#validate-profile/<samples>"
+reason = "Se ejercitó <samples> en validate-profile y se cotejaron las salidas."
+cases = ["cli:ext-icc-validate"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-c2pa/--manifest"
+reason = "Se ejercitó --manifest en verify-c2pa y se cotejaron las salidas."
+cases = ["cli:ext-c2pa-ok"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-c2pa/--raw"
+reason = "Se ejercitó --raw en verify-c2pa y se cotejaron las salidas."
+cases = ["cli:ext-c2pa-ok"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-c2pa/<input>"
+reason = "Se ejercitó <input> en verify-c2pa y se cotejaron las salidas."
+cases = ["cli:ext-c2pa-ok"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-proof/--public-key"
+reason = "Se ejercitó --public-key en verify-proof y se cotejaron las salidas."
+cases = ["cli:ext-proof-ok"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-proof/--raw"
+reason = "Se ejercitó --raw en verify-proof y se cotejaron las salidas."
+cases = ["cli:ext-proof-embedded", "cli:ext-proof-ok"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-proof/--tiff"
+reason = "Se ejercitó --tiff en verify-proof y se cotejaron las salidas."
+cases = ["cli:ext-proof-embedded", "cli:ext-proof-ok"]
+
+[[bind]]
+obligation = "flag:src/probraw/cli.py#verify-proof/<proof>"
+reason = "Se ejercitó <proof> en verify-proof y se cotejaron las salidas."
+cases = ["cli:ext-proof-embedded", "cli:ext-proof-no-path", "cli:ext-proof-ok"]
+

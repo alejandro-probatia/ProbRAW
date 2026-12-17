@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProbRAW · Revisión del explorador</title>
+<style>
+*{box-sizing:border-box}body{color:#e8edf2;background:#14191f;font:16px/1.5 system-ui,sans-serif;margin:0}main{max-width:1430px;margin:auto;padding:24px clamp(12px,3vw,46px)}h1{font-size:clamp(27px,4vw,40px);line-height:1.14;letter-spacing:-.035em;margin:.3em 0}h2{font-size:19px;margin:0 0 .35em}
+p{max-width:78ch;color:#c4cfdc}a{color:#9cd9ff}strong{color:#f0f4fa}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#9ecdec;letter-spacing:.04em;font-size:14px}header b{font-size:18px}
+fieldset{border:none;padding:0;margin:20px 18px 0 0;display:inline-flex;gap:6px;flex-wrap:wrap}legend{font-size:13px;color:#bdcad7;padding:0;margin-bottom:6px}label{cursor:pointer;padding:.4em .78em;border:1px solid #455461;border-radius:7px;font-weight:600;font-size:15px}label:has(input:checked){background:#b7e3ff;color:#062844;border-color:#b7e3ff}label:has(input:focus-visible){outline:3px solid #f7c26f;outline-offset:3px}input{position:absolute;opacity:0;width:1px;height:1px}
+section{display:none;padding-top:22px}.views{display:flex;gap:clamp(10px,2vw,30px);align-items:stretch;overflow-x:auto;padding:3px 0 10px}article{display:flex;flex-direction:column;flex:1;min-width:210px;text-align:center;border-top:2px solid #657485;padding:10px 0;background:#1d242b}article:last-child{border-color:#73ddb9}article:last-child h2{color:#8be6c4}article p{font-size:14px;margin:0 auto 14px;padding:0 8px}article a{margin-top:auto}img{display:block;max-width:100%;height:auto;margin:auto}footer{border-top:1px solid #455461;margin:24px 0 0;padding-top:8px;font-size:14px}
+main:has(#windows:checked):has(#w215:checked) .windows215{display:block}
+main:has(#windows:checked):has(#w280:checked) .windows280{display:block}
+main:has(#windows:checked):has(#w450:checked) .windows450{display:block}
+main:has(#linux:checked):has(#w215:checked) .linux215{display:block}
+main:has(#linux:checked):has(#w280:checked) .linux280{display:block}
+main:has(#linux:checked):has(#w450:checked) .linux450{display:block}
+</style>
+<main>
+<header><b>ProbRAW</b> Revisión de la migración · 16 de diciembre de 2026</header>
+<h1>Actualizar el explorador</h1>
+<p>Al cambiar las carpetas desde fuera de la aplicación, <strong>Actualizar</strong> debe mostrar la estructura actual y mantener la foto abierta. Tras la última pulsación, «Retirar» ya no existe. Comprueba si sigue en el árbol y si se lee el botón completo.</p>
+<fieldset><legend>Sistema</legend>
+<label><input type="radio" name="platform" id="windows" checked>Windows</label>
+<label><input type="radio" name="platform" id="linux">Ubuntu</label></fieldset>
+<fieldset><legend>Ancho solicitado al panel lateral</legend>
+<label><input type="radio" name="width" id="w215">215 px</label>
+<label><input type="radio" name="width" id="w280" checked>280 px</label>
+<label><input type="radio" name="width" id="w450">450 px</label></fieldset>
+<section class="windows215" aria-label="Windows, 215 píxeles"><div class="views">
+<article><h2>Python beta</h2><p>Aún aparece «Retirar»<br>Botón completo en 3 de 16 pruebas</p><a href="results/windows/beta/panel-215.png" target="_blank" rel="noopener"><img src="results/windows/beta/panel-215.png" alt="Windows, Python beta, 215 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust anterior</h2><p>Aún aparece «Retirar»<br>Botón completo en 3 de 16 pruebas</p><a href="results/windows/anterior/panel-215.png" target="_blank" rel="noopener"><img src="results/windows/anterior/panel-215.png" alt="Windows, Rust anterior, 215 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust actual</h2><p>Árbol actualizado<br>Botón completo en 16 de 16 pruebas</p><a href="results/windows/actual/panel-215.png" target="_blank" rel="noopener"><img src="results/windows/actual/panel-215.png" alt="Windows, Rust actual, 215 píxeles. Árbol actualizado"></a></article>
+</div></section>
+<section class="windows280" aria-label="Windows, 280 píxeles"><div class="views">
+<article><h2>Python beta</h2><p>Aún aparece «Retirar»<br>Botón completo en 3 de 16 pruebas</p><a href="results/windows/beta/panel-280.png" target="_blank" rel="noopener"><img src="results/windows/beta/panel-280.png" alt="Windows, Python beta, 280 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust anterior</h2><p>Aún aparece «Retirar»<br>Botón completo en 3 de 16 pruebas</p><a href="results/windows/anterior/panel-280.png" target="_blank" rel="noopener"><img src="results/windows/anterior/panel-280.png" alt="Windows, Rust anterior, 280 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust actual</h2><p>Árbol actualizado<br>Botón completo en 16 de 16 pruebas</p><a href="results/windows/actual/panel-280.png" target="_blank" rel="noopener"><img src="results/windows/actual/panel-280.png" alt="Windows, Rust actual, 280 píxeles. Árbol actualizado"></a></article>
+</div></section>
+<section class="windows450" aria-label="Windows, 450 píxeles"><div class="views">
+<article><h2>Python beta</h2><p>Aún aparece «Retirar»<br>Botón completo en 3 de 16 pruebas</p><a href="results/windows/beta/panel-450.png" target="_blank" rel="noopener"><img src="results/windows/beta/panel-450.png" alt="Windows, Python beta, 450 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust anterior</h2><p>Aún aparece «Retirar»<br>Botón completo en 3 de 16 pruebas</p><a href="results/windows/anterior/panel-450.png" target="_blank" rel="noopener"><img src="results/windows/anterior/panel-450.png" alt="Windows, Rust anterior, 450 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust actual</h2><p>Árbol actualizado<br>Botón completo en 16 de 16 pruebas</p><a href="results/windows/actual/panel-450.png" target="_blank" rel="noopener"><img src="results/windows/actual/panel-450.png" alt="Windows, Rust actual, 450 píxeles. Árbol actualizado"></a></article>
+</div></section>
+<section class="linux215" aria-label="Ubuntu, 215 píxeles"><div class="views">
+<article><h2>Python beta</h2><p>Aún aparece «Retirar»<br>Botón completo en 2 de 16 pruebas</p><a href="results/linux/beta/panel-215.png" target="_blank" rel="noopener"><img src="results/linux/beta/panel-215.png" alt="Ubuntu, Python beta, 215 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust anterior</h2><p>Aún aparece «Retirar»<br>Botón completo en 2 de 16 pruebas</p><a href="results/linux/anterior/panel-215.png" target="_blank" rel="noopener"><img src="results/linux/anterior/panel-215.png" alt="Ubuntu, Rust anterior, 215 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust actual</h2><p>Árbol actualizado<br>Botón completo en 16 de 16 pruebas</p><a href="results/linux/actual/panel-215.png" target="_blank" rel="noopener"><img src="results/linux/actual/panel-215.png" alt="Ubuntu, Rust actual, 215 píxeles. Árbol actualizado"></a></article>
+</div></section>
+<section class="linux280" aria-label="Ubuntu, 280 píxeles"><div class="views">
+<article><h2>Python beta</h2><p>Aún aparece «Retirar»<br>Botón completo en 2 de 16 pruebas</p><a href="results/linux/beta/panel-280.png" target="_blank" rel="noopener"><img src="results/linux/beta/panel-280.png" alt="Ubuntu, Python beta, 280 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust anterior</h2><p>Aún aparece «Retirar»<br>Botón completo en 2 de 16 pruebas</p><a href="results/linux/anterior/panel-280.png" target="_blank" rel="noopener"><img src="results/linux/anterior/panel-280.png" alt="Ubuntu, Rust anterior, 280 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust actual</h2><p>Árbol actualizado<br>Botón completo en 16 de 16 pruebas</p><a href="results/linux/actual/panel-280.png" target="_blank" rel="noopener"><img src="results/linux/actual/panel-280.png" alt="Ubuntu, Rust actual, 280 píxeles. Árbol actualizado"></a></article>
+</div></section>
+<section class="linux450" aria-label="Ubuntu, 450 píxeles"><div class="views">
+<article><h2>Python beta</h2><p>Aún aparece «Retirar»<br>Botón completo en 2 de 16 pruebas</p><a href="results/linux/beta/panel-450.png" target="_blank" rel="noopener"><img src="results/linux/beta/panel-450.png" alt="Ubuntu, Python beta, 450 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust anterior</h2><p>Aún aparece «Retirar»<br>Botón completo en 2 de 16 pruebas</p><a href="results/linux/anterior/panel-450.png" target="_blank" rel="noopener"><img src="results/linux/anterior/panel-450.png" alt="Ubuntu, Rust anterior, 450 píxeles. Aún aparece «Retirar»"></a></article>
+<article><h2>Rust actual</h2><p>Árbol actualizado<br>Botón completo en 16 de 16 pruebas</p><a href="results/linux/actual/panel-450.png" target="_blank" rel="noopener"><img src="results/linux/actual/panel-450.png" alt="Ubuntu, Rust actual, 450 píxeles. Árbol actualizado"></a></article>
+</div></section>
+<footer>
+<p>Las capturas muestran una sesión de prueba. Las rutas se sustituyeron por etiquetas de demostración antes de capturar el panel. Las mediciones del botón se hicieron con la ruta temporal real. Pulsa una captura para consultar el PNG a tamaño original.</p>
+<p>La aplicación se probó con ratón, Tab y Espacio en una pantalla virtual. La comparación con la beta sigue abierta. <a href="RESULTADO.md">Resultados y reproducción</a></p>
+</footer>
+</main></html>

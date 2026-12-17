@@ -1,0 +1,618 @@
+{
+  "tool": "rust-anything 6.0.0",
+  "platform": "windows-x86_64",
+  "exact": 11942,
+  "units": [
+    {
+      "crate": "core-rs",
+      "entry": "cli",
+      "commands": [
+        "probraw-local",
+        "develop"
+      ],
+      "contract": "src/probraw/core/utils.py",
+      "recorded": 488,
+      "exact": 488,
+      "checks": 20,
+      "contract_lines": [
+        59,
+        181
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 711414,
+        "fresh": 34,
+        "explored": 0,
+        "perturbed": 100,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-15T20:39:48Z",
+      "source_sha256": {
+        "src/entry.rs": "dba05948a6298006415f7286d839dbe5609c2c31668fb746abedcd693cd36358",
+        "src/lib.rs": "7db40a47aef799ee7f29dd07e430f4ca50b8367c725f9ad6f1307788e5a562ec",
+        "src/port.rs": "f75482d5031c37b47a8f4c058ea2dc35a72151491d474178f87163e5efe3c6a9"
+      }
+    },
+    {
+      "crate": "qa-rs",
+      "entry": "cli",
+      "commands": [
+        "compare-qa-reports"
+      ],
+      "contract": "qa_compare.py",
+      "recorded": 457,
+      "exact": 457,
+      "checks": 20,
+      "contract_lines": [
+        122,
+        122
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 632006736,
+        "fresh": 26,
+        "explored": 0,
+        "perturbed": 0,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T12:41:14Z",
+      "source_sha256": {
+        "src/entry.rs": "7e27d90a22059ad9b2e0fa30165dc3f09f57c1ed22cda6955dd2791fe66f22b9",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "1e1371f3c04b63e3af5b255403c8d73b8c379143f84efa207f1ec69332421754",
+        "src/port/input.rs": "8ee04de4a104007f3d4260d40cd8727d892dc582785e3aab3cf04e4e28bdf963",
+        "src/port.rs": "d0f1ffb3d6a13ac7bc67876f1d78915fe03c3b8f6a66335aac8a916272727fc2",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "raw-rs",
+      "entry": "cli",
+      "commands": [
+        "raw-info"
+      ],
+      "contract": "raw_reference.py",
+      "recorded": 669,
+      "exact": 669,
+      "checks": 20,
+      "contract_lines": [
+        17,
+        19
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 569462888,
+        "fresh": 90,
+        "explored": 0,
+        "perturbed": 150,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:10:18Z",
+      "source_sha256": {
+        "src/entry.rs": "f3010473679009ea3c2e30b4395615cee74aedc514614cfec24346fc3ed7d8c1",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "cec0315f3210ffcdf5806717e50a0536cd5412354fcf4c910d7e1e64f435b5c1",
+        "src/port.rs": "78bdf72cd7f9fd4fff92ad3f2c5a4be679775bff29be91fbd78bb867e4b2d1e7",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "calibration-rs",
+      "entry": "cli",
+      "commands": [
+        "build-develop-profile"
+      ],
+      "contract": "src/probraw/profile/development.py",
+      "recorded": 247,
+      "exact": 247,
+      "checks": 20,
+      "contract_lines": [
+        138,
+        138
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 977246090,
+        "fresh": 50,
+        "explored": 0,
+        "perturbed": 50,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T12:37:34Z",
+      "source_sha256": {
+        "src/entry.rs": "6374b5c18c00be81f925dfc2394c2fe3e0b67309b4f007b2e26083c5de337168",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "8ed66c48dfd1e13970119965f14e97e133b882baabb30d167ac5faddc2600874",
+        "src/port.rs": "38b89b983689472bc8d8e9d27f1964cf79c30d383459a10abb88b502b79871dd",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "proof-rs",
+      "entry": "cli",
+      "commands": [
+        "proof-keygen",
+        "verify-proof"
+      ],
+      "contract": "probraw_proof.py",
+      "recorded": 775,
+      "exact": 775,
+      "checks": 20,
+      "contract_lines": [
+        210,
+        418
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 423667559,
+        "fresh": 46,
+        "explored": 0,
+        "perturbed": 0,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-16T20:36:19Z",
+      "source_sha256": {
+        "src/entry.rs": "675414c10bb05fcab8b8a61b349fa2e3e9f22b7b0ae3631ddb1a4cb5355e0e9c",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "23f93e874c27ffa7e1e536634b85782786316f7ccc1af0af56b4094ce7971976",
+        "src/port/cli.rs": "6a337b0424d1fef67bc07fa864086d1c552f112aef40db7b1fcb66b51128ec6f",
+        "src/port/errors.rs": "813b4588bb82158fba135093aea57094606612a6a055bb129aab1e7c30a93be8",
+        "src/port/export.rs": "7a7ee9f384969658bc4c40c5d8a4a25ce46bdb369fdae80f93a1b926fac1eae3",
+        "src/port/identity.rs": "66c61451382e19491c53dec051320203b3ac0dbe1a5e693606753f2736ebc39b",
+        "src/port.rs": "e36d4186e5a006d5aa64c08a6c2c3a2ba43dff84e5b6f94920d23cf900cfe299",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "chart-rs/pixels",
+      "entry": "cli",
+      "commands": [
+        "detect-chart",
+        "sample-chart"
+      ],
+      "contract": "chart_reference.py",
+      "recorded": 329,
+      "exact": 329,
+      "checks": 20,
+      "contract_lines": [
+        26,
+        26
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 61762371,
+        "fresh": 48,
+        "explored": 0,
+        "perturbed": 50,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T12:38:40Z",
+      "source_sha256": {
+        "src/entry.rs": "93643656b9190d4e1ef94a3358fd8a7005bb42997c6a7b82537fa98b650ddff5",
+        "src/lib.rs": "497418bf081eada8a906927be971a2d66b0658a8d4f8abd3c3e24cc2d2e16e74",
+        "src/port.rs": "3d3e19945898143e14eff90e9b6978e4fa779a02376ba08864dccbd4c2b268f0"
+      }
+    },
+    {
+      "crate": "roi-rs",
+      "entry": "cli",
+      "commands": [
+        "mtf-roi-worker"
+      ],
+      "contract": "roi_reference.py",
+      "recorded": 636,
+      "exact": 636,
+      "checks": 20,
+      "contract_lines": [
+        16,
+        16
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 218392249,
+        "fresh": 50,
+        "explored": 0,
+        "perturbed": 50,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:10:24Z",
+      "source_sha256": {
+        "src/entry.rs": "e970bf9bb1339d810707b3535ae851d2fc821779f6f6643164713fea6bf8985d",
+        "src/lib.rs": "4f067d83226ee34910df1f9575a03c45eb7a899578f49456b99caa2dd78dba26",
+        "src/port.rs": "d5be489e76f3fb55c33db305f5ad6e54dd7e27a4f4ff5c5709a4d7752c924b3a"
+      }
+    },
+    {
+      "crate": "recipe-rs",
+      "entry": "cli",
+      "commands": [
+        "batch-develop"
+      ],
+      "contract": "src/probraw/core/recipe.py",
+      "recorded": 229,
+      "exact": 229,
+      "checks": 20,
+      "contract_lines": [
+        122,
+        134
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 57270988,
+        "fresh": 44,
+        "explored": 0,
+        "perturbed": 0,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T12:38:41Z",
+      "source_sha256": {
+        "src/entry.rs": "32c5efc363f196b1049143d0bff18774575cb4a91a18483c1e2372298a02f77e",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "06c7248e20ef4045b7e9baa42ae547cf19e757a3a86fd70c8ea7cf201005d138",
+        "src/port/native/format.rs": "4d6ad957be2c033d6fa0b4f562716e4edf867ca9ee9a92fdc6b46ec3110782eb",
+        "src/port/native.rs": "124a4d1063c45fb5a7c3d7ca3db9bdce4144e59e786c5008675168d9d033d8dc",
+        "src/port.rs": "a59faba123a1c9b987a144e4406ee9ba0fe93dfd21d2d98c65aa6c47bbc5c993",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "color-rs",
+      "entry": "cli",
+      "commands": [
+        "validate-profile"
+      ],
+      "contract": "color_reference.py",
+      "recorded": 1272,
+      "exact": 1272,
+      "checks": 20,
+      "contract_lines": [
+        28,
+        28
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 626352887,
+        "fresh": 228,
+        "explored": 0,
+        "perturbed": 250,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T12:52:09Z",
+      "source_sha256": {
+        "src/entry.rs": "58e9330dfc450d59e1ab55864212cbb39fa3339116c99e619053ef550cea8b64",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "689f0ec6274beeb4418c086440a08dd02c7cf8b1d31b6fdb4e1c7064b78a3123",
+        "src/port.rs": "6dc5e71fec4426edb59f50d719c8c5d823b3c0ef40b013eb167f9e05e183fefe",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "diagnostics-rs",
+      "entry": "cli",
+      "commands": [
+        "check-amaze",
+        "check-c2pa"
+      ],
+      "contract": "diagnostics_reference.py",
+      "recorded": 603,
+      "exact": 603,
+      "checks": 20,
+      "contract_lines": [
+        73,
+        83
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 181188202,
+        "fresh": 95,
+        "explored": 0,
+        "perturbed": 100,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 5
+      },
+      "measured_utc": "2026-12-14T12:54:35Z",
+      "source_sha256": {
+        "src/entry.rs": "0d6e1fffd1c73516ee0282bfa1793a4e746f8c4b98a12aaeab909c2d78f4222f",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "50b80a120c2d62efb8ff5f63477051734163151a3406172cb525c2b78c00c230",
+        "src/port.rs": "535f6bd8cc9a0bc60dd623e82b9e48e66779b52b507354b460d38e9299f55711",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "cgats-rs",
+      "entry": "cli",
+      "commands": [
+        "export-cgats"
+      ],
+      "contract": "cgats_session.py",
+      "recorded": 384,
+      "exact": 384,
+      "checks": 20,
+      "contract_lines": [
+        28,
+        28
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 379061613,
+        "fresh": 15,
+        "explored": 0,
+        "perturbed": 100,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:01:48Z",
+      "source_sha256": {
+        "src/entry.rs": "92a936b06b042e608496d38541e4f045b7fcdadf08e8ba941a64846981c4bc41",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "5913587beff5e3a6aa4d71485a448b0315cfa6fc4647524f2e8e8459a4a010c8",
+        "src/port.rs": "b7d69a794862d95cf730d0f4cf8f1d4fc9e9598b880b9225dc82e01871d72503",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "metadata-rs",
+      "entry": "cli",
+      "commands": [
+        "metadata"
+      ],
+      "contract": "metadata_reference.py",
+      "recorded": 447,
+      "exact": 447,
+      "checks": 20,
+      "contract_lines": [
+        60,
+        61
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 597384003,
+        "fresh": 18,
+        "explored": 0,
+        "perturbed": 50,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T12:59:11Z",
+      "source_sha256": {
+        "src/entry.rs": "7f74f99c4d5fb21043b5e6ddb10b9ac22021c7d3c9db7f9bb7625df0954dcb64",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "5dba3eafb8437fda1d0ca0b7f82cdbc11f934ac34b80dcc90841bac22bf63797",
+        "src/port.rs": "2d43e219e9337017c663f98fb15c06f0a7e7d7c0b255719eb8793ccc1534f408",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "tools-rs",
+      "entry": "cli",
+      "commands": [
+        "check-tools",
+        "check-display-profile",
+        "check-color-environment"
+      ],
+      "contract": "tools_reference.py",
+      "recorded": 914,
+      "exact": 914,
+      "checks": 20,
+      "contract_lines": [
+        193,
+        193
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 851630060,
+        "fresh": 80,
+        "explored": 0,
+        "perturbed": 150,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:01:16Z",
+      "source_sha256": {
+        "src/entry.rs": "cd33b924e82d7b5659086afcf7aee7c3c76b1aff0f218b93973ae7c8c51516b0",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "21743ed9ab281225b2a882a0de6e825c191abe298593707b6744471cb26d8198",
+        "src/port.rs": "77568cb280fc6f92a00a2105d46b154691df60189e4cc61c7c851690bf0fa9e9",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "builder-rs",
+      "entry": "cli",
+      "commands": [
+        "build-profile"
+      ],
+      "contract": "builder_reference.py",
+      "recorded": 1285,
+      "exact": 1285,
+      "checks": 20,
+      "contract_lines": [
+        76,
+        77
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 638684769,
+        "fresh": 108,
+        "explored": 0,
+        "perturbed": 150,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:06:27Z",
+      "source_sha256": {
+        "src/entry.rs": "88c28e2dc79868da978ca6b692a0cf1176185d0d52772dd281ec98b4d6839df2",
+        "src/lib.rs": "b4449f5150b43471aea5e7c168e9b116156f0c8e1fd5f095c0601ab0e4b988ca",
+        "src/port.rs": "6e0038cc22a516203e13002f8bf7c48fab417f99e36a9e63ad297939f568ecb3"
+      }
+    },
+    {
+      "crate": "performance-rs",
+      "entry": "cli",
+      "commands": [
+        "tune-performance"
+      ],
+      "contract": "performance_reference.py",
+      "recorded": 1109,
+      "exact": 1109,
+      "checks": 20,
+      "contract_lines": [
+        41,
+        41
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 757182995,
+        "fresh": 100,
+        "explored": 0,
+        "perturbed": 100,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:11:04Z",
+      "source_sha256": {
+        "src/entry.rs": "1f7bbaf3bd3199e8fff3ccbb4fe89ab1be4bb42e7b048973cf3ca822d737b155",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "4ddeb2fbe5db3d7935c2ab553c875be1062b10c2f9e7f614a7d73e60c493ef2b",
+        "src/port.rs": "c4803b7b7dcaefde23555bb66d2447154e256c5a4dbf3d9a880f84f6814ffaf6",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "workflow-rs",
+      "entry": "cli",
+      "commands": [
+        "auto-profile-batch"
+      ],
+      "contract": "workflow_reference.py",
+      "recorded": 624,
+      "exact": 624,
+      "checks": 20,
+      "contract_lines": [
+        29,
+        29
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 501372917,
+        "fresh": 99,
+        "explored": 0,
+        "perturbed": 100,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:12:14Z",
+      "source_sha256": {
+        "src/entry.rs": "b07133e846cb77257f7b1b856f1bdaf66da0ff4d87d5815034b58964bb9d2663",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "283b01f57bb2d82f75375e10e3f9fdd1880ff487979c3f108afe43e1ca5b7998",
+        "src/port.rs": "d7ce023ff4eacf9323dee34779a8f213432b978dea6f4092fcd5f6412be7e8cd",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "c2pa-rs",
+      "entry": "cli",
+      "commands": [
+        "verify-c2pa"
+      ],
+      "contract": "c2pa_reference.py",
+      "recorded": 688,
+      "exact": 688,
+      "checks": 20,
+      "contract_lines": [
+        199,
+        199
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 722096699,
+        "fresh": 36,
+        "explored": 0,
+        "perturbed": 50,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 14
+      },
+      "measured_utc": "2026-12-15T10:20:16Z",
+      "source_sha256": {
+        "src/entry.rs": "5293a7f0082d1c17770f8e647ce41cacbad1f6a1bb5201ab6302b8cabd9b93a0",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "59d4e0566f51235556588e5ceea4b81ff3b0dfbb2a510af10bd59bd450c64e5a",
+        "src/port.rs": "c91fdb732e1109f6247d972938498efc4ec3efeccc8649eae64e06f81374436b",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    },
+    {
+      "crate": "session-rs",
+      "entry": "desktop",
+      "commands": [],
+      "contract": "session_reference.py",
+      "recorded": 786,
+      "exact": 786,
+      "checks": 20,
+      "contract_lines": [
+        13,
+        13
+      ],
+      "held_out": {
+        "requested": 50,
+        "seed": 705478378,
+        "fresh": 100,
+        "explored": 0,
+        "perturbed": 100,
+        "accepted": 0,
+        "failed": 0,
+        "ill_typed": 0
+      },
+      "measured_utc": "2026-12-14T13:44:35Z",
+      "source_sha256": {
+        "src/entry.rs": "e486aeb81379d5fcaf6de2db695fef816c1bd1d5368a40a099d147ac721525ab",
+        "src/js.rs": "ed544fb39da4c153ab7f665b6e6aa00a5e71f167e4930872316d2a9ababd2908",
+        "src/lib.rs": "93eb7aad7d8a42df69966b17d31410e626a31f1b6363b17d3ada95be0faea80f",
+        "src/port.rs": "2976525c4e8ab10843a4334a60a7c5f11e711e9a0bc0d284b1de3e8b30bbd100",
+        "src/pyconv.rs": "6c4dc120b3e59588a55fdc455b9f32a3d8be9ff0739e3e7425bed4c1165faefa",
+        "src/pynum.rs": "d07990b4700b49dfeb13cb6a631c0efe0726107a394f58a4449ce1a768da2774"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cli": "c8d9ae39fb6c39f2905ba992b4fc10cc9570e9bc11485d33bd5c0bd5929464f5",
+  "check-amaze": {
+    "python": {
+      "exit": 2,
+      "status": "missing_gpl3",
+      "report": "e0c11cce60dab28ac55cbf310b06b0ba17a7ae46e1f0900f5f1a4227db0b1ddd"
+    },
+    "rust": {
+      "exit": 2,
+      "status": "missing_gpl3",
+      "report": "e0c11cce60dab28ac55cbf310b06b0ba17a7ae46e1f0900f5f1a4227db0b1ddd"
+    },
+    "equal": {
+      "stdout": true,
+      "stderr": true,
+      "file": true
+    },
+    "different": []
+  },
+  "check-c2pa": {
+    "python": {
+      "exit": 0,
+      "status": "ok",
+      "report": "01711e773b40ba9b0e9789c8bba0740df127c3dbfa1a12235a770971318d6d10",
+      "module": "__init__.py",
+      "libraries": [
+        "libc2pa_c.so"
+      ]
+    },
+    "rust": {
+      "exit": 0,
+      "status": "ok",
+      "report": "233420eb486e107c8364b5e1cb7c1c0756c92724b0c31aa01c2188eeb27993d7",
+      "module": "libc2pa_c.so",
+      "libraries": [
+        "libc2pa_c.so"
+      ]
+    },
+    "equal": {
+      "stdout": false,
+      "stderr": true,
+      "file": false
+    },
+    "different": [
+      "module_path",
+      "native_libraries"
+    ]
+  }
+}

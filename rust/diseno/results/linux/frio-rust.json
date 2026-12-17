@@ -1,0 +1,153 @@
+{
+  "cli": "078f6511b4fabed6b5358b95d77fa8bf35e080f710e3361f997c11d146dfd8b5",
+  "first": "rust",
+  "samples": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308",
+  "runs": {
+    "conflict-rust": {
+      "args": [
+        "build-profile",
+        "data/samples.json",
+        "--recipe",
+        "data/receta.json",
+        "--report",
+        "data/samples.json",
+        "--out",
+        "destino.icc"
+      ],
+      "before": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "after": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "code": 2,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "b3d85bf352a82ef95996e3e139628f10143fec82a3bba4254ff3e9fd61f2b0b8",
+      "seconds": 0.003,
+      "cache_before_empty": true,
+      "cached": {}
+    },
+    "valid-rust": {
+      "args": [
+        "build-profile",
+        "data/samples.json",
+        "--recipe",
+        "data/receta.json",
+        "--report",
+        "informe.json",
+        "--out",
+        "destino.icc"
+      ],
+      "before": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "after": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308",
+        "destino.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462",
+        "destino.profile.json": "3165a377f9a60f3e61ebc2b694835233c39411864915d3811b4e635d6f2dcf39",
+        "informe.json": "baebb66befb3b264d43f53a28bf295053e1fcb6c6656cf03cc1dbab845bb0f27"
+      },
+      "code": 0,
+      "stdout": "d2a007bb7b9b32afba7883aa54afd148f0483e7049af93e70ae18158485497ce",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1267.534,
+      "cache_before_empty": true,
+      "cached": {
+        "58a7680eaad36c6b58b8acd3e3cf4c84c7c42de4eb88633528d34d17d4e9f37a.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462"
+      }
+    },
+    "valid-python": {
+      "args": [
+        "build-profile",
+        "data/samples.json",
+        "--recipe",
+        "data/receta.json",
+        "--report",
+        "informe.json",
+        "--out",
+        "destino.icc"
+      ],
+      "before": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "after": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308",
+        "destino.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462",
+        "destino.profile.json": "3165a377f9a60f3e61ebc2b694835233c39411864915d3811b4e635d6f2dcf39",
+        "informe.json": "baebb66befb3b264d43f53a28bf295053e1fcb6c6656cf03cc1dbab845bb0f27"
+      },
+      "code": 0,
+      "stdout": "d2a007bb7b9b32afba7883aa54afd148f0483e7049af93e70ae18158485497ce",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.533,
+      "cache_before_empty": false,
+      "cached": {
+        "58a7680eaad36c6b58b8acd3e3cf4c84c7c42de4eb88633528d34d17d4e9f37a.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462"
+      }
+    },
+    "shared-rust": {
+      "args": [
+        "build-profile",
+        "data/samples.json",
+        "--recipe",
+        "data/receta.json",
+        "--report",
+        "destino.profile.json",
+        "--out",
+        "destino.icc"
+      ],
+      "before": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "after": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "code": 2,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "b3d85bf352a82ef95996e3e139628f10143fec82a3bba4254ff3e9fd61f2b0b8",
+      "seconds": 0.002,
+      "cache_before_empty": false,
+      "cached": {
+        "58a7680eaad36c6b58b8acd3e3cf4c84c7c42de4eb88633528d34d17d4e9f37a.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462"
+      }
+    },
+    "shared-python": {
+      "args": [
+        "build-profile",
+        "data/samples.json",
+        "--recipe",
+        "data/receta.json",
+        "--report",
+        "destino.profile.json",
+        "--out",
+        "destino.icc"
+      ],
+      "before": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308"
+      },
+      "after": {
+        "data/receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "data/samples.json": "08be316f683386858b6358d0c8ccb3db18a465f9794d3edd0ac9c41d1c2c9308",
+        "destino.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462",
+        "destino.profile.json": "baebb66befb3b264d43f53a28bf295053e1fcb6c6656cf03cc1dbab845bb0f27"
+      },
+      "code": 0,
+      "stdout": "d2a007bb7b9b32afba7883aa54afd148f0483e7049af93e70ae18158485497ce",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.554,
+      "cache_before_empty": false,
+      "cached": {
+        "58a7680eaad36c6b58b8acd3e3cf4c84c7c42de4eb88633528d34d17d4e9f37a.icc": "46dcfaece53f888bc51f08afe7868fcffd1aed8b5229d11a5ba5a0d33e684462"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "platform": "Linux",
+  "python": "3.12.12",
+  "cli_sha256": "de132232f7556bbc16c1206a993c2f527eccb49be4a06ae8251d0455afa8e165",
+  "desktop_sha256": "6abc8028a695afd5bf36927bcffca990ac166344f54a7adce7d235ec9efd116c",
+  "package_files": 2,
+  "manifest_sha256": "d91c5ce792917fa2aae1c99f4e7195cc84d1c4517153731c25614245b6ee3ba3",
+  "rust_tests": {
+    "app": [
+      {
+        "passed": 21,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "passed": 6,
+        "failed": 0,
+        "ignored": 1
+      }
+    ],
+    "nef": [
+      {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    ]
+  },
+  "clippy": {
+    "app": "ok"
+  },
+  "batch_c2pa": {
+    "args": [
+      "batch-develop",
+      "targets",
+      "--out",
+      "render",
+      "--recipe",
+      "srgb.json",
+      "--proof-key",
+      "key.pem",
+      "--proof-public-key",
+      "public.pem",
+      "--workers",
+      "1",
+      "--tiff-compression",
+      "none"
+    ],
+    "exit": 125,
+    "originals_unchanged": true,
+    "new_files": []
+  }
+}

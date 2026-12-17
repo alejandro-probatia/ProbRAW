@@ -1,0 +1,111 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/probraw/core/utils.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "core-rs",
+  "exports": [
+    {
+      "name": "normalize_tiff_compression",
+      "file": "src/probraw/core/utils.py",
+      "line": 98,
+      "params": [
+        {
+          "name": "compression",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "tiff_compression_for_metadata",
+      "file": "src/probraw/core/utils.py",
+      "line": 106,
+      "params": [
+        {
+          "name": "compression",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "sha256_file",
+      "file": "src/probraw/core/utils.py",
+      "line": 33,
+      "reason": "file system"
+    },
+    {
+      "name": "ensure_parent",
+      "file": "src/probraw/core/utils.py",
+      "line": 44,
+      "reason": "file system"
+    },
+    {
+      "name": "versioned_output_path",
+      "file": "src/probraw/core/utils.py",
+      "line": 48,
+      "reason": "depends on files"
+    },
+    {
+      "name": "list_raw_files",
+      "file": "src/probraw/core/utils.py",
+      "line": 69,
+      "reason": "file system"
+    },
+    {
+      "name": "read_image",
+      "file": "src/probraw/core/utils.py",
+      "line": 75,
+      "reason": "NumPy"
+    },
+    {
+      "name": "resolve_tiff_maxworkers",
+      "file": "src/probraw/core/utils.py",
+      "line": 110,
+      "reason": "environment"
+    },
+    {
+      "name": "write_tiff16",
+      "file": "src/probraw/core/utils.py",
+      "line": 167,
+      "reason": "NumPy"
+    },
+    {
+      "name": "rewrite_tiff_compression",
+      "file": "src/probraw/core/utils.py",
+      "line": 206,
+      "reason": "file system"
+    },
+    {
+      "name": "robust_trimmed_mean",
+      "file": "src/probraw/core/utils.py",
+      "line": 219,
+      "reason": "NumPy"
+    },
+    {
+      "name": "as_float_list",
+      "file": "src/probraw/core/utils.py",
+      "line": 230,
+      "reason": "Iterable python"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

@@ -1,0 +1,66 @@
+{
+  "source": "05dc6e880d6bc8f7820630a1fd5f7a0a9ea1e3c9ea48ae10936c2dddf3a1924c",
+  "steps": {
+    "sin_seleccion": {
+      "prompts": [
+        [
+          "Info",
+          "Selecciona primero un RAW.",
+          true
+        ]
+      ],
+      "start": []
+    },
+    "tiff": {
+      "prompts": [
+        [
+          "Info",
+          "El archivo seleccionado no es RAW.",
+          true
+        ]
+      ],
+      "start": []
+    },
+    "sin_raw": {
+      "prompts": [
+        [
+          "Info",
+          "No hay RAW visibles para precalcular.",
+          true
+        ]
+      ],
+      "start": []
+    },
+    "rechazar": {
+      "prompts": [
+        [
+          "Precálculo de vistas previas",
+          "Se van a precalcular 4 vistas previas RAW en modo 1:1.\n\nEste proceso puede tardar, pero mejora la respuesta posterior.\nContinuar?",
+          false
+        ]
+      ],
+      "start": []
+    },
+    "continuar": {
+      "prompts": [
+        [
+          "Precálculo de vistas previas",
+          "Se van a precalcular 4 vistas previas RAW en modo 1:1.\n\nEste proceso puede tardar, pero mejora la respuesta posterior.\nContinuar?",
+          true
+        ]
+      ],
+      "start": [
+        "01_Primera.dng",
+        "02_Segunda.dng",
+        "03_Tercera.dng",
+        "04_Dañada.dng"
+      ]
+    },
+    "actual": {
+      "prompts": [],
+      "start": [
+        "Prueba.dng"
+      ]
+    }
+  }
+}

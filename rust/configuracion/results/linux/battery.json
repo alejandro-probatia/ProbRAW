@@ -1,0 +1,45 @@
+{
+  "platform": "Linux",
+  "python": "3.12.12",
+  "cli_sha256": "1bc41e9f5481dbf3df77a846171bbd28768fd9aa6dbddb6986414e3e3186a9f9",
+  "desktop_sha256": "52d7960daedba6be54436e2ead9b74b557edeebecab104443c25a63e85b9b31b",
+  "tests": {
+    "proof": {
+      "script": "fixtures/proof_verify.py",
+      "script_sha256": "e2e30d9cbd9c236d9a41cc4534248a1f54d7614dfd2c9aa13c49cc1067d21605",
+      "exit": 0,
+      "log_sha256": "2e1c9cce1a4caa8926e6905cf214f5e1b8fb79c102f3d1c2e4eea2f263f4c8d2",
+      "seconds": 0.83
+    },
+    "builder": {
+      "script": "fixtures/builder_verify.py",
+      "script_sha256": "1ae8c92e0947f565742fad4cf95e8be6dc90d95b641705ca387a47d940b69a6f",
+      "exit": 0,
+      "log_sha256": "1011d4fc0c24be1e1c46c27139c92a58f3bfe5e6b78b12c5261d66e18084ead2",
+      "seconds": 23.77,
+      "cases": 11
+    },
+    "icc": {
+      "script": "fixtures/profile_check.py",
+      "script_sha256": "9ff5443b4f44e515ecb8997b3a8de971d8955a4eb7dc1787c9eb260f3db6674c",
+      "exit": 0,
+      "log_sha256": "f2be077d2a7b72a00a6daa1c5543326bce35d06b85679d9ea1696db555dca851",
+      "seconds": 0.67
+    },
+    "batch": {
+      "script": "fixtures/check_batch.py",
+      "script_sha256": "5ba27cdbf47102db9fd8ba3ea1a61858ace7d7d939ca418651e535eb020d6a79",
+      "exit": 0,
+      "log_sha256": "5776c7d2f0e7c476fcaf27b0110a7fa4d06923ee9f8f911cd73215f10113fcd7",
+      "seconds": 1.2,
+      "cases": 9
+    },
+    "args": {
+      "script": "fixtures/check_usage.py",
+      "script_sha256": "e183e94abe1f956452c6eb914b1796f9a81d104eeea4e1583744d2d4dadf540a",
+      "exit": 0,
+      "log_sha256": "c45b7259df7340c3632838fb811f2b30cc124204c0eb5b170bb4cb78672f9141",
+      "seconds": 0.83
+    }
+  }
+}

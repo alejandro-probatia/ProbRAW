@@ -1,0 +1,17 @@
+[package]
+name = "chart-rs"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+publish = false
+
+[dependencies]
+chart-pixels = { path = "pixels", default-features = false }
+core-rs = { path = "../core-rs", default-features = false }
+probraw-jpeg12 = { path = "../jpeg12" }
+qa-rs = { path = "../qa-rs", default-features = false }
+recipe-rs = { path = "../recipe-rs", default-features = false }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+
+[workspace]
+exclude = ["pixels"]

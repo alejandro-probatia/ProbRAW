@@ -1,0 +1,57 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/probraw/core/recipe.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "recipe-rs",
+  "exports": [
+    {
+      "name": "load_recipe",
+      "file": "src/probraw/core/recipe.py",
+      "line": 11,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "pypath",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Recipe",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "scientific_guard",
+      "file": "src/probraw/core/recipe.py",
+      "line": 42,
+      "params": [
+        {
+          "name": "recipe",
+          "ts_type": "Recipe",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ScientificGuard",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "save_recipe",
+      "file": "src/probraw/core/recipe.py",
+      "line": 32,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

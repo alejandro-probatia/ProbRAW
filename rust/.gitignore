@@ -1,0 +1,34 @@
+# Local recordings may include host paths and random key material from CLI examples.
+/app-cases/
+/.app-record/
+/audit.jsonl
+/fixtures/rust/audit.jsonl
+**/target/
+**/__pycache__/
+*.pyd
+*.so
+*.dylib
+*.dll
+
+# Copias temporales del escritorio que usan las pruebas instrumentadas.
+/.settings-*/
+/.original-*/
+/.sensor-*/
+
+# Las capturas del escritorio pueden mostrar nombres y rutas locales.
+**/results/**/*.png
+/instalacion/*/teclado/*.png
+# Comparadores generados con esas mismas capturas incrustadas.
+/apertura_windows/analisis.html
+/cache_visible/cobertura.html
+/cambio_foto/analisis.html
+/cola_interrumpida/comparar.html
+/cola_windows/analisis.html
+/contraprueba_windows/analisis.html
+/diseno/comparar.html
+/estado_muestras/comparar.html
+/pixel_real/comparar.html
+/restauracion/comparar.html
+
+# Copia de la captura histórica con nombre reservado en Git para Windows.
+/apertura_windows/results/windows/*/con.json

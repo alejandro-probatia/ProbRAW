@@ -1,0 +1,13 @@
+# Las grabaciones y las huellas SHA-256 de los ensayos conservan sus bytes.
+# Evitar que core.autocrlf cambie el contenido al clonar en Windows.
+* -text
+*.sh text eol=lf
+
+# Facilitar la revisión del código frente a los resultados guardados.
+**/results/** linguist-generated=true
+**/cases.jsonl linguist-generated=true
+**/recorded-from.json linguist-generated=true
+**/sources.json linguist-generated=true
+**/SHA256SUMS linguist-generated=true
+**/*.sha256 linguist-generated=true
+beta_windows/compilacion.json linguist-generated=true

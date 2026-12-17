@@ -1,0 +1,1242 @@
+{
+  "cli": "4bf738be8f80d4d35f9176f923102a49c4f5d5cd3bbf4bfc60afa4eee652e5d7",
+  "exif": "a731bd095ac9075e54cb0ad8daf85951eefcd87f6d52f44ae711d3bc7afa03c5",
+  "cases": [
+    {
+      "args": [
+        "raw-info",
+        "folder"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "628abbb9554ac4a4fd2fa389da667f8f5856dd6c6fee6dcf4d349049501a2b08",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "folder",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "9252181879e973cb6c82a5c0a5df5a1ae99d6a3e8efb76e64da6f7f5bff4196f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "0eeb239683ca2a7d3a6d7442df9f22fb30347aeaa897bab23b329c69b72b4c43"
+        }
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr",
+        "files"
+      ]
+    },
+    {
+      "args": [
+        "raw-info",
+        "empty.nef"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "9a85a1056473cf12881d3906b600cf077c727c0480fbe6cef4f7ca48a3b209d4",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "empty.nef",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "aa165f479d0017b4d221b5480fe88343b1b0cc8a42f40de0e7c2937c094811a1",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "296163bfa0e8949cb062b5d0cb9fa5f046e3b09e85416832b827b8032c86de12"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "aa165f479d0017b4d221b5480fe88343b1b0cc8a42f40de0e7c2937c094811a1",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "296163bfa0e8949cb062b5d0cb9fa5f046e3b09e85416832b827b8032c86de12"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "damaged.nef"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "2849116043391b102f9c8400cacce09290deb17a6f10425a49f27143897c082f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "damaged.nef",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "302ca47d242c2cff15914e801e88b5880830db03fbc94b7351b29b4f54663831",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "f269eed8d96475efc042dae02336b16028f8dc879a64b6851e7895286e0a1948"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "302ca47d242c2cff15914e801e88b5880830db03fbc94b7351b29b4f54663831",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "f269eed8d96475efc042dae02336b16028f8dc879a64b6851e7895286e0a1948"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "broken.DNG"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "be7a3dbd49d57de4c144b467888cfc4f4cd8dff2d92639fc42ec1d768cd6f66b",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "be7a3dbd49d57de4c144b467888cfc4f4cd8dff2d92639fc42ec1d768cd6f66b",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "broken.DNG",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "2899d6518a8c0b1a0f7545ebfc60303fdfe4ae96b6c06d72ff62ca6fe02f1782",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a8901d334411a8605e898ec5585ef9f0e5d818edca19185641a52a25720446a2"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "2899d6518a8c0b1a0f7545ebfc60303fdfe4ae96b6c06d72ff62ca6fe02f1782",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a8901d334411a8605e898ec5585ef9f0e5d818edca19185641a52a25720446a2"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "sample.xyz"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "bc706f329a9d322865a0947a518aa9ffb15ef95e3d8659840d1f18500b7cc5ad",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "bc706f329a9d322865a0947a518aa9ffb15ef95e3d8659840d1f18500b7cc5ad",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "sample.xyz",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "95ae0e7036687583e4569d91e29394556173c872592e680b682e43991d379ed4",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a63dc19e9ddf26b4de897770912b7f64188eb5df076790e0e89050d590e6ad9b"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "95ae0e7036687583e4569d91e29394556173c872592e680b682e43991d379ed4",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "a63dc19e9ddf26b4de897770912b7f64188eb5df076790e0e89050d590e6ad9b"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "cámara ñ.raw"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "fc7414517e2263f14df6efd6104c70951ead25bb3246f093b6771762ef49f411",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "fc7414517e2263f14df6efd6104c70951ead25bb3246f093b6771762ef49f411",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "cámara ñ.raw",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "861f502a3b08c6a6ac3a6902b92eda1f60f6f0f9f4a01ce8fbc812e3121f6b67",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "cc9287e4768def52459ca11602b1b328cafd643b22553573c0355550ccf61ae2"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "861f502a3b08c6a6ac3a6902b92eda1f60f6f0f9f4a01ce8fbc812e3121f6b67",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "cc9287e4768def52459ca11602b1b328cafd643b22553573c0355550ccf61ae2"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "bad.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "2d6cb89bdc3f000c15f552bfef39ab13bb4363553a0ca54ead869a9dae9c489a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "2d6cb89bdc3f000c15f552bfef39ab13bb4363553a0ca54ead869a9dae9c489a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "bad.tiff",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "1cff0237db2fe01180bee72e25bd12eb4443235d2dfcdba08a893cedc9fbbe34",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "7164d81b2da943ce012b1d7f45a8e2443ce35f9196a15685d52d050c085bb06a"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "1cff0237db2fe01180bee72e25bd12eb4443235d2dfcdba08a893cedc9fbbe34",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "7164d81b2da943ce012b1d7f45a8e2443ce35f9196a15685d52d050c085bb06a"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "bad.png"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "004eb38c92d8ee274aea43acbf9fc51255c2eab8158b608d0d7e2aa6baa23984",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "004eb38c92d8ee274aea43acbf9fc51255c2eab8158b608d0d7e2aa6baa23984",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "bad.png",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "e7eb0486bf1290289f42672a0e293e84da01523dc38a17478e5e21e77da2b65c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "3e123358c1708a6580a23abbd8293bb0e419d43d34078afe1488284c951a0bcb"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "e7eb0486bf1290289f42672a0e293e84da01523dc38a17478e5e21e77da2b65c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "3e123358c1708a6580a23abbd8293bb0e419d43d34078afe1488284c951a0bcb"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "carta.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "ca21b76090e6bb35450d43023e4619f270f85309ac7c03de77e57ac2583a699f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "ca21b76090e6bb35450d43023e4619f270f85309ac7c03de77e57ac2583a699f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "carta.tiff",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "277ca019f8cc2f0ff66ab7b5dc8545bf7d4c64dfd935d1dd8731e421d7a5545d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "bdd76a299163014e3d782a6bfa8a6fddacbff6a78d5bd76627ae06f57383d46b"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "277ca019f8cc2f0ff66ab7b5dc8545bf7d4c64dfd935d1dd8731e421d7a5545d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "bdd76a299163014e3d782a6bfa8a6fddacbff6a78d5bd76627ae06f57383d46b"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "missing.NEF"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5274cf3080c2ec7205b025b070faba5e92a9d21d2ebe18eba992f59d01980ca",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5274cf3080c2ec7205b025b070faba5e92a9d21d2ebe18eba992f59d01980ca",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "missing.NEF",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "219376f72b42628d3ebae2aa834e0a74b8c7821f379cdfa1b060c8d09d480e7b",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "219376f72b42628d3ebae2aa834e0a74b8c7821f379cdfa1b060c8d09d480e7b",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "raw-info",
+        "camera.NEF"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "f2d7cd586e1888a48e6fb77ec0e9606b83a061109574e1cd9be65503416ccac1",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "f2d7cd586e1888a48e6fb77ec0e9606b83a061109574e1cd9be65503416ccac1",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "camera.NEF",
+        "--no-c2pa",
+        "--out",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "4f1ea60b33dff70db971c868af923e1c5f5da01396e13c5ababe3c409db5d356",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "b527c5b6a60aeb1bb50e31f9678ee78a0463d19e2ac51fbeed74114b6462c5c0"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "4f1ea60b33dff70db971c868af923e1c5f5da01396e13c5ababe3c409db5d356",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "informe.json": "b527c5b6a60aeb1bb50e31f9678ee78a0463d19e2ac51fbeed74114b6462c5c0"
+        }
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "develop",
+        "folder",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5a0de8ab15f0405f3ab364caf20358047fecc4b9a6d3bd54a8e09722359e810",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "empty.nef",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17da347b9e8bfc1707843f45fedff5a8014aac1490b0704c31d417d08a0acb74",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "damaged.nef",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17da347b9e8bfc1707843f45fedff5a8014aac1490b0704c31d417d08a0acb74",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "broken.DNG",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17da347b9e8bfc1707843f45fedff5a8014aac1490b0704c31d417d08a0acb74",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "sample.xyz",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "2b9560a9c2fb6a6135e54cdd853aba0d53b588ff214043e3d6e1dd56f9becd67",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "cámara ñ.raw",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "73aef81271ea4078687610d4e15f74b5866a32e54313a3754565519c39dc5349",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "bad.tiff",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "54d0c8e7621d6015197dc1ca96e9244150dfe9f49573f9038a862f38b3e839bd",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "bad.png",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "b2ba261227411077d7f535e0605e0e92f3fd52c667118a9ed5ffe9c61079a0e7",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "94f5b3ab07891b48e8c98190ed5822fa9948ec0dc89407d31d04c7da7161e005",
+        "files": {}
+      },
+      "differences": [
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "empty.tif",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "5798b63e98b22dd3817da73cf5f0c36218d24a34ff25b70fc9dce2a6dec9e5bc",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "incomplete.tif",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "00fc3ac88b6c68f69ef9d6c61089c140b5b91e58d5e892cf7bc6e863937414c6",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "little.tiff",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "ab6e1a4f4a4a2e4e209478e995ed9351a5482fecea2db9806e6b61b7ba32d33f",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "big.tif",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "ab6e1a4f4a4a2e4e209478e995ed9351a5482fecea2db9806e6b61b7ba32d33f",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "version.tif",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "a4d179fd145b1f29f149fe3cc9ff39c2b4a616437f1bc37f3afba2bbfd03484e",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "truncated.png",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "64db555d302dc11612085d8882e06a77bab760caca672166d1a8c4ab17a241a5",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "94f5b3ab07891b48e8c98190ed5822fa9948ec0dc89407d31d04c7da7161e005",
+        "files": {}
+      },
+      "differences": [
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "zero.jpg",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "f33b489c0117d3922e5548aa256c7f5d8c6daaaf3585c2b7550b6d8951144cd6",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "f33b489c0117d3922e5548aa256c7f5d8c6daaaf3585c2b7550b6d8951144cd6",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "develop",
+        "texto",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "fa931475a0d66fb5f3ccc0df7453878187af7dab9b6e0fec37e9d1feec918785",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "missing.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5274cf3080c2ec7205b025b070faba5e92a9d21d2ebe18eba992f59d01980ca",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5274cf3080c2ec7205b025b070faba5e92a9d21d2ebe18eba992f59d01980ca",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "develop",
+        "sin_nombre",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "e889940b95a84aebbb1e45356fde0b95c997bbb03c1a633e11049d4117824e37",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "lineal.tiff": "15b9b6455711c0849717ee3cb6ff70dea74f82324ab4967c2a0e3900b17d0832",
+          "out.tiff": "15b9b6455711c0849717ee3cb6ff70dea74f82324ab4967c2a0e3900b17d0832"
+        }
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr",
+        "files"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "firma.dat",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "a13e34331d6ce6c33e55c507ff125caedb0e04db2792aba0cd4bbfd8054135e1",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "lineal.tiff": "15b9b6455711c0849717ee3cb6ff70dea74f82324ab4967c2a0e3900b17d0832",
+          "out.tiff": "15b9b6455711c0849717ee3cb6ff70dea74f82324ab4967c2a0e3900b17d0832"
+        }
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr",
+        "files"
+      ]
+    },
+    {
+      "args": [
+        "develop",
+        "otro.sufijo",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff",
+        "--audit-linear",
+        "lineal.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "47d5d6ac66343b3299d408311a3bfc5b288b3e6821c0e71e45b285d3d2842451",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "lineal.tiff": "0a61ecc392ed72236554fec07c8bafe4d6db63ec9554452162768b5bb70be769",
+          "out.tiff": "0a61ecc392ed72236554fec07c8bafe4d6db63ec9554452162768b5bb70be769"
+        }
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stdout",
+        "stderr",
+        "files"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "carta.tiff",
+        "--no-c2pa",
+        "--out",
+        "folder"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5a0de8ab15f0405f3ab364caf20358047fecc4b9a6d3bd54a8e09722359e810",
+        "files": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e5a0de8ab15f0405f3ab364caf20358047fecc4b9a6d3bd54a8e09722359e810",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "vacio.json",
+        "--no-c2pa"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "e54bbaab38ec6a3c9061d658bdcf8b23c0b7683ea4109173e43d9ff0a3dce50a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "e54bbaab38ec6a3c9061d658bdcf8b23c0b7683ea4109173e43d9ff0a3dce50a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {}
+      },
+      "differences": []
+    },
+    {
+      "args": [
+        "metadata",
+        "texto.json",
+        "--no-c2pa"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "3eb2c719c5327d7c377947fe338b907c0690837ca9e055382c330832715bf4f8",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "array.json",
+        "--no-c2pa"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "ee643b4f86e2a1a60e2b5531daf33450edcfe559565ecc71c45efd09e3fb174f",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "objeto.json",
+        "--no-c2pa"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "a7ca077aae4730ba94f5617ad961645544c2edefa451614a97e7743a678d163a",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    },
+    {
+      "args": [
+        "metadata",
+        "nulo.json",
+        "--no-c2pa"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "15fe90e7dfa0c7f8ec7d1db8910bd0f4df89539fc930699061a15ffa50f2e4b7",
+        "files": {}
+      },
+      "rust": {
+        "exit": 125,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "af5d16237c5cb7f0ebb60a214cc7c104439ec31c8aec546d8bc6a5eafd58c378",
+        "files": {}
+      },
+      "differences": [
+        "exit",
+        "stderr"
+      ]
+    }
+  ],
+  "inputs": {
+    "array.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bad.png": "4c4b6a3be1314ab86138bef4314dde022e600960d8689a2c8f8631802d20dab6",
+    "bad.tiff": "2aba11a149b5001985bc25da1796938c6b4ccfa7a379769bbf5e4cd26b4b3e7f",
+    "big.tif": "ea50985d8479da131a150350cb5fc7a94f80a33df6ee4fd53e368624fdff64dd",
+    "broken.DNG": "e14e7408990dc136663693d7e57816e5e10b2c0668ede991ca62072d380c3d7a",
+    "camera.NEF": "6fcf5d4079368f7a2ac1c4c9b7638b524bcfe83c8209a2a91d3afed5d12e8cc7",
+    "carta.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+    "cámara ñ.raw": "f526795c95399cea27c055c842c3d6ab018ed0fa4f66f701c28ab22dec28237b",
+    "damaged.nef": "c4b2220b1d5e0e668f474c2b3b50a0ae8a4fd5f48c4a6f05ce1efd5edd74a332",
+    "empty.nef": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "empty.tif": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "firma.dat": "8ea353f11cff192824f08479ffd25cd5bec40d08a9785f039059c8dbf9ed20dd",
+    "folder": "dir",
+    "incomplete.tif": "669a62e8636dffaf789522e8c2a45576439b40bf3002b714fb9160e632dee423",
+    "little.tiff": "75a2a13326b2a4a0b2265dbc2d0a91bfc7b540f0b10b5b9abd2a3fc9d7b83016",
+    "nulo.json": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "objeto.json": "15b5eb78d0419c1007789aab49c0c7f6d079142a815ed17e6bd7b367e9612617",
+    "otro.sufijo": "8ea2f9238ed6a16b2e0d80b5aa0a9d5a1cfdf44b39a7618abbd73271f105eeb5",
+    "r.yml": "2c7d7cfb7bc83d5a0a3b10045fbd4dc3607fd095b00a46397afc06174de7799e",
+    "sample.xyz": "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb",
+    "sin_nombre": "8ea353f11cff192824f08479ffd25cd5bec40d08a9785f039059c8dbf9ed20dd",
+    "texto": "4299d8d784c238edab2c3f6bc3bfda62f0e9c24701490736a7f482a87a90bab0",
+    "texto.json": "3171dd9691582f8a8c412771ca9df6b8edfaded99286d9be9ab35cf9dc83b168",
+    "truncated.png": "e5ae3b46c1dc663f820dc298a7ae94cd46e966d5d995344ee4d2306a41436488",
+    "vacio.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "version.tif": "61bd52a9a2752a0fb8a62e73dc878c38f77ace02075ab1420afad21d3cd7f3f0",
+    "zero.jpg": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "originals": true
+}

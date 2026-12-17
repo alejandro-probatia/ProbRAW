@@ -1,0 +1,68 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../fixtures",
+  "unit": "metadata_reference.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "metadata-rs",
+  "exports": [
+    {
+      "name": "split_grouped_key",
+      "file": "metadata_reference.py",
+      "line": 10,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "exif_groups",
+      "file": "metadata_reference.py",
+      "line": 15,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "active_manifest",
+      "file": "metadata_reference.py",
+      "line": 21,
+      "params": [
+        {
+          "name": "store",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

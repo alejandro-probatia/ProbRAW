@@ -14,6 +14,24 @@ and open AGPL traceability.
 
 ![ProbRAW main interface](docs/assets/screenshots/probraw-portada.png)
 
+## Windows Rust beta
+
+The Qt desktop and command line in the ProbRAW 0.4.4 Rust beta ran on Windows
+x64 without a Python interpreter in the tested workflows. The Windows build
+installs alongside the Python beta as **ProbRAW (Rust)**. The local installation
+was verified on 17 December 2026. Full equivalence remains open.
+
+Use copies of both the photographs and their session for testing. Editing can
+update the `.probraw.json` sidecar next to an original. Check the source, ICC
+profile and pixels before relying on an export for forensic work.
+
+[Migration, test results and limitations](docs/MIGRACION_RUST.md) ·
+[34 functional areas in Spanish](rust/beta_windows/COBERTURA.md) ·
+[Build and verification in Spanish](rust/README.md)
+
+The Python quick start below describes the reference application. Current Rust
+validation focuses on Windows. Ubuntu integration and macOS validation are deferred.
+
 ## What ProbRAW Is
 
 ProbRAW is not a general-purpose creative editor. Its goal is narrower: make RAW

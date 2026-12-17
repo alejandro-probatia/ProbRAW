@@ -1,0 +1,749 @@
+{
+  "platform": "win32",
+  "python": "3.12.4",
+  "cli_sha256": "3f2d481395e6198feb0fe1c54ccbde6f14af90f5fc4b57a71bbace7fb94fc8f9",
+  "tests": {
+    "version": {
+      "args": [
+        "--ver"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "fd0c84d3a0531a6ab8094efa33411ccc8b8de31d4990984ace92f6c91b1f6e80",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "fd0c84d3a0531a6ab8094efa33411ccc8b8de31d4990984ace92f6c91b1f6e80",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {}
+      }
+    },
+    "root_help": {
+      "args": [
+        "--h"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "b9ca97445c5facc73fba078235b025554c1e095ceb42fb76db7ae4ecf92052bd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "b9ca97445c5facc73fba078235b025554c1e095ceb42fb76db7ae4ecf92052bd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {}
+      }
+    },
+    "help": {
+      "args": [
+        "develop",
+        "--he"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "6d5e5d28c661c29ef20ee630367705587ba30714a1076d166dde59adfedf408c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "6d5e5d28c661c29ef20ee630367705587ba30714a1076d166dde59adfedf408c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {}
+      }
+    },
+    "ambiguity": {
+      "args": [
+        "auto-profile-batch",
+        "--p"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "97351d4848cc0b83a349edda2a19aada938b5951da6dc1490cb698f6b103ded9",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "97351d4848cc0b83a349edda2a19aada938b5951da6dc1490cb698f6b103ded9",
+        "outputs": {}
+      }
+    },
+    "root_error": {
+      "args": [
+        "--bad",
+        "raw-info",
+        "missing.nef"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "63f78ea2eba9480a6868ab08d49644faa149d7348b0c1c80200a5e51b1bd1e49",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "63f78ea2eba9480a6868ab08d49644faa149d7348b0c1c80200a5e51b1bd1e49",
+        "outputs": {}
+      }
+    },
+    "no_command": {
+      "args": [
+        "--bad"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "1a880cdfcfa6c5aeca5c668db18b3a6c07d84639c508e5c8bd99d78819db5a6f",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "1a880cdfcfa6c5aeca5c668db18b3a6c07d84639c508e5c8bd99d78819db5a6f",
+        "outputs": {}
+      }
+    },
+    "separator": {
+      "args": [
+        "raw-info",
+        "--",
+        "--absent.nef"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "c2c0f53df5cfe01c982fb55d125c50ff6f687b4f121a69492876982874d2a987",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "c2c0f53df5cfe01c982fb55d125c50ff6f687b4f121a69492876982874d2a987",
+        "outputs": {}
+      }
+    },
+    "coordinate": {
+      "args": [
+        "detect-chart",
+        "--manual-corners",
+        "1,2",
+        "2,3",
+        "-5,1",
+        "9,1"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "a0932c9cd80d49e02b2daeeff0fed4194fbcbeb2b4cf8071d1ea395014805d6b",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "a0932c9cd80d49e02b2daeeff0fed4194fbcbeb2b4cf8071d1ea395014805d6b",
+        "outputs": {}
+      }
+    },
+    "linear": {
+      "args": [
+        "develop",
+        "rust/fixtures/images/ramp.tiff",
+        "--rec",
+        "r.yml",
+        "--o",
+        "imagen.tiff",
+        "--a",
+        "audit.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "7f9df679bce1316d3f63e2dadb2d8794b15e26bf9b2edaa3932b51aaa02e67f7",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "audit.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "imagen.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "7f9df679bce1316d3f63e2dadb2d8794b15e26bf9b2edaa3932b51aaa02e67f7",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "audit.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "imagen.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      }
+    },
+    "equal_sign": {
+      "args": [
+        "develop",
+        "rust/fixtures/images/ramp.tiff",
+        "--rec=r.json",
+        "--ou=imagen.tiff",
+        "--aud=audit.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "8a9a4e98fc078a17b7d7ef5c12fd5782b0c7e70827f44d5c4f09d32c3d16d144",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "audit.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "imagen.tiff": "52e3d50c1c681ac177957277f1c589b3d07333f462dcd31014c19910d5b6bb42"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "8a9a4e98fc078a17b7d7ef5c12fd5782b0c7e70827f44d5c4f09d32c3d16d144",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "audit.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "imagen.tiff": "52e3d50c1c681ac177957277f1c589b3d07333f462dcd31014c19910d5b6bb42"
+        }
+      }
+    },
+    "out_first": {
+      "args": [
+        "develop",
+        "--r",
+        "r.yml",
+        "--o",
+        "imagen.tiff",
+        "--",
+        "rust/fixtures/images/ramp.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "3d32c44dea1f43ee6d66e0d2987ad9747cb170dd513ba91fe8093b629551881e",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "imagen.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "3d32c44dea1f43ee6d66e0d2987ad9747cb170dd513ba91fe8093b629551881e",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "imagen.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      }
+    },
+    "multiple": {
+      "args": [
+        "develop",
+        "--r",
+        "no.yml",
+        "--rec",
+        "r.yml",
+        "rust/fixtures/images/ramp.tiff",
+        "--o",
+        "imagen.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "3d32c44dea1f43ee6d66e0d2987ad9747cb170dd513ba91fe8093b629551881e",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "imagen.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "3d32c44dea1f43ee6d66e0d2987ad9747cb170dd513ba91fe8093b629551881e",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "imagen.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      }
+    },
+    "manual": {
+      "args": [
+        "detect-chart",
+        "rust/fixtures/images/ramp.tiff",
+        "--o",
+        "out.json",
+        "--m",
+        "0,0",
+        "23,0",
+        "23,15",
+        "0,15"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "9f79776dcb0b108b0b17e7b9514f720f2da33bb209703263bf9b160a7045dea0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "out.json": "6186998a7660f0e3cb14238c7e9bf9d902fe2292f77c55ae402eb254076ec1e2"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "9f79776dcb0b108b0b17e7b9514f720f2da33bb209703263bf9b160a7045dea0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "out.json": "6186998a7660f0e3cb14238c7e9bf9d902fe2292f77c55ae402eb254076ec1e2"
+        }
+      }
+    },
+    "qa": {
+      "args": [
+        "compare-qa-reports",
+        "a.json",
+        "b.json",
+        "--o",
+        "informe.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "3875f8fa995ed9705f1e8aea13048248b78ddc6ed2e40ed63b2a25653aa18abd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "informe.json": "2afa834ab39ecd037e91d4066551705d8217eee6b254e3720bf6afe515ba15fa"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "3875f8fa995ed9705f1e8aea13048248b78ddc6ed2e40ed63b2a25653aa18abd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "informe.json": "2afa834ab39ecd037e91d4066551705d8217eee6b254e3720bf6afe515ba15fa"
+        }
+      }
+    },
+    "qa_equals": {
+      "args": [
+        "compare-qa-reports",
+        "--o=informe.json",
+        "--",
+        "a.json",
+        "b.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "3875f8fa995ed9705f1e8aea13048248b78ddc6ed2e40ed63b2a25653aa18abd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "informe.json": "2afa834ab39ecd037e91d4066551705d8217eee6b254e3720bf6afe515ba15fa"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "3875f8fa995ed9705f1e8aea13048248b78ddc6ed2e40ed63b2a25653aa18abd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "informe.json": "2afa834ab39ecd037e91d4066551705d8217eee6b254e3720bf6afe515ba15fa"
+        }
+      }
+    },
+    "calibration": {
+      "args": [
+        "build-develop-profile",
+        "samples.json",
+        "--r",
+        "r.json",
+        "--o",
+        "p.json",
+        "--c",
+        "cal.json"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17772382634167c497a8fa2be52e07b13a85a375e2d26411b4325698e3b08fef",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17772382634167c497a8fa2be52e07b13a85a375e2d26411b4325698e3b08fef",
+        "outputs": {}
+      }
+    },
+    "chart": {
+      "args": [
+        "sample-chart",
+        "--d",
+        "det.json",
+        "--o",
+        "samples.json",
+        "--ref",
+        "ref.json",
+        "rust/fixtures/images/ramp.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "ffbbad9f8c8098c77c4872ebf31b6deec756105efc3c044665958af5dbb72f0d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "samples.json": "27929b20cbbc65de4ea4de864af2b6bffc6a7101037c91c9282b4f1f86cb54f0"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "ffbbad9f8c8098c77c4872ebf31b6deec756105efc3c044665958af5dbb72f0d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "samples.json": "27929b20cbbc65de4ea4de864af2b6bffc6a7101037c91c9282b4f1f86cb54f0"
+        }
+      }
+    },
+    "invalid_extra": {
+      "args": [
+        "develop",
+        "rust/fixtures/images/ramp.tiff",
+        "--r",
+        "r.yml",
+        "--o",
+        "imagen.tiff",
+        "--unexpected"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "795d57de8801ffe33732874882c3e61ad7243a5f85848f8def1de4be47c4b1a5",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "795d57de8801ffe33732874882c3e61ad7243a5f85848f8def1de4be47c4b1a5",
+        "outputs": {}
+      }
+    },
+    "syntax_before_write": {
+      "args": [
+        "check-amaze",
+        "--o",
+        "unwanted.json",
+        "--unknown"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e762537bea4a1b63fd34fe9c4f85230a3e6ba5cde2e8ac545e463c22d426509e",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e762537bea4a1b63fd34fe9c4f85230a3e6ba5cde2e8ac545e463c22d426509e",
+        "outputs": {}
+      }
+    },
+    "missing_required": {
+      "args": [
+        "develop",
+        "rust/fixtures/images/ramp.tiff",
+        "--o",
+        "unwanted.tiff"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "4a15a8ff269c76edfcb7cda53c0bee924c8bdc4ae8799e6d4ba547a2b7f486f3",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "4a15a8ff269c76edfcb7cda53c0bee924c8bdc4ae8799e6d4ba547a2b7f486f3",
+        "outputs": {}
+      }
+    },
+    "lens": {
+      "args": [
+        "build-profile",
+        "sin muestras.json",
+        "--recipe=r.json",
+        "--out=cámara de prueba.icc",
+        "--report=perfil de sesión.json",
+        "--camera=Prueba A",
+        "--lens=50 mm f/2.8"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "3cdc04b83ed3a0afd730097f09350c1670437c8e436f50d6340c329e0fedf7e8",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "3cdc04b83ed3a0afd730097f09350c1670437c8e436f50d6340c329e0fedf7e8",
+        "outputs": {}
+      }
+    },
+    "key_required": {
+      "args": [
+        "proof-keygen",
+        "--public-key=sub carpeta/prueba.pem"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "4298698c2f4be0af31714566b52de67644ca5fa90cd774c848b53b58f71dec92",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "4298698c2f4be0af31714566b52de67644ca5fa90cd774c848b53b58f71dec92",
+        "outputs": {}
+      }
+    },
+    "key_missing_value": {
+      "args": [
+        "proof-keygen",
+        "--private-key",
+        "--public-key=sub carpeta/prueba.pem"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "52edc03a23a320547db0c0e01695810eed5ddcb309312356351be4fdf888dabc",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "52edc03a23a320547db0c0e01695810eed5ddcb309312356351be4fdf888dabc",
+        "outputs": {}
+      }
+    },
+    "linear_spaces": {
+      "args": [
+        "develop",
+        "rust/fixtures/images/ramp.tiff",
+        "--recipe=r.yml",
+        "--out=prueba de color.tiff",
+        "--audit-linear=auditoría de color.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "9b97d11194381770d961c88e5a19d3af4d6195b50711f9648f859efccd061295",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "auditoría de color.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "prueba de color.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "9b97d11194381770d961c88e5a19d3af4d6195b50711f9648f859efccd061295",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "auditoría de color.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "prueba de color.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      }
+    },
+    "abbr_spaces": {
+      "args": [
+        "develop",
+        "rust/fixtures/images/ramp.tiff",
+        "--rec=r.yml",
+        "--ou=prueba = 2.tiff",
+        "--aud=mi auditoría.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "4ece15419ffab6c7a4575231112b0f8d5483049f2f9b93eaf5b6f7e7495ed14f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "mi auditoría.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "prueba = 2.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "4ece15419ffab6c7a4575231112b0f8d5483049f2f9b93eaf5b6f7e7495ed14f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "mi auditoría.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+          "prueba = 2.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4"
+        }
+      }
+    },
+    "qa_spaces": {
+      "args": [
+        "compare-qa-reports",
+        "a.json",
+        "b.json",
+        "--o=informe del lote.json"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "3875f8fa995ed9705f1e8aea13048248b78ddc6ed2e40ed63b2a25653aa18abd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "informe del lote.json": "2afa834ab39ecd037e91d4066551705d8217eee6b254e3720bf6afe515ba15fa"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "3875f8fa995ed9705f1e8aea13048248b78ddc6ed2e40ed63b2a25653aa18abd",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "informe del lote.json": "2afa834ab39ecd037e91d4066551705d8217eee6b254e3720bf6afe515ba15fa"
+        }
+      }
+    },
+    "chart_spaces": {
+      "args": [
+        "sample-chart",
+        "--d=det.json",
+        "--out=muestras de la carta.json",
+        "--ref=ref.json",
+        "rust/fixtures/images/ramp.tiff"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "ffbbad9f8c8098c77c4872ebf31b6deec756105efc3c044665958af5dbb72f0d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "muestras de la carta.json": "27929b20cbbc65de4ea4de864af2b6bffc6a7101037c91c9282b4f1f86cb54f0"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "ffbbad9f8c8098c77c4872ebf31b6deec756105efc3c044665958af5dbb72f0d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "muestras de la carta.json": "27929b20cbbc65de4ea4de864af2b6bffc6a7101037c91c9282b4f1f86cb54f0"
+        }
+      }
+    },
+    "develop_spaces": {
+      "args": [
+        "build-develop-profile",
+        "samples.json",
+        "--r=r.json",
+        "--o=perfil de revelado.json",
+        "--c=receta de salida.json"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17772382634167c497a8fa2be52e07b13a85a375e2d26411b4325698e3b08fef",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "17772382634167c497a8fa2be52e07b13a85a375e2d26411b4325698e3b08fef",
+        "outputs": {}
+      }
+    },
+    "unicode_corners": {
+      "args": [
+        "detect-chart",
+        "rust/fixtures/images/ramp.tiff",
+        "--out=esquinas de carta.json",
+        "--manual-corners",
+        "０.０,٠",
+        "２_３,۰",
+        "٢٣,１５",
+        "0,𝟙𝟝"
+      ],
+      "python": {
+        "exit": 0,
+        "stdout": "9f79776dcb0b108b0b17e7b9514f720f2da33bb209703263bf9b160a7045dea0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "esquinas de carta.json": "6186998a7660f0e3cb14238c7e9bf9d902fe2292f77c55ae402eb254076ec1e2"
+        }
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "9f79776dcb0b108b0b17e7b9514f720f2da33bb209703263bf9b160a7045dea0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "outputs": {
+          "esquinas de carta.json": "6186998a7660f0e3cb14238c7e9bf9d902fe2292f77c55ae402eb254076ec1e2"
+        }
+      }
+    },
+    "unicode_invalid": {
+      "args": [
+        "detect-chart",
+        "rust/fixtures/images/ramp.tiff",
+        "--out=nunca.json",
+        "--manual-corners",
+        "½,0",
+        "23,0",
+        "23,15",
+        "0,15"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e357a4f0c94a8023da9341105310754c28222bea0f866967bde2ac6a3533591d",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "e357a4f0c94a8023da9341105310754c28222bea0f866967bde2ac6a3533591d",
+        "outputs": {}
+      }
+    },
+    "unicode_workers": {
+      "args": [
+        "batch-develop",
+        "missing",
+        "--workers",
+        "١_２",
+        "--recipe=receta ausente.json",
+        "--out=carpeta de salida",
+        "--no-c2pa"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30be2c71dcdbdc46c9acfdf85c8aca387541b5526a690685e39c5798b14b4a4d",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30be2c71dcdbdc46c9acfdf85c8aca387541b5526a690685e39c5798b14b4a4d",
+        "outputs": {}
+      }
+    },
+    "unicode_confidence": {
+      "args": [
+        "auto-profile-batch",
+        "--charts",
+        "charts",
+        "--targets",
+        "raw",
+        "--recipe=receta ausente.json",
+        "--reference=ref.json",
+        "--profile-out=perfil de cámara.icc",
+        "--profile-report=datos de cámara.json",
+        "--out=carpeta de salida",
+        "--workdir=trabajo",
+        "--min-confidence",
+        "٠.３５",
+        "--profile-workers=１"
+      ],
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30be2c71dcdbdc46c9acfdf85c8aca387541b5526a690685e39c5798b14b4a4d",
+        "outputs": {}
+      },
+      "rust": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "30be2c71dcdbdc46c9acfdf85c8aca387541b5526a690685e39c5798b14b4a4d",
+        "outputs": {}
+      }
+    }
+  }
+}

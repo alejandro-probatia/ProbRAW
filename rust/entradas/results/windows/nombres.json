@@ -1,0 +1,96 @@
+{
+  "cli": "0aeb3f0121747ed878809696f5543e6b9988f5af1912451b8d373ae139b47ca4",
+  "exif": "a731bd095ac9075e54cb0ad8daf85951eefcd87f6d52f44ae711d3bc7afa03c5",
+  "input": "6fcf5d4079368f7a2ac1c4c9b7638b524bcfe83c8209a2a91d3afed5d12e8cc7",
+  "cases": [
+    {
+      "args": [
+        "develop",
+        "camera.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "with_exif": true,
+      "python": {
+        "exit": 0,
+        "stdout": "eadf75d897237054fcc468c43381e1fda896f92910e76d9fbce66484fa57d670",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "eadf75d897237054fcc468c43381e1fda896f92910e76d9fbce66484fa57d670",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "equal": true
+    },
+    {
+      "args": [
+        "develop",
+        "cámara ñ.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "with_exif": true,
+      "python": {
+        "exit": 2,
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "73aef81271ea4078687610d4e15f74b5866a32e54313a3754565519c39dc5349",
+        "files": {},
+        "error": "ERROR: Fallo de decodificacion RAW con LibRaw/rawpy: b'Input/output error'"
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "7c30093232d552c8338386c81bdb989988e36008d2bdb629e3c1b3021ad94e72",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": true
+      },
+      "equal": false
+    },
+    {
+      "args": [
+        "develop",
+        "camera.NEF",
+        "--recipe",
+        "r.yml",
+        "--out",
+        "out.tiff"
+      ],
+      "with_exif": false,
+      "python": {
+        "exit": 0,
+        "stdout": "f1dffa75664b8e1037b393f134ba70d946a663eb0ff53240f0cc9042c013aaf3",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": false
+      },
+      "rust": {
+        "exit": 0,
+        "stdout": "f1dffa75664b8e1037b393f134ba70d946a663eb0ff53240f0cc9042c013aaf3",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "files": {
+          "out.tiff": "8fda6121e46938ee5b71f464db286d7260f9ab06f7c8254ddc8acffebcb2df5d"
+        },
+        "has_dimensions": false
+      },
+      "equal": true
+    }
+  ],
+  "originals": true
+}

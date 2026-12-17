@@ -1,0 +1,141 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../src/probraw/provenance",
+  "unit": "probraw_proof.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "proof-rs",
+  "exports": [
+    {
+      "name": "default_proof_sidecar_path",
+      "file": "probraw_proof.py",
+      "line": 75,
+      "params": [
+        {
+          "name": "output_tiff",
+          "ts_type": "pypath",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "pypath",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "existing_proof_sidecar_path",
+      "file": "probraw_proof.py",
+      "line": 79,
+      "params": [
+        {
+          "name": "output_tiff",
+          "ts_type": "pypath",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "pypath",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "verify_probraw_proof",
+      "file": "probraw_proof.py",
+      "line": 333,
+      "params": [
+        {
+          "name": "proof_path",
+          "ts_type": "pypath",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "output_tiff",
+          "ts_type": "pypath | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "source_raw",
+          "ts_type": "pypath | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "public_key_path",
+          "ts_type": "pypath | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "ProbRawProofError",
+      "file": "probraw_proof.py",
+      "line": 32,
+      "reason": "class: inherits from RuntimeError"
+    },
+    {
+      "name": "ProbRawProofConfig",
+      "file": "probraw_proof.py",
+      "line": 37,
+      "reason": "class: decorated with `@dataclass`, public class attribute `key_passphrase`, public class attribute `private_key_path`, public class attribute `public_key_path`, public class attribute `signer_id`, public class attribute `signer_name`"
+    },
+    {
+      "name": "ProbRawProofResult",
+      "file": "probraw_proof.py",
+      "line": 46,
+      "reason": "class: decorated with `@dataclass`, public class attribute `c2pa_embedded`, public class attribute `output_tiff_sha256`, public class attribute `proof_path`, public class attribute `proof_sha256`, public class attribute `raw_sha256`, public class attribute `signer_public_key_sha256`"
+    },
+    {
+      "name": "proof_config_from_environment",
+      "file": "probraw_proof.py",
+      "line": 55,
+      "reason": "reads the local identity configuration"
+    },
+    {
+      "name": "ensure_local_proof_identity",
+      "file": "probraw_proof.py",
+      "line": 91,
+      "reason": "writes a persistent local identity"
+    },
+    {
+      "name": "generate_ed25519_identity",
+      "file": "probraw_proof.py",
+      "line": 117,
+      "reason": "random output and file writes are checked by the isolated CLI tests"
+    },
+    {
+      "name": "sign_probraw_proof",
+      "file": "probraw_proof.py",
+      "line": 165,
+      "reason": "writes signed files during export"
+    },
+    {
+      "name": "build_probraw_proof_payload",
+      "file": "probraw_proof.py",
+      "line": 233,
+      "reason": "depends on RAW metadata and timestamps"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

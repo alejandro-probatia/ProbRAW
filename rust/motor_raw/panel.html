@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProbRAW · Color y calibración</title>
+<style>
+:root{color-scheme:dark;font:15px/1.45 system-ui,sans-serif;background:#131619;color:#edf2f5}
+*{box-sizing:border-box}body{margin:0}header,main{padding:18px clamp(16px,4vw,60px)}header{background:#1e2329;border-bottom:1px solid #475665}
+h1{font-weight:560;font-size:clamp(22px,2.7vw,32px);letter-spacing:-.6px;margin:3px 0 12px}
+h2{font-size:17px;font-weight:550;margin:.4em 0}p{margin:.4em 0;color:#b8c7d6}
+small{font-size:12px;text-transform:uppercase;letter-spacing:1.8px;color:#89c5f7}
+nav,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+select,button{background:#2a333c;color:inherit;border:1px solid #51616e;border-radius:5px;font:inherit;padding:6px 12px}
+select:focus-visible,button:focus-visible{outline:2px solid #9ad5ff;outline-offset:2px}
+button{cursor:pointer}button:hover{background:#304d64}label{color:#c9d8e7;display:flex;align-items:center;gap:8px}
+#details{margin:14px 0 0}#scroll{overflow:auto;margin-top:14px;padding-bottom:8px}
+#shots{display:flex;align-items:flex-start;width:max-content;gap:18px;margin:auto}
+figure{padding:0;margin:0;border-top:3px solid #677583}figure:last-child{border-color:#60b5fa}
+figcaption{padding:7px 0 10px}figcaption p{margin:3px 0;font-variant-numeric:tabular-nums;font-size:14px}
+img{display:block;outline:1px solid #434c56;max-width:none}#status{color:#b2dafb;margin:0 auto 0 0}
+input{accent-color:#63bafa}a{color:#9ad5ff}
+</style>
+<header>
+<small>ProbRAW &nbsp; / &nbsp; Revisión de la interfaz</small>
+<h1>Color y calibración</h1>
+<nav>
+<label>Plataforma <select id="system"><option value="windows">Windows</option><option value="linux">Ubuntu 22.04</option></select></label>
+<label>Ventana y panel <select id="width"></select></label>
+<label>Vista <select id="scene"><option value="choice">Perfil de imagen</option><option value="reference" selected>Referencias de carta</option><option value="options">Opciones de perfil</option><option value="manual">Marcado manual</option><option value="filename">Nombre largo en Estado ICC</option><option value="description">Nombre largo en la referencia</option></select></label>
+</nav>
+<p id="details"></p>
+</header>
+<main>
+<div class="tools"><p id="status" role="status"></p><label><input id="previous" type="checkbox" checked>Mostrar Rust anterior</label><button id="prev">Anterior</button><button id="next">Siguiente</button></div>
+<div id="scroll"><div id="shots"></div></div>
+<p>Las capturas se muestran a escala 1:1 con el navegador al 100 %. Al comparar paneles anchos puedes desplazarte horizontalmente por la galería.</p>
+<p>El recorrido comprende 25 posiciones con Tab y las mismas 25 en sentido inverso. Cuenta el campo completo visible sin desplazar el panel hacia los lados. Las pruebas usan rutas temporales y archivos sintéticos.</p>
+</main>
+<script>
+const report=__DATA__;
+const id=s=>document.getElementById(s);
+const widths=id('width'), scene=id('scene'), previous=id('previous');
+const configs=['1800-280','1280-0','1366-0','1440-0','1800-0','1800-300','1800-320','1800-380','1800-460','1800-600','1800-820'];
+function updateSizes(){
+ const keep=widths.value; widths.replaceChildren();
+ const records=report[id('system').value];
+ for(const key of configs){
+  const [w,h,p]=records[key].current.size;
+  widths.add(new Option(w+' × '+h+' · '+p+' px'+(key.endsWith('-0')?' · inicial':''),key));
+ }
+ widths.value=keep||configs[0]; render();
+}
+function render(){
+ const data=report[id('system').value][widths.value], tag=scene.value;
+ const long=!data.beta.images[tag];
+ previous.disabled=long;
+ id('details').textContent=long?'Prueba adicional con un nombre de 128 letras W seguido de «-á.icc». El selector conserva el nombre completo en la ayuda emergente.':'Cada vista usa el mismo panel y escala. La beta amplía las dos ventanas más bajas hasta su altura mínima. La altura efectiva figura en cada columna.';
+ const pixels=data.changed[tag];
+ id('status').textContent=long?'Ensayo adicional de Rust. La beta no interviene en esta prueba.':pixels===null?'Las alturas de las capturas difieren. Se conservan completas.':pixels.toLocaleString('es-ES')+' píxeles distintos entre la beta y el Rust actual, incluidas las rutas.';
+ const list=id('shots');list.replaceChildren();
+ for(const [key,title] of [['beta','Python beta'],['old','Rust anterior'],['current','Rust actual']]){
+  if((long&&key==='beta')||(!long&&key==='old'&&!previous.checked))continue;
+  const item=data[key], [w,h,p]=item.size;
+  const figure=document.createElement('figure'), cap=document.createElement('figcaption');
+  const heading=document.createElement('h2');heading.textContent=title;cap.append(heading);
+  const info=document.createElement('p');info.textContent=w+' × '+h+' · panel de '+p+' px';cap.append(info);
+  const overflow=document.createElement('p');overflow.textContent='Desbordamiento horizontal de '+(long?item.extra:item.scroll)+' px';cap.append(overflow);
+  const tab=document.createElement('p');tab.textContent='Recorrido normal · '+item.tab+'/50 visibles';cap.append(tab);
+  const img=document.createElement('img');img.src='data:image/png;base64,'+item.images[tag];img.alt=title+' · '+scene.selectedOptions[0].text;
+  figure.append(cap,img);list.append(figure);
+ }
+}
+id('system').onchange=updateSizes;
+for(const el of [scene,widths,previous])el.onchange=render;
+for(const [name,step] of [['prev',-1],['next',1]])id(name).onclick=()=>{scene.selectedIndex=(scene.selectedIndex+step+scene.length)%scene.length;render()};
+updateSizes();
+</script></html>

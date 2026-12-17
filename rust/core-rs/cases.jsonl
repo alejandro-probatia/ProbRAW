@@ -1,0 +1,488 @@
+{"fn": "normalize_tiff_compression", "args": ["a.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello"], "error": "ValueError: Compresion TIFF no soportada: 'hello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [{"$undefined": true}], "ok": null, "post": true}
+{"fn": "normalize_tiff_compression", "args": ["emoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [""], "ok": null, "post": true}
+{"fn": "normalize_tiff_compression", "args": ["HELLOΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'HELLOΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["  padded  "], "error": "ValueError: Compresion TIFF no soportada: '  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["abc"], "error": "ValueError: Compresion TIFF no soportada: 'abc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a..b"], "error": "ValueError: Compresion TIFF no soportada: 'a..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [".leading"], "error": "ValueError: Compresion TIFF no soportada: '.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a"], "error": "ValueError: Compresion TIFF no soportada: 'a'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["{name} has {count} itemstab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} itemstab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["é"], "error": "ValueError: Compresion TIFF no soportada: 'é'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["İstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["😀"], "error": "ValueError: Compresion TIFF no soportada: '😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["key_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["Hello World"], "error": "ValueError: Compresion TIFF no soportada: 'Hello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing."], "error": "ValueError: Compresion TIFF no soportada: 'trailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello world"], "error": "ValueError: Compresion TIFF no soportada: 'hello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["HELLO"], "error": "ValueError: Compresion TIFF no soportada: 'HELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["İstanbul.leading"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbul.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":"], "error": "ValueError: Compresion TIFF no soportada: ':'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello worldé"], "error": "ValueError: Compresion TIFF no soportada: 'hello worldé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello worldHello World"], "error": "ValueError: Compresion TIFF no soportada: 'hello worldHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["éΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'éΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["straße"], "error": "ValueError: Compresion TIFF no soportada: 'straße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödéhello world"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bom"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ab"], "error": "ValueError: Compresion TIFF no soportada: 'ab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣa😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣa😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.patha"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.patha'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["{name} has {count} items日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} items日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["İstanbulé"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbulé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a😀b😀ca"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀ca'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["😀a"], "error": "ValueError: Compresion TIFF no soportada: '😀a'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["akey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'akey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.c{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["emoji 👍🏽 mix{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mix{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödéhello"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéhello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a😀"], "error": "ValueError: Compresion TIFF no soportada: 'a😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.c😀"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a:b:cemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:cemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a😀b😀cünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀cünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["straße./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'straße./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.cΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.cΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparateda"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparateda'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["HELLO﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'HELLO\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["abHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'abHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["helloabc"], "error": "ValueError: Compresion TIFF no soportada: 'helloabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparatedemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'hello{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing.İstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.İstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["helloa.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'helloa.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":trailing."], "error": "ValueError: Compresion TIFF no soportada: ':trailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'a  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.pathHello World"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.pathHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.pathHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.pathHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキストemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["straßeİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'straßeİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsa..b"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsa..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2İstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2İstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["😀ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: '😀ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["./x/**/*.jsonİstanbul"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsonİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキストHELLO"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["{name} has {count} itemshello"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} itemshello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing.hello world"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.hello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["éünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'éünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a:b:csrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:csrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["  padded  a.b.c"], "error": "ValueError: Compresion TIFF no soportada: '  padded  a.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["İstanbula.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbula.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ab./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'ab./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣa..b"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣa..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödé:"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé:'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödé.leading"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [".leadingsrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: '.leadingsrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hellotab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'hellotab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["emoji 👍🏽 mixtrailing."], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mixtrailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsa:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsa:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":.leading"], "error": "ValueError: Compresion TIFF no soportada: ':.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["atab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'atab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.pathİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.pathİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.ctab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.ctab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.c﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣ日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣ日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2Hello World"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2Hello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparatedhello"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedhello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparated{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparated{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["./x/**/*.json./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.json./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a:b:ca.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:ca.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":İstanbul"], "error": "ValueError: Compresion TIFF no soportada: ':İstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bomΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキストa😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストa😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.leading"], "error": "ValueError: Compresion TIFF no soportada: 'a.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a..b😀"], "error": "ValueError: Compresion TIFF no soportada: 'a..b😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: ':日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [".leading﻿bom"], "error": "ValueError: Compresion TIFF no soportada: '.leading\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.c./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":a.b.c"], "error": "ValueError: Compresion TIFF no soportada: ':a.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.chello"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.chello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a.b.ca.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.ca.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["emoji 👍🏽 mixa:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mixa:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["éab"], "error": "ValueError: Compresion TIFF no soportada: 'éab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["İstanbulstraße"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbulstraße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":abc"], "error": "ValueError: Compresion TIFF no soportada: ':abc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bom﻿bom"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbom\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["Hello Worlda.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'Hello Worlda.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["😀HELLO"], "error": "ValueError: Compresion TIFF no soportada: '😀HELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["  padded  trailing."], "error": "ValueError: Compresion TIFF no soportada: '  padded  trailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hellohello"], "error": "ValueError: Compresion TIFF no soportada: 'hellohello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsa.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsa.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣHello World"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["key_name-1src/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1src/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparatedns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["{name} has {count} itemsline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} itemsline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing.HELLO"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.HELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello worldİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'hello worldİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparateda.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparateda.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tssrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tssrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["aİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'aİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["{name} has {count} itemssrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} itemssrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["./x/**/*.jsona"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsona'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello.leading"], "error": "ValueError: Compresion TIFF no soportada: 'hello.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bomns:key.path"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":ns:key.path"], "error": "ValueError: Compresion TIFF no soportada: ':ns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["Hello Worldkey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'Hello Worldkey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.pathemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.pathemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["straße😀"], "error": "ValueError: Compresion TIFF no soportada: 'straße😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bomİstanbul"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing.tab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.tab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a:b:c{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:c{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿boma.b.c"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffboma.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2ΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2ΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキストΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["éHello World"], "error": "ValueError: Compresion TIFF no soportada: 'éHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["./x/**/*.jsona.b.c"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsona.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["aa.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'aa.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["straßeünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'straßeünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'a日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello world😀"], "error": "ValueError: Compresion TIFF no soportada: 'hello world😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["hello world./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'hello world./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキストstraße"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストstraße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ns:key.pathhello"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.pathhello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["  padded  ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: '  padded  ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [":straße"], "error": "ValueError: Compresion TIFF no soportada: ':straße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bomünïcödé"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a..bhello world"], "error": "ValueError: Compresion TIFF no soportada: 'a..bhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing.ns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.ns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bom.leading"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbom.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["😀Hello World"], "error": "ValueError: Compresion TIFF no soportada: '😀Hello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a..ba:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'a..ba:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["Hello WorldΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'Hello WorldΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.ts{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.ts{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["aline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'aline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["key_name-1:"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1:'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödésrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödésrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["HELLOtab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'HELLOtab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["éns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'éns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["emoji 👍🏽 mixabc"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mixabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語のテキストİstanbul"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [".leading:"], "error": "ValueError: Compresion TIFF no soportada: '.leading:'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["key_name-1key_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1key_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["é.leading"], "error": "ValueError: Compresion TIFF no soportada: 'é.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["😀{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '😀{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["trailing.hello"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.hello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2trailing."], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2trailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ab  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'ab  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a😀b😀ca😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀ca😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["./x/**/*.jsonHELLO"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsonHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ékey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'ékey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ab😀"], "error": "ValueError: Compresion TIFF no soportada: 'ab😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ünïcödéa..b"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéa..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣhello world"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsHello World"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["﻿bomtrailing."], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomtrailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["src/a/b.tsabc"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["line1\nline2😀"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["HELLO.leading"], "error": "ValueError: Compresion TIFF no soportada: 'HELLO.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ΣΊΣΥΦΟΣline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["Hello Worldé"], "error": "ValueError: Compresion TIFF no soportada: 'Hello Worldé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["  padded    padded  "], "error": "ValueError: Compresion TIFF no soportada: '  padded    padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["tab\tseparated  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparated  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a..ba..b"], "error": "ValueError: Compresion TIFF no soportada: 'a..ba..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["abhello world"], "error": "ValueError: Compresion TIFF no soportada: 'abhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["héllo wörld"], "error": "ValueError: Compresion TIFF no soportada: 'héllo wörld'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["👍🏽 thumbs"], "error": "ValueError: Compresion TIFF no soportada: '👍🏽 thumbs'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["日本語"], "error": "ValueError: Compresion TIFF no soportada: '日本語'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["ılık ırmak"], "error": "ValueError: Compresion TIFF no soportada: 'ılık ırmak'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["👨‍👩‍👧 family"], "error": "ValueError: Compresion TIFF no soportada: '👨\\u200d👩\\u200d👧 family'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a b"], "error": "ValueError: Compresion TIFF no soportada: 'a\\xa0b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a😀b"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a²b x½ y①"], "error": "ValueError: Compresion TIFF no soportada: 'a²b x½ y①'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["aⅠb Ⅻ"], "error": "ValueError: Compresion TIFF no soportada: 'aⅠb Ⅻ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["a𐐀b 𝐀bc"], "error": "ValueError: Compresion TIFF no soportada: 'a𐐀b 𝐀bc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": ["कि ٣٤"], "error": "ValueError: Compresion TIFF no soportada: 'कि ٣٤'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello world"], "error": "ValueError: Compresion TIFF no soportada: 'hello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [{"$undefined": true}], "ok": "none", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello"], "error": "ValueError: Compresion TIFF no soportada: 'hello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["emoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["Hello World"], "error": "ValueError: Compresion TIFF no soportada: 'Hello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödé:"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé:'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [""], "ok": "none", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["src/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing."], "error": "ValueError: Compresion TIFF no soportada: 'trailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hellotrailing."], "error": "ValueError: Compresion TIFF no soportada: 'hellotrailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [":ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: ':ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ab"], "error": "ValueError: Compresion TIFF no soportada: 'ab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straße"], "error": "ValueError: Compresion TIFF no soportada: 'straße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["HELLOHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'HELLOHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leading"], "error": "ValueError: Compresion TIFF no soportada: '.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["é"], "error": "ValueError: Compresion TIFF no soportada: 'é'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["éemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'éemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ΣΊΣΥΦΟΣ﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣ\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["helloHello World"], "error": "ValueError: Compresion TIFF no soportada: 'helloHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["  padded  "], "error": "ValueError: Compresion TIFF no soportada: '  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..b"], "error": "ValueError: Compresion TIFF no soportada: 'a..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leading{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '.leading{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello worldΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'hello worldΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abc"], "error": "ValueError: Compresion TIFF no soportada: 'abc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [":"], "error": "ValueError: Compresion TIFF no soportada: ':'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["line1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a:b:cΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:cΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leading  padded  "], "error": "ValueError: Compresion TIFF no soportada: '.leading  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leadinghello world"], "error": "ValueError: Compresion TIFF no soportada: '.leadinghello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..ba.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'a..ba.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["😀"], "error": "ValueError: Compresion TIFF no soportada: '😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀"], "error": "ValueError: Compresion TIFF no soportada: 'a😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straße日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'straße日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["HELLOİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'HELLOİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparatedkey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedkey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["HELLO"], "error": "ValueError: Compresion TIFF no soportada: 'HELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.cabc"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.cabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["src/a/b.tsab"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.tsab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbulns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbulns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ΣΊΣΥΦΟΣsrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣsrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.c  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a"], "error": "ValueError: Compresion TIFF no soportada: 'a'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["./x/**/*.jsona😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsona😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparatedhello world"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ns:key.pathΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'ns:key.pathΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a:b:cab"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:cab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["akey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'akey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀cünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀cünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödéa😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéa😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.ca.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.ca.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀csrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀csrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.cline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.cline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödékey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödékey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["﻿bomtrailing."], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomtrailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["😀{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '😀{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbultab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbultab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.c:"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.c:'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["éabc"], "error": "ValueError: Compresion TIFF no soportada: 'éabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキストabc"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'hello  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ΣΊΣΥΦΟΣns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello worldünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'hello worldünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a:b:c{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:c{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödéab"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["﻿bomabc"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbulİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbulİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキストline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["aünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'aünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["😀a:b:c"], "error": "ValueError: Compresion TIFF no soportada: '😀a:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["😀.leading"], "error": "ValueError: Compresion TIFF no soportada: '😀.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["Hello Worlda😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'Hello Worlda😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["  padded  İstanbul"], "error": "ValueError: Compresion TIFF no soportada: '  padded  İstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straßeabc"], "error": "ValueError: Compresion TIFF no soportada: 'straßeabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'a\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀cabc"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀cabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a:b:c日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'a:b:c日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["helloa.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'helloa.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキスト{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキスト{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["line1\nline2./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["﻿bom"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀c  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀c  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödéa:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéa:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキスト.leading"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキスト.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello.leading"], "error": "ValueError: Compresion TIFF no soportada: 'hello.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparatedab"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["é.leading"], "error": "ValueError: Compresion TIFF no soportada: 'é.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["{name} has {count} itemsab"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} itemsab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["é﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'é\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["éa.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'éa.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hellotab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'hellotab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..b日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'a..b日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["./x/**/*.jsonİstanbul"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsonİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.line1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.line1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["Hello Worldabc"], "error": "ValueError: Compresion TIFF no soportada: 'Hello Worldabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["{name} has {count} items:"], "error": "ValueError: Compresion TIFF no soportada: '{name} has {count} items:'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀chello"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀chello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..bns:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'a..bns:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキストhello"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストhello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["./x/**/*.jsonHello World"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsonHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["  padded  a😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: '  padded  a😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leadingé"], "error": "ValueError: Compresion TIFF no soportada: '.leadingé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["éé"], "error": "ValueError: Compresion TIFF no soportada: 'éé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello worldtrailing."], "error": "ValueError: Compresion TIFF no soportada: 'hello worldtrailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparatedtab\tseparated"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedtab\\tseparated'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leadingline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: '.leadingline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["src/a/b.ts﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.ts\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀c.leading"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀c.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparated  padded  "], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparated  padded  '. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1a.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1a.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.cab"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.cab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparated😀"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparated😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'abemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["aba😀b😀c"], "error": "ValueError: Compresion TIFF no soportada: 'aba😀b😀c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1é"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1é'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..ba..b"], "error": "ValueError: Compresion TIFF no soportada: 'a..ba..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leading./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: '.leading./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀ckey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀ckey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..bHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'a..bHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leadinga..b"], "error": "ValueError: Compresion TIFF no soportada: '.leadinga..b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀cHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀cHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["éHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'éHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["src/a/b.ts{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'src/a/b.ts{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀ca"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀ca'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödéHello World"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbulkey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbulkey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödéhello world"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödéhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..b./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'a..b./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["😀hello"], "error": "ValueError: Compresion TIFF no soportada: '😀hello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["﻿bomstraße"], "error": "ValueError: Compresion TIFF no soportada: '\\ufeffbomstraße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.src/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.src/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["./x/**/*.jsonemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsonemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語のテキストkey_name-1"], "error": "ValueError: Compresion TIFF no soportada: '日本語のテキストkey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.ΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.ΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abca"], "error": "ValueError: Compresion TIFF no soportada: 'abca'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["  padded  {name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: '  padded  {name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straßeünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'straßeünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["emoji 👍🏽 mix日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mix日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["line1\nline2é"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2é'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abc😀"], "error": "ValueError: Compresion TIFF no soportada: 'abc😀'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello world﻿bom"], "error": "ValueError: Compresion TIFF no soportada: 'hello world\\ufeffbom'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1key_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1key_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["./x/**/*.jsonhello"], "error": "ValueError: Compresion TIFF no soportada: './x/**/*.jsonhello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abcstraße"], "error": "ValueError: Compresion TIFF no soportada: 'abcstraße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ans:key.path"], "error": "ValueError: Compresion TIFF no soportada: 'ans:key.path'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..b{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'a..b{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["HELLOé"], "error": "ValueError: Compresion TIFF no soportada: 'HELLOé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [".leadingabc"], "error": "ValueError: Compresion TIFF no soportada: '.leadingabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a..bemoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'a..bemoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["aHello World"], "error": "ValueError: Compresion TIFF no soportada: 'aHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["line1\nline2ünïcödé"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2ünïcödé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["  padded  hello"], "error": "ValueError: Compresion TIFF no soportada: '  padded  hello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["line1\nline2ab"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2ab'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["line1\nline2ΣΊΣΥΦΟΣ"], "error": "ValueError: Compresion TIFF no soportada: 'line1\\nline2ΣΊΣΥΦΟΣ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.straße"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.straße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.b.ca"], "error": "ValueError: Compresion TIFF no soportada: 'a.b.ca'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["aa:b:c"], "error": "ValueError: Compresion TIFF no soportada: 'aa:b:c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straßestraße"], "error": "ValueError: Compresion TIFF no soportada: 'straßestraße'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbul{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbul{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödé{name} has {count} items"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé{name} has {count} items'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a.leading"], "error": "ValueError: Compresion TIFF no soportada: 'a.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀cline1\nline2"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀cline1\\nline2'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbultrailing."], "error": "ValueError: Compresion TIFF no soportada: 'İstanbultrailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["😀trailing."], "error": "ValueError: Compresion TIFF no soportada: '😀trailing.'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abcHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'abcHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1Hello World"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1Hello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abkey_name-1"], "error": "ValueError: Compresion TIFF no soportada: 'abkey_name-1'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1hello"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1hello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ΣΊΣΥΦΟΣhello world"], "error": "ValueError: Compresion TIFF no soportada: 'ΣΊΣΥΦΟΣhello world'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straßeHello World"], "error": "ValueError: Compresion TIFF no soportada: 'straßeHello World'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.é"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.é'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["HELLOabc"], "error": "ValueError: Compresion TIFF no soportada: 'HELLOabc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["key_name-1abc"], "error": "ValueError: Compresion TIFF no soportada: 'key_name-1abc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["hello world日本語のテキスト"], "error": "ValueError: Compresion TIFF no soportada: 'hello world日本語のテキスト'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["Hello Worlda.b.c"], "error": "ValueError: Compresion TIFF no soportada: 'Hello Worlda.b.c'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": [":é"], "error": "ValueError: Compresion TIFF no soportada: ':é'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["abİstanbul"], "error": "ValueError: Compresion TIFF no soportada: 'abİstanbul'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["asrc/a/b.ts"], "error": "ValueError: Compresion TIFF no soportada: 'asrc/a/b.ts'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["tab\tseparatedé"], "error": "ValueError: Compresion TIFF no soportada: 'tab\\tseparatedé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["trailing.emoji 👍🏽 mix"], "error": "ValueError: Compresion TIFF no soportada: 'trailing.emoji 👍🏽 mix'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["emoji 👍🏽 mix./x/**/*.json"], "error": "ValueError: Compresion TIFF no soportada: 'emoji 👍🏽 mix./x/**/*.json'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["straßeHELLO"], "error": "ValueError: Compresion TIFF no soportada: 'straßeHELLO'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["İstanbulhello"], "error": "ValueError: Compresion TIFF no soportada: 'İstanbulhello'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b😀cé"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b😀cé'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ünïcödé.leading"], "error": "ValueError: Compresion TIFF no soportada: 'ünïcödé.leading'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["héllo wörld"], "error": "ValueError: Compresion TIFF no soportada: 'héllo wörld'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["👍🏽 thumbs"], "error": "ValueError: Compresion TIFF no soportada: '👍🏽 thumbs'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["日本語"], "error": "ValueError: Compresion TIFF no soportada: '日本語'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["ılık ırmak"], "error": "ValueError: Compresion TIFF no soportada: 'ılık ırmak'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["👨‍👩‍👧 family"], "error": "ValueError: Compresion TIFF no soportada: '👨\\u200d👩\\u200d👧 family'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a b"], "error": "ValueError: Compresion TIFF no soportada: 'a\\xa0b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a😀b"], "error": "ValueError: Compresion TIFF no soportada: 'a😀b'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a²b x½ y①"], "error": "ValueError: Compresion TIFF no soportada: 'a²b x½ y①'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["aⅠb Ⅻ"], "error": "ValueError: Compresion TIFF no soportada: 'aⅠb Ⅻ'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["a𐐀b 𝐀bc"], "error": "ValueError: Compresion TIFF no soportada: 'a𐐀b 𝐀bc'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "tiff_compression_for_metadata", "args": ["कि ٣٤"], "error": "ValueError: Compresion TIFF no soportada: 'कि ٣٤'. Valores: none, zip, lzw, jpeg, zstd", "post": true}
+{"fn": "normalize_tiff_compression", "args": [null], "ok": null, "post": true,"from":{"source":"inputs","line":1,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": [null], "ok": "none", "post": true,"from":{"source":"inputs","line":2,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": [""], "ok": null, "post": true,"from":{"source":"inputs","line":3,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": [""], "ok": "none", "post": true,"from":{"source":"inputs","line":4,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["none"], "ok": null, "post": true,"from":{"source":"inputs","line":5,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["none"], "ok": "none", "post": true,"from":{"source":"inputs","line":6,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["uncompressed"], "ok": null, "post": true,"from":{"source":"inputs","line":7,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["uncompressed"], "ok": "none", "post": true,"from":{"source":"inputs","line":8,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["sin_compresion"], "ok": null, "post": true,"from":{"source":"inputs","line":9,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["sin_compresion"], "ok": "none", "post": true,"from":{"source":"inputs","line":10,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["  SIN COMPRESION  "], "ok": null, "post": true,"from":{"source":"inputs","line":11,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["  SIN COMPRESION  "], "ok": "none", "post": true,"from":{"source":"inputs","line":12,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["sin-compresion"], "ok": null, "post": true,"from":{"source":"inputs","line":13,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["sin-compresion"], "ok": "none", "post": true,"from":{"source":"inputs","line":14,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": [" ZIP "], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":15,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": [" ZIP "], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":16,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["deflate"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":17,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["deflate"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":18,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["adobe_deflate"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":19,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["adobe_deflate"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":20,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["Adobe Deflate"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":21,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["Adobe Deflate"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":22,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["ADOBE-DEFLATE"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":23,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["ADOBE-DEFLATE"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":24,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["zlib"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":25,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["zlib"], "ok": "adobe_deflate", "post": true,"from":{"source":"inputs","line":26,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["lzw"], "ok": "lzw", "post": true,"from":{"source":"inputs","line":27,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["lzw"], "ok": "lzw", "post": true,"from":{"source":"inputs","line":28,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["JpEg"], "ok": "jpeg", "post": true,"from":{"source":"inputs","line":29,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["JpEg"], "ok": "jpeg", "post": true,"from":{"source":"inputs","line":30,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["jpg"], "ok": "jpeg", "post": true,"from":{"source":"inputs","line":31,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["jpg"], "ok": "jpeg", "post": true,"from":{"source":"inputs","line":32,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["zstd"], "ok": "zstd", "post": true,"from":{"source":"inputs","line":33,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["zstd"], "ok": "zstd", "post": true,"from":{"source":"inputs","line":34,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["ZFS"], "ok": "zstd", "post": true,"from":{"source":"inputs","line":35,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["ZFS"], "ok": "zstd", "post": true,"from":{"source":"inputs","line":36,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": [" zfs "], "ok": "zstd", "post": true,"from":{"source":"inputs","line":37,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": [" zfs "], "ok": "zstd", "post": true,"from":{"source":"inputs","line":38,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["\u001cZfs\u001f"], "ok": "zstd", "post": true,"from":{"source":"inputs","line":39,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["\u001cZfs\u001f"], "ok": "zstd", "post": true,"from":{"source":"inputs","line":40,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["  "], "error": "ValueError: Compresion TIFF no soportada: '  '. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":41,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["  "], "error": "ValueError: Compresion TIFF no soportada: '  '. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":42,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["raw"], "error": "ValueError: Compresion TIFF no soportada: 'raw'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":43,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["raw"], "error": "ValueError: Compresion TIFF no soportada: 'raw'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":44,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["zstd:7"], "error": "ValueError: Compresion TIFF no soportada: 'zstd:7'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":45,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["zstd:7"], "error": "ValueError: Compresion TIFF no soportada: 'zstd:7'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":46,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["sin compresión"], "error": "ValueError: Compresion TIFF no soportada: 'sin compresión'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":47,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["sin compresión"], "error": "ValueError: Compresion TIFF no soportada: 'sin compresión'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":48,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["zip/lzw"], "error": "ValueError: Compresion TIFF no soportada: 'zip/lzw'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":49,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["zip/lzw"], "error": "ValueError: Compresion TIFF no soportada: 'zip/lzw'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":50,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["'é'"], "error": "ValueError: Compresion TIFF no soportada: \"'é'\". Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":51,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["'é'"], "error": "ValueError: Compresion TIFF no soportada: \"'é'\". Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":52,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["texto \"'\""], "error": "ValueError: Compresion TIFF no soportada: 'texto \"\\'\"'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":53,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["texto \"'\""], "error": "ValueError: Compresion TIFF no soportada: 'texto \"\\'\"'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":54,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["z\u0000ip"], "error": "ValueError: Compresion TIFF no soportada: 'z\\x00ip'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":55,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["z\u0000ip"], "error": "ValueError: Compresion TIFF no soportada: 'z\\x00ip'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":56,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["zip\nlzw"], "error": "ValueError: Compresion TIFF no soportada: 'zip\\nlzw'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":57,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["zip\nlzw"], "error": "ValueError: Compresion TIFF no soportada: 'zip\\nlzw'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":58,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["zip\tzip"], "error": "ValueError: Compresion TIFF no soportada: 'zip\\tzip'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":59,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["zip\tzip"], "error": "ValueError: Compresion TIFF no soportada: 'zip\\tzip'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":60,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["\\"], "error": "ValueError: Compresion TIFF no soportada: '\\\\'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":61,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["\\"], "error": "ValueError: Compresion TIFF no soportada: '\\\\'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":62,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["​"], "error": "ValueError: Compresion TIFF no soportada: '\\u200b'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":63,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["​"], "error": "ValueError: Compresion TIFF no soportada: '\\u200b'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":64,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "normalize_tiff_compression", "args": ["⚠️📷"], "error": "ValueError: Compresion TIFF no soportada: '⚠️📷'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":65,"file":"rust/fixtures/compression.jsonl"}}
+{"fn": "tiff_compression_for_metadata", "args": ["⚠️📷"], "error": "ValueError: Compresion TIFF no soportada: '⚠️📷'. Valores: none, zip, lzw, jpeg, zstd", "post": true,"from":{"source":"inputs","line":66,"file":"rust/fixtures/compression.jsonl"}}

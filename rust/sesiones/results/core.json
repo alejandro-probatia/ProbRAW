@@ -1,0 +1,23 @@
+{
+  "diff": [
+    "comparison: exact",
+    "488/488 cases match"
+  ],
+  "fuzz": [
+    "Seed 81312026 (replay with --seed 81312026)",
+    "285/285 fresh cases match (1 round)"
+  ],
+  "bench": [
+    "normalize_tiff_compression    244          566          235          300          536  1.1x faster",
+    "tiff_compression_for_metadata    244          643          238          381          619 1.04x faster",
+    "Timed as callers call it, crossing included. Overall 1.05x faster (geometric mean); 0 of 2 functions at least 1.1x faster."
+  ],
+  "gate": [
+    "pass  tests       9 tests, 18 assertions, none removed since the last passing gate",
+    "pass  coverage    the recorded cases ran 59 of the original's 181 lines (32%); never ran: src/probraw/core/utils.py: 34-41, 45, 55-57, 59-66, 70-72, 76-82, 86-90, 92-95, 111-123, 127-134, 145-155, 157-162, 164, 175-178, 182-190, 192-203, 207-216, 220-227, 231 (add inputs that reach them, e.g. `record --from-tests`)",
+    "pass  api         exports normalize_tiff_compression, tiff_compression_for_metadata",
+    "pass  behavior    488/488 recorded cases match",
+    "pass  held-out    34 fresh and 100 perturbed inputs match the original (seed 711414, 0.5s)",
+    "Gate passed."
+  ]
+}

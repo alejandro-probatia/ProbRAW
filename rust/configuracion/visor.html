@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProbRAW · Comparación visual</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ebeff3;background:#101316;font:15px/1.45 system-ui,sans-serif;color-scheme:dark}main{max-width:1770px;padding:24px clamp(14px,3vw,54px);margin:auto}header,.bar,.actions,.meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:20px}h1{font-size:clamp(22px,3vw,32px);font-weight:620;letter-spacing:-.03em;margin:0}small,.hint,details{color:#a7b3be}small{font-size:12px;text-transform:uppercase;letter-spacing:.13em}#total{font-size:14px;color:#c4cbd1}label{color:#b4bdc4;font-size:13px;display:grid;gap:5px}label:first-child{flex:1.55}label:nth-child(3){flex:1}button,select{background:#242a30;color:inherit;padding:9px 13px;border:1px solid #434c53;border-radius:6px;min-height:40px;font:inherit;font-weight:550;cursor:pointer}select{font-size:14px;color:#f2f5f8;max-width:100%}button:hover,select:hover{background:#363e45}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #8cc9ff;outline-offset:3px}button[aria-pressed=true]{background:#1b3d56;color:#addaff;border-color:#487797}.bar{align-items:end}.actions{padding:18px 0 15px;gap:6px}.actions button{font-size:14px}.spacer{flex:1}.meta{justify-content:space-between;margin-bottom:12px;font-size:14px}#state{color:#7ee1b6}#state.diff{color:#ffc079}#viewport{border:1px solid #363f47;background:#171b20;max-width:100%;overflow:auto;padding:12px;border-radius:8px}#frame{position:relative;margin:auto;max-width:100%;line-height:0}#frame img{width:100%;height:auto}#right{position:absolute;inset:0}#line{position:absolute;top:0;bottom:0;width:2px;background:#a0dcff;box-shadow:0 0 4px #000}#drag{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:12px;font-size:14px}#range{width:min(68vw,680px);accent-color:#86c7ff}#drag[hidden],#line[hidden]{display:none}p{margin:10px 0}details{margin-top:16px;font-size:13px}summary{cursor:pointer}code{overflow-wrap:anywhere}#scale{font-size:13px}#scale input{accent-color:#86c7ff}#position{min-width:69px;text-align:center;font-variant-numeric:tabular-nums}.hint{font-size:13px}
+@media(max-width:720px){.bar label{width:100%;flex:auto}#viewport{padding:3px}.actions button{font-size:12px;padding:7px}.spacer{display:none}.actions{flex-wrap:wrap}#scale{margin-left:auto}}
+</style>
+<main>
+<header><div><small>ProbRAW · 0.4.4</small><h1>Comparación visual</h1></div><div id="total"></div></header>
+<div class="bar">
+<label>Serie<select id="group"></select></label>
+<label>Tamaño solicitado<select id="size"></select></label>
+<label>Vista<select id="view"></select></label>
+</div>
+<div class="actions">
+<button type="button" id="prev" aria-label="Vista anterior">←</button><span id="position"></span><button type="button" id="next" aria-label="Vista siguiente">→</button>
+<span class="spacer"></span><button type="button" data-mode="both">Comparar</button><button type="button" data-mode="python">Python</button><button type="button" data-mode="rust">Rust</button>
+<label id="scale"><span><input id="zoom" type="checkbox"> Escala 1∶1</span></label>
+</div>
+<div class="meta" aria-live="polite"><b id="state"></b><span id="real"></span></div>
+<div id="viewport"><div id="frame"><img id="left" alt="Referencia Python"><img id="right" alt="Aplicación Rust"><span id="line"></span></div></div>
+<div id="drag"><span>Python</span><input type="range" min="0" max="100" value="50" id="range" aria-label="Proporción visible de la referencia"><span>Rust</span></div>
+<p class="hint" id="hint"></p>
+<details><summary>Huellas SHA-256 de los archivos PNG</summary><p>Python <code id="a"></code></p><p>Rust <code id="b"></code></p></details>
+</main>
+<script>
+const pairs=__PAIRS__;
+const shots=__SHOTS__;
+const $=id=>document.getElementById(id);
+let mode='both',pos=0;
+function choices(id,items,selected){
+ const node=$(id);node.replaceChildren(...[...new Set(items)].map(x=>new Option(x,x)));
+ if(items.includes(selected))node.value=selected;
+}
+function split(){
+ const n=mode==='python'?100:mode==='rust'?0:+$('range').value;
+ $('right').style.clipPath='inset(0 0 0 '+n+'%)';
+ $('line').hidden=$('drag').hidden=mode!=='both';
+ $('line').style.left=n+'%';
+ document.querySelectorAll('[data-mode]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode)));
+}
+function draw(){
+ const row=pairs[pos], [w,h]=row.size;
+ choices('group',pairs.map(x=>x.group),row.group);
+ const suite=pairs.filter(x=>x.group===row.group);
+ choices('size',suite.map(x=>x.requested),row.requested);
+ choices('view',suite.filter(x=>x.requested===row.requested).map(x=>x.name),row.name);
+ $('position').textContent=(pos+1)+' / '+pairs.length;
+ $('state').textContent=row.count?row.count.toLocaleString('es')+' píxeles diferentes':'Coincidencia exacta de píxeles';
+ $('state').classList.toggle('diff',!!row.count);
+ $('real').textContent=w+' × '+h+' px · '+suite.filter(x=>!x.count).length+' de '+suite.length+' vistas idénticas en la serie';
+ $('a').textContent=row.python;$('b').textContent=row.rust;
+ $('left').src='data:image/png;base64,'+shots[row.python];$('right').src='data:image/png;base64,'+shots[row.rust];
+ $('frame').style.width=w+'px';$('frame').style.maxWidth=$('zoom').checked?'none':'100%';
+ $('hint').textContent=(row.group.includes('Antes')?'Registro de la versión anterior. ':row.group.includes('Primera')?'Primera ejecución de Windows. La serie de repetición conserva la segunda captura. ':'')+'Se compara la captura RGB completa a tamaño original. El deslizador solo modifica la vista.';
+ split();
+}
+function select(){
+ const matches=pairs.filter(x=>x.group===$('group').value);
+ const size=matches.filter(x=>x.requested===$('size').value);
+ pos=pairs.indexOf(size.find(x=>x.name===$('view').value)||size[0]||matches[0]);draw();
+}
+['group','size','view'].forEach(id=>$(id).onchange=select);
+$('prev').onclick=()=>{pos=(pos+pairs.length-1)%pairs.length;draw()};
+$('next').onclick=()=>{pos=(pos+1)%pairs.length;draw()};
+$('zoom').onchange=draw;
+$('range').oninput=split;
+document.querySelectorAll('[data-mode]').forEach(btn=>btn.onclick=()=>{mode=btn.dataset.mode;split()});
+$('total').textContent=pairs.length+' parejas de capturas · '+new Set(pairs.map(x=>x.group)).size+' series';
+draw();
+</script></html>

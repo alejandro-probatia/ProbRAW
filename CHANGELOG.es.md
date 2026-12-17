@@ -18,7 +18,11 @@ Para mantener trazabilidad completa, cada cambio debe:
 
 ## [Unreleased]
 
-Sin entradas todavia.
+### Beta de Rust para Windows
+
+- Incorporados el motor de revelado, la consola, el escritorio Qt y las pruebas de la migración. Python se conserva como referencia beta.
+- Corregidos la exportación de otra foto durante un cambio de selección, la segunda curva en fotos procesadas y los desacuerdos de exposición entre el visor, los lotes y Proof.
+- Verificada la instalación en paralelo en Windows x64. La comparación estricta de color, archivos firmados, informes, historial y errores sigue en curso. Revisar la [trazabilidad de la beta](docs/MIGRACION_RUST.es.md) antes de utilizar entregas previas.
 
 ## [0.4.4] - 2026-05-31
 

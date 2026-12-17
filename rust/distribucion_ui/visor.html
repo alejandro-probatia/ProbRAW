@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ProbRAW · Sesión y explorador</title>
+<style>
+:root{color-scheme:dark;background:#121619;color:#e5edef;font:16px/1.45 system-ui,sans-serif;--soft:#aab9c2;--line:#34424a;--cyan:#82deca}
+*{box-sizing:border-box}
+body{max-width:1680px;margin:auto;padding:clamp(16px,3vw,48px)}
+h1,h2,p{margin:0} header {display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1{font-size:clamp(23px,3vw,38px);letter-spacing:-.035em;font-weight:650}
+.small{font-size:12px;letter-spacing:.1em;font-weight:700;text-transform:uppercase;color:var(--cyan)}
+p{color:var(--soft);max-width:85ch;margin:8px 0}
+nav{display:flex;flex-wrap:wrap;align-items:end;gap:14px;background:#1b2227;padding:15px 18px;border:1px solid var(--line);border-radius:10px;margin:22px 0 12px}
+label{display:grid;gap:6px;font-size:13px;color:var(--soft);flex:auto}
+select,button{background:#252f36;color:#eff6f8;border:1px solid #495961;border-radius:6px;font:inherit;font-size:15px;padding:9px;cursor:pointer;min-height:44px}
+select{width:100%}button[aria-pressed=true]{background:#174b45;border-color:#6eccc0;color:#e8fffc}button:hover,select:hover{border-color:var(--cyan)}:focus-visible{outline:3px solid #9fccff;outline-offset:2px}
+#view{display:flex;gap:6px;flex-wrap:wrap}
+#caption{font-size:15px;margin:18px 0;max-width:none;font-variant-numeric:tabular-nums}strong{color:var(--cyan);font-weight:600}
+#photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{border:1px solid var(--line);overflow:hidden;background:#1b2227;border-radius:8px}
+article:last-child{border-color:#548f85}
+h2{font-size:17px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;padding:12px 14px}
+h2 small{font-size:13px;font-weight:450;color:#bbcad3}
+.frame{overflow:auto;background:#111;max-height:69vh;scrollbar-color:#63757e #1f272c}
+img{display:block;width:100%}
+.detail .frame{height:min(55vh,520px)}
+.detail img{width:auto;max-width:none}
+footer{font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:12px}
+@media(max-width:920px){#photos{grid-template-columns:minmax(0,1fr)}.detail .frame{height:min(38vh,375px)}nav{padding:12px}label{min-width:125px}}
+</style>
+</head>
+<body>
+<header><div><div class="small">ProbRAW · 17 de diciembre de 2026</div><h1>Sesión y explorador</h1></div><span class="small">16 casos · 96 capturas</span></header>
+<p>Compara el espacio que dejan las rutas para los campos de sesión y el árbol de carpetas. Los tres programas abrieron la misma carpeta en cada prueba.</p>
+<nav aria-label="Controles de comparación">
+<label>Sistema<select id="platform"><option value="windows">Windows</option><option value="linux">Ubuntu en WSL2</option></select></label>
+<label>Ventana solicitada<select id="size"><option value="1366x768">1366 × 768</option><option value="1280x700">1280 × 700</option></select></label>
+<label>Nombre de carpeta<select id="kind"><option value="short">Corto</option><option value="thin">36 letras i</option><option value="wide" selected>36 letras W</option><option value="long">70 letras W</option></select></label>
+<label>Pestaña<select id="page"><option value="1">Explorador</option><option value="0">Sesión</option></select></label>
+<div id="view"><button id="detail" aria-pressed="true">Detalle 1:1</button><button id="fit" aria-pressed="false">Ventana completa</button></div>
+</nav>
+<p id="caption" role="status"></p>
+<main class="detail" id="photos"></main>
+<footer><p id="help"></p><p>El recuento cubre 25 controles de las tres pestañas. Una posición idéntica no implica que todos los píxeles coincidan.</p></footer>
+<script>
+const cases=__CASES__;
+const png=__IMAGES__;
+const get=id=>document.getElementById(id);
+const panels=["Python · beta","Rust anterior","Rust actual"].map((title,i)=>{
+ const block=document.createElement("article"), header=document.createElement("h2"), note=document.createElement("small"), wrap=document.createElement("div"), image=new Image();
+ header.textContent=title;header.append(note);wrap.className="frame";wrap.tabIndex=0;wrap.setAttribute("aria-label",title);wrap.append(image);block.append(header,wrap);get("photos").append(block);
+ return {image,note,wrap,title};
+});
+let detail=true,sequence=0;
+function render(){
+ const token=++sequence;
+ const entry=cases.find(c=>c.os===get("platform").value && c.size===get("size").value && c.kind===get("kind").value);
+ const page=get("page").value;
+ get("photos").classList.toggle("detail",detail);
+ get("fit").setAttribute("aria-pressed",String(!detail));
+ get("detail").setAttribute("aria-pressed",String(detail));
+ get("caption").innerHTML="Captura de "+entry.actual.replace("x"," × ")+" px · Ruta de "+entry.length+" caracteres · Coincidencias con Python antes del cambio <strong>"+entry.before+"/25</strong> y ahora <strong>"+entry.now+"/25</strong>.";
+ get("help").textContent=detail?"El detalle muestra los píxeles originales. Puedes desplazar cada captura para revisar toda la ventana.":"Las tres ventanas se ajustan al mismo ancho. Selecciona Detalle 1:1 para leer los textos a escala original.";
+ panels.forEach(({image,note,wrap,title},i)=>{
+  note.textContent=page==="1"?"Árbol a "+entry.top[i]+" px del borde superior":i===0?"Referencia":entry.tab[i]===0?"Píxeles idénticos":entry.tab[i].toLocaleString("es-ES")+" píxeles distintos";
+  image.alt=title+" · "+(page==="1"?"Explorador":"Sesión")+" · "+entry.actual;
+  image.onload=()=>{if(token===sequence){wrap.scrollLeft=0;wrap.scrollTop=detail?125:0;}};
+  image.src="data:image/png;base64,"+png[entry.pages[page][i]];
+ });
+}
+document.querySelectorAll("select").forEach(el=>el.addEventListener("change",render));
+get("detail").onclick=()=>{detail=true;render()};
+get("fit").onclick=()=>{detail=false;render()};
+render();
+</script>
+</body>
+</html>

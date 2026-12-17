@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ProbRAW · Revisión del panel RAW</title>
+<style>
+*{box-sizing:border-box}html{background:#101419;color:#eff3f8;color-scheme:dark;font:16px/1.5 system-ui,sans-serif}body{max-width:1490px;margin:0 auto;padding:clamp(16px,3vw,42px)}header,nav,.line,.head,fieldset{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.head{justify-content:space-between}header{border-bottom:1px solid #34404c;padding-bottom:16px;color:#9db1c3;font-size:.88rem}header strong{font-size:1rem;color:#f7faff}header b{color:#78d5cb}h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:-.04em;line-height:1.13;margin:26px 0 10px}p{color:#b9c6d3;margin:8px 0 19px;max-width:80ch}nav{justify-content:space-between;margin:25px 0 19px}fieldset{border:0;padding:0;margin:0;gap:4px}button,select{font:inherit;color:#e5f0fa;background:#202937;border:1px solid #435461;padding:8px 13px;border-radius:7px;min-height:44px}button{cursor:pointer}button[aria-pressed=true]{background:#94e1d1;color:#081a16;border-color:#94e1d1}button:hover,select:hover{border-color:#9ceadb}button:focus-visible,select:focus-visible,.frame:focus-visible{outline:3px solid #ffc885;outline-offset:4px}label{color:#ccd8e4;font-size:.95rem}select{margin-left:6px;min-width:102px}.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);align-items:start}article{border-top:2px solid #607282;padding-top:12px;min-width:0}article:last-child{border-color:#8ddfce}h2{font-size:1.05rem;line-height:1.25;margin:0}small{font-size:.82rem;color:#a5b7ca}strong{font-weight:620}output{display:block;padding:13px 16px;background:#19262c;border-left:3px solid #8ddfce;border-radius:0 6px 6px 0;margin:0 0 24px;color:#d4ecec}dl{margin:14px 0;font-size:.89rem}dl>div{display:flex;justify-content:space-between;gap:8px}dt{color:#9fb1c5}dd{margin:0;font-variant-numeric:tabular-nums}dd.bad{color:#ffc588}.frame{overflow:auto;background:#0a0c10;border:1px solid #34404c;border-radius:8px;text-align:center}img{display:block;margin:auto;height:auto;max-width:100%}.natural img{max-width:none}.hint{display:none}.natural .hint{display:block}footer{border-top:1px solid #34404c;margin:26px 0 0;padding-top:18px}footer p{font-size:.92rem;max-width:96ch}footer strong{color:#e6ebf1}@media(max-width:900px){.compare{grid-template-columns:minmax(0,1fr);gap:30px}article{max-width:650px;width:100%;margin:auto}header{gap:4px}nav{justify-content:flex-start}.head{gap:6px}nav .line{gap:10px}}@media(max-width:410px){button,select{font-size:.9rem;padding:8px 10px}dt,dd{font-size:.84rem}}
+</style>
+<header><strong>Prob<b>RAW</b> &nbsp; / &nbsp; 0.4.4</strong><span>Revisión visual · Ajustar / Aplicar</span></header>
+<main>
+<h1>RAW y exportación</h1>
+<p>Compara la receta, el método de desentramado y el borde con la misma anchura de panel. Las tres capturas corresponden a la misma carta de prueba.</p>
+<nav aria-label="Ajustes de comparación">
+<fieldset aria-label="Plataforma"><button id="windows" aria-pressed="true">Windows</button><button id="linux" aria-pressed="false">Ubuntu</button></fieldset>
+<label>Anchura del panel <select id="size"></select></label>
+<fieldset aria-label="Escala de imagen"><button id="fit" aria-pressed="true">Ajustar</button><button id="real" aria-pressed="false">Tamaño real</button></fieldset>
+</nav>
+<output id="summary" aria-live="polite"></output>
+<p class="hint">Cada píxel de la captura ocupa un píxel CSS. Desplaza las capturas horizontalmente si exceden el ancho disponible.</p>
+<div class="compare" id="compare"></div>
+<footer><strong>Cómo leer la comparación</strong>
+<p>El desbordamiento mide el recorrido de la barra horizontal de Qt. Las posiciones exactas cuentan ocho campos y tres botones con las mismas coordenadas y dimensiones que en Python. La última cifra cuenta los píxeles RGB que difieren en la captura original, independientemente de la escala de la página.</p>
+<p>La prueba terminó volviendo a 370 px. En las tres versiones se recuperó la misma captura inicial de cada sistema. Las imágenes se incluyen en este archivo y se pueden revisar sin conexión.</p></footer>
+</main>
+<script>
+"use strict";
+const data = {{METRICS}};
+const images = {{IMAGES}};
+const byId = id => document.getElementById(id);
+const captions = ["Python · beta","Rust anterior","Rust actual"];
+const fmt = n => n.toLocaleString("es-ES");
+let system="windows";
+const size=byId("size");
+const pane=byId("compare");
+data.windows.slice(0,-1).map(c=>c[0].width).sort((a,b)=>a-b).forEach(w=>size.add(new Option(w+" px",w,false,w===370)));
+function select(id,on){byId(id).setAttribute("aria-pressed",String(on))}
+function scale(real){
+ select("real",real);select("fit",!real);
+ document.body.classList.toggle("natural",real);
+ document.querySelectorAll(".frame").forEach(f=>{f.tabIndex=real?0:-1;f.scrollLeft=0});
+}
+function view(){
+ const w=Number(size.value);
+ const rows=data[system].find(c=>c[0].width===w);
+ select("windows",system==="windows");select("linux",system==="linux");
+ const old=rows[0], current=rows[2];
+ byId("summary").textContent=old.overflow?
+ "A "+w+" px, la beta necesita "+old.overflow+" px de desplazamiento horizontal. En Rust actual se puede acceder a los tres botones de receta sin mover el panel.":
+ "A "+w+" px, los ocho campos y los tres botones de Rust actual coinciden en posición y tamaño con la beta. Aún hay diferencias de dibujo.";
+ pane.replaceChildren();
+ rows.forEach((r,i)=>{
+   const node=document.createElement("article");
+   node.innerHTML='<div class="head"><h2></h2><small></small></div><dl></dl><div class="frame"><img></div>';
+   node.querySelector("h2").textContent=captions[i];
+   node.querySelector("small").textContent=r.width+" × "+r.height+" px";
+   const dl=node.querySelector("dl");
+   function metric(name,value,flag=false){const line=document.createElement("div"),term=document.createElement("dt"),description=document.createElement("dd");term.textContent=name;description.textContent=value;if(flag)description.className="bad";line.append(term,description);dl.append(line)}
+   metric("Desbordamiento",r.overflow+" px",r.overflow>0);
+   metric("Restablecer",r.reset?"Accesible":"Fuera de alcance",!r.reset);
+   metric("Posiciones exactas",i?r.geometry+" / 11":"Referencia");
+   metric("Píxeles diferentes",i?fmt(r.different):"Referencia");
+   const img=node.querySelector("img");
+   img.alt=captions[i]+" · "+(system==="windows"?"Windows":"Ubuntu")+" · "+w+" px";
+   img.width=r.width;img.height=r.height;img.src="data:image/png;base64,"+images[r.hash];
+   const frame=node.querySelector(".frame");frame.setAttribute("aria-label",img.alt);frame.setAttribute("role","region");
+   pane.append(node);
+ });
+ scale(document.body.classList.contains("natural"));
+}
+byId("windows").onclick=()=>{system="windows";view()};
+byId("linux").onclick=()=>{system="linux";view()};
+byId("real").onclick=()=>scale(true);
+byId("fit").onclick=()=>scale(false);
+size.onchange=view;
+view();
+</script>
+</html>

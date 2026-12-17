@@ -1,0 +1,135 @@
+{
+  "charts": {
+    "ext-chart-manual": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-auto": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-rotation": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": true
+    },
+    "ext-chart-plain": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-flip-manual": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-flip": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-skew": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-lattice": {
+      "mode": "automatic",
+      "patches": 24,
+      "rotation": true
+    },
+    "ext-chart-rotated": {
+      "mode": "automatic",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-correct-manual": {
+      "mode": "manual",
+      "patches": 24,
+      "rotation": true
+    },
+    "ext-chart-grid": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-inverse": {
+      "mode": "fallback",
+      "patches": 24,
+      "rotation": false
+    },
+    "ext-chart-it8": {
+      "mode": "manual",
+      "patches": 120,
+      "rotation": false
+    }
+  },
+  "differences": {
+    "ext-meta-signed": {
+      "stdout": [
+        ".c2pa.manifest_store.manifests.<manifest>.assertions.0.data.actions.0.parameters.order",
+        ".c2pa.manifest_store.manifests.<manifest>.assertions.0.data.actions.1.parameters.order"
+      ],
+      "meta.json": [
+        ".c2pa.manifest_store.manifests.<manifest>.assertions.0.data.actions.0.parameters.order",
+        ".c2pa.manifest_store.manifests.<manifest>.assertions.0.data.actions.1.parameters.order"
+      ]
+    },
+    "ext-check-c2pa": {
+      "stdout": [
+        ".module_path",
+        ".native_libraries"
+      ],
+      "report.json": [
+        ".module_path",
+        ".native_libraries"
+      ]
+    },
+    "ext-tune-write": {
+      "local/policy.json": [
+        ".generated_at"
+      ],
+      "result.json": [
+        ".generated_at"
+      ]
+    },
+    "ext-cgats": {
+      "chart.ti3": [
+        "CREATED"
+      ]
+    }
+  },
+  "previous_cli": "0aac6f21392548a9b3817b62ad5a0a252b4ae2e626ea333eba5d4721f64eb9c3",
+  "cli": "7ffa97d8a6a514482d07856fc258d32f15066a0838f3ff393c734954f1be48dc",
+  "inputs": {
+    "base.yml": "2c7d7cfb7bc83d5a0a3b10045fbd4dc3607fd095b00a46397afc06174de7799e",
+    "carta.icc": "aaa8ac2934985ba5c71a000b8fb82b3b2909d771978c63a5d3ba258aa3367b5d",
+    "carta.tiff": "9e8f73d43e9288713fc17634af77abea82dbb23ed87bc8e203332c22e93a23cc",
+    "det.json": "74a7235529bc72ac26045ba540ac29ed52ffda47a04eec8c0a2752d6bcfb6d18",
+    "ec.pub": "d60adae514b03048c1fce8757513141b27d13313048a1e1a89b0d5c490c394f2",
+    "grid.tiff": "9bb5579370ff17a7d3e5a7aaf5a0b2d87a2c675d70d7e56f7b40a5f364a5d053",
+    "inverse.tiff": "0d6ef998d0540b808af7dbc8bde4fc4c9f5e4fb38fe4f6fbb72c5f8f05ef1728",
+    "lattice.tiff": "3dd3bb52ab29fed43967fe70b57f8c1ee8b5cc2e3359bcb09bdc7c7a150fe2dc",
+    "other.pub": "575e901d55605d66b455119caec4cf0c7ceeaf040ac411d0c2e9db9230706945",
+    "rampa.tiff": "fd597e918f8533a47d99a4bc0f4a086c701970eb8bd7b4736b413227819a70e4",
+    "receta.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "ref.json": "b1f1934b40fef8bbb231495a6b9a757a044a84c5082d400c20843e5828022817",
+    "renders/_linear_audit/chart.scene_linear.tiff": "f6dc2b5b87ce65ad4c1d69b2e27f94ba716d0321f70c2a3758ed85cf2d169746",
+    "renders/_profiles/sRGB.icm": "1c5f1948454f34199b8a497611b6a25d23d542f93a6939cee5da86f20845328a",
+    "renders/batch_manifest.json": "c277729f837bd4f872ac46a3c40e6dfb42f43fc12ee1b374bbacb8702846cd7f",
+    "renders/chart.tiff": "ac30a74baba46f7ba857d056a4e72567277c9a95729ce69fe0f79491a7fae5f8",
+    "renders/chart.tiff.probraw.proof.json": "9fb5a4a17770ce0ed8492472db65c5c0182823fd14e961dad7dcc4e1f23f2dad",
+    "reverse.tiff": "4c9d08d1c0375a3caee22e70027ec7f0283cce7d486394eb78563caee9d48ce4",
+    "rotated.tiff": "1ab4da9ba17cc74256ff8cf52ed46fcd4a36d791f63c39c67fb19c5d91afb1a4",
+    "samples.json": "d36b469c499a9644f7113fd2fd1254acebac19c74259a75b6e0624936a1c54ab",
+    "sensor/chart.dng": "4dc3af94d45547c0d287dec42ff7f3b8fad771b2edf0deededabd7a03a781832",
+    "sensor/chart.dng.probraw.json": "2faabb7be531f3e0beb67b662728991c435d28b2d5a728a282aff09cd5e9c734",
+    "srgb.json": "672522c6b36059726476a598d7a9d5990a2d40620314dd7cae3646629e3d948a",
+    "test.pub": "92b945977edcc96bd8728eedc6884787c7261602e1b882526ddbb40532b306ba"
+  },
+  "python_c2pa_repeat": [
+    ".manifest_store.manifests.<manifest>.assertions.0.data.actions.1.parameters.order"
+  ]
+}

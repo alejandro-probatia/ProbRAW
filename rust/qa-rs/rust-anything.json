@@ -1,0 +1,32 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../src/probraw",
+  "unit": "qa_compare.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "qa-rs",
+  "exports": [
+    {
+      "name": "compare_qa_reports",
+      "file": "qa_compare.py",
+      "line": 10,
+      "params": [
+        {
+          "name": "report_paths",
+          "ts_type": "pypath[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "fmt": true,
+    "clippy": true,
+    "cargo test": true,
+    "unsafe": true,
+    "lockfile": true,
+    "advisories": true,
+    "ported": true,
+    "size": true,
+    "literals": true,
+    "runtime": true,
+    "spawns": true,
+    "tests": true,
+    "error cases": true,
+    "panics": true,
+    "build": true,
+    "recording": true,
+    "coverage": true,
+    "api": true,
+    "behavior": true,
+    "held-out": true
+  },
+  "held_out": {
+    "requested": 50,
+    "seed": 423667559,
+    "fresh": 46,
+    "explored": 0,
+    "perturbed": 0,
+    "accepted": 0,
+    "failed": 0,
+    "ill_typed": 0
+  },
+  "diff": "775/775 cases match",
+  "fuzz": [
+    "Seed 54732 (replay with --seed 54732)",
+    "1113/1113 fresh cases match (1 round)"
+  ],
+  "cli": "61 matching CLI cases and two temporary key pairs verified including PKCS#8 parameters, wrong password, overwrite, original sidecar and TIFF tampering",
+  "signed": "12 synthetic signed exports, matching bytes and Python verification",
+  "benchmark": "called `Result::unwrap()` on an `Err` value: Error(\"invalid type: map, expected path string\", line: 1, column: 0)"
+}
